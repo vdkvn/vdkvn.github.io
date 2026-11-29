@@ -1,18 +1,18 @@
 {
-  "lastChecked": "2026-11-28T07:27:15.084Z",
-  "lastCheckedVN": "28/11/2026",
+  "lastChecked": "2026-11-29T06:58:59.342Z",
+  "lastCheckedVN": "29/11/2026",
   "items": [
     {
       "slug": "google-tts-for-nvda",
       "projectName": "Google TTS for NVDA",
       "category": "Bộ đọc tiếng nói",
       "type": "Addon NVDA",
-      "timestamp": "2026-11-28T05:09:40Z",
-      "date": "28/11/2026",
-      "summary": "Merge pull request #73 from phamhungvuong302/1.1",
-      "fullMessage": "Merge pull request #73 from phamhungvuong302/1.1\n\nMerge 1.1 to main",
-      "sha": "1cd20c7",
-      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/1cd20c722dcda216ae6909729235c826400cca28"
+      "timestamp": "2026-11-29T04:44:53Z",
+      "date": "29/11/2026",
+      "summary": "Fix delayed expansion error in build.bat conflict check",
+      "fullMessage": "Fix delayed expansion error in build.bat conflict check\n\n- Replace != '.md' with not in {'.md'} in step [2/6] of build.bat so cmd.exe enabledelayedexpansion does not consume the ! character and truncate the inline Python command.\n- Apply the same expression in build.sh to keep both build scripts in sync.",
+      "sha": "6ceab13",
+      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/6ceab137a0a603ad02aeac392c5185daf4c9d479"
     },
     {
       "slug": "nvdaes-clip-contents-designer",
