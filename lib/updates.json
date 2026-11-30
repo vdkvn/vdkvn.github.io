@@ -1,18 +1,18 @@
 {
-  "lastChecked": "2026-11-29T06:58:59.342Z",
-  "lastCheckedVN": "29/11/2026",
+  "lastChecked": "2026-11-30T07:47:00.192Z",
+  "lastCheckedVN": "30/11/2026",
   "items": [
     {
       "slug": "google-tts-for-nvda",
       "projectName": "Google TTS for NVDA",
       "category": "Bộ đọc tiếng nói",
       "type": "Addon NVDA",
-      "timestamp": "2026-11-29T04:44:53Z",
+      "timestamp": "2026-11-29T12:41:53Z",
       "date": "29/11/2026",
-      "summary": "Fix delayed expansion error in build.bat conflict check",
-      "fullMessage": "Fix delayed expansion error in build.bat conflict check\n\n- Replace != '.md' with not in {'.md'} in step [2/6] of build.bat so cmd.exe enabledelayedexpansion does not consume the ! character and truncate the inline Python command.\n- Apply the same expression in build.sh to keep both build scripts in sync.",
-      "sha": "6ceab13",
-      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/6ceab137a0a603ad02aeac392c5185daf4c9d479"
+      "summary": "Merge pull request #75 from linyuqing222/zh-tw-1.1-final",
+      "fullMessage": "Merge pull request #75 from linyuqing222/zh-tw-1.1-final\n\nUpdate Traditional Chinese translation for version 1.1",
+      "sha": "a9df2eb",
+      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/a9df2eb45bc8b5f569d48c78475d476b078db797"
     },
     {
       "slug": "nvdaes-clip-contents-designer",
