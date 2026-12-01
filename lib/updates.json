@@ -1,7 +1,43 @@
 {
-  "lastChecked": "2026-11-30T07:47:00.192Z",
-  "lastCheckedVN": "30/11/2026",
+  "lastChecked": "2026-12-01T15:41:10.852Z",
+  "lastCheckedVN": "01/12/2026",
   "items": [
+    {
+      "slug": "nvdajp-community",
+      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
+      "category": "Bản địa hóa & Giọng đọc",
+      "type": "NVDA Nhật Bản",
+      "timestamp": "2026-12-01T14:31:21Z",
+      "date": "01/12/2026",
+      "summary": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21235)",
+      "fullMessage": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21235)",
+      "sha": "1613c1e",
+      "url": "https://github.com/nvdajp/nvdajp/commit/1613c1e82d886571e067db7ca2c7838481f04340"
+    },
+    {
+      "slug": "nvda-screen-reader",
+      "projectName": "NVDA Screen Reader",
+      "category": "Phần mềm tiếp cận",
+      "type": "Trình đọc màn hình",
+      "timestamp": "2026-12-01T00:21:05Z",
+      "date": "01/12/2026",
+      "summary": "ci-cd: Update setup-uv and prek-action (#21232)",
+      "fullMessage": "ci-cd: Update setup-uv and prek-action (#21232)\n\nSummary of the issue:\n\nGitHub Actions dependencies required routine updates to their latest available releases.\nDescription of user facing changes:\n\nNone.\nDescription of developer facing changes:\n\n    Updated astral-sh/setup-uv from v10.3.3 to v10.4.0.\n    Updated j178/prek-action from v3.1.0 to v3.1.1.\n\nDescription of development approach:\n\nUpdated every existing setup-uv reference consistently across the affected\nworkflows. No workflow inputs or job logic were changed.\n\nsetup-uv v10.4.0 includes Windows cached-Python junction repairs, improved\nPEP 440 version-specifier handling, and updated known uv checksums.\nprek-action v3.1.1 adds known prek versions through 0.5.11.",
+      "sha": "b36dde7",
+      "url": "https://github.com/nvaccess/nvda/commit/b36dde798cf58d063f7b72e67456e71bfa66e4d4"
+    },
+    {
+      "slug": "nvdaru-unigram-plus",
+      "projectName": "Cộng đồng Nga (UnigramPlus Telegram)",
+      "category": "Tiện ích ứng dụng",
+      "type": "Addon Nga",
+      "timestamp": "2026-11-30T18:36:16Z",
+      "date": "01/12/2026",
+      "summary": "UnigramPlus 6.0.0",
+      "fullMessage": "UnigramPlus 6.0.0\n\nКод версії 6.0.0 (опублікованої як реліз 6.0.0), разом зі змінами версій\n5.3.0–5.4.2, яких тут ще не було:\n- сумісність з Unigram 13.3 (новий шар контейнерів у вікні) і виправлення\n  з PR #18 та #20 під Unigram 12.7–13.3: Space на медіа, команди\n  контекстного меню, режим вибору, видалення, Alt+C, Alt+M, Alt+1 у\n  налаштуваннях, Alt+E, перемотування, дзвінки, Alt+End, Alt+I, Alt+6,\n  опитування, теми форуму, альбоми;\n- безпечне оновлення через GitHub Releases замість http-сервера;\n- фонові перевірки в одному окремому потоці, швидкий пошук через UIA;\n- «Прикріпити файл» тепер Alt+Shift+A, прибрано непрацюючий Alt+7;\n- боснійська мова, модуль telegramDesctop.py.\n\nbuildVars.py: версія 6.0.0, перевірено з NVDA 2026.2.0. doc/en.txt і\ndoc/uk.txt — список змін 6.0.0 для сервера оновлень.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LGA3aG6ryWtzCb7X7qGLBU",
+      "sha": "e894bc7",
+      "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/e894bc78e9a9fec54af437283605c3f3b3d03768"
+    },
     {
       "slug": "google-tts-for-nvda",
       "projectName": "Google TTS for NVDA",
@@ -27,30 +63,6 @@
       "url": "https://github.com/nvdaes/clipContentsDesigner/commit/24f35f82663b3ebed25e457a5740b1286ca30724"
     },
     {
-      "slug": "nvda-screen-reader",
-      "projectName": "NVDA Screen Reader",
-      "category": "Phần mềm tiếp cận",
-      "type": "Trình đọc màn hình",
-      "timestamp": "2026-11-27T09:19:33Z",
-      "date": "27/11/2026",
-      "summary": "beta to master (#21229)",
-      "fullMessage": "beta to master (#21229)",
-      "sha": "f6a661e",
-      "url": "https://github.com/nvaccess/nvda/commit/f6a661e846992719dd4c8f6cf9eb5debf716a9ae"
-    },
-    {
-      "slug": "nvdajp-community",
-      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
-      "category": "Bản địa hóa & Giọng đọc",
-      "type": "NVDA Nhật Bản",
-      "timestamp": "2026-11-26T12:52:55Z",
-      "date": "26/11/2026",
-      "summary": "Fix broken Japanese translations in changes.xliff from Crowdin",
-      "fullMessage": "Fix broken Japanese translations in changes.xliff from Crowdin",
-      "sha": "3d81189",
-      "url": "https://github.com/nvdajp/nvdajp/commit/3d811896cea6153ef903465c5a23828e7e3ff6ba"
-    },
-    {
       "slug": "nvda-network-optimizer",
       "projectName": "NVDA Network Optimizer",
       "category": "Tiện ích hệ thống",
@@ -73,18 +85,6 @@
       "fullMessage": "Prepare RadioTV 0.1.0 experimental source release",
       "sha": "ed1d319",
       "url": "https://github.com/voduykhanhmata-ctrl/radiotv/commit/ed1d3191212b628e72ccadc6ba66a56528afe2a5"
-    },
-    {
-      "slug": "nvdaru-unigram-plus",
-      "projectName": "Cộng đồng Nga (UnigramPlus Telegram)",
-      "category": "Tiện ích ứng dụng",
-      "type": "Addon Nga",
-      "timestamp": "2024-04-10T17:40:43Z",
-      "date": "11/04/2024",
-      "summary": "Merge pull request #10 from Kostenkov-2021/master",
-      "fullMessage": "Merge pull request #10 from Kostenkov-2021/master\n\nRussian localization fixes",
-      "sha": "1436882",
-      "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/1436882de8627603c8c5083c8d3cf72192346207"
     }
   ]
 }
