@@ -1,18 +1,30 @@
 {
-  "lastChecked": "2026-12-01T15:41:10.852Z",
-  "lastCheckedVN": "01/12/2026",
+  "lastChecked": "2026-12-02T21:16:10.406Z",
+  "lastCheckedVN": "03/12/2026",
   "items": [
     {
       "slug": "nvdajp-community",
       "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
       "category": "Bản địa hóa & Giọng đọc",
       "type": "NVDA Nhật Bản",
-      "timestamp": "2026-12-01T14:31:21Z",
-      "date": "01/12/2026",
-      "summary": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21235)",
-      "fullMessage": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21235)",
-      "sha": "1613c1e",
-      "url": "https://github.com/nvdajp/nvdajp/commit/1613c1e82d886571e067db7ca2c7838481f04340"
+      "timestamp": "2026-12-02T01:42:12Z",
+      "date": "02/12/2026",
+      "summary": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21243)",
+      "fullMessage": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21243)",
+      "sha": "7d378b5",
+      "url": "https://github.com/nvdajp/nvdajp/commit/7d378b5decca0eede33d8422d4c8588cbd33d7cc"
+    },
+    {
+      "slug": "nvdaru-unigram-plus",
+      "projectName": "Cộng đồng Nga (UnigramPlus Telegram)",
+      "category": "Tiện ích ứng dụng",
+      "type": "Addon Nga",
+      "timestamp": "2026-12-01T18:52:03Z",
+      "date": "02/12/2026",
+      "summary": "UnigramPlus 6.1.5",
+      "fullMessage": "UnigramPlus 6.1.5\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LGA3aGT4R67LxByrsEqMsq",
+      "sha": "954ba2b",
+      "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/954ba2bd9c04b66b6e62ee965c50bb20acd435a8"
     },
     {
       "slug": "nvda-screen-reader",
@@ -25,18 +37,6 @@
       "fullMessage": "ci-cd: Update setup-uv and prek-action (#21232)\n\nSummary of the issue:\n\nGitHub Actions dependencies required routine updates to their latest available releases.\nDescription of user facing changes:\n\nNone.\nDescription of developer facing changes:\n\n    Updated astral-sh/setup-uv from v10.3.3 to v10.4.0.\n    Updated j178/prek-action from v3.1.0 to v3.1.1.\n\nDescription of development approach:\n\nUpdated every existing setup-uv reference consistently across the affected\nworkflows. No workflow inputs or job logic were changed.\n\nsetup-uv v10.4.0 includes Windows cached-Python junction repairs, improved\nPEP 440 version-specifier handling, and updated known uv checksums.\nprek-action v3.1.1 adds known prek versions through 0.5.11.",
       "sha": "b36dde7",
       "url": "https://github.com/nvaccess/nvda/commit/b36dde798cf58d063f7b72e67456e71bfa66e4d4"
-    },
-    {
-      "slug": "nvdaru-unigram-plus",
-      "projectName": "Cộng đồng Nga (UnigramPlus Telegram)",
-      "category": "Tiện ích ứng dụng",
-      "type": "Addon Nga",
-      "timestamp": "2026-11-30T18:36:16Z",
-      "date": "01/12/2026",
-      "summary": "UnigramPlus 6.0.0",
-      "fullMessage": "UnigramPlus 6.0.0\n\nКод версії 6.0.0 (опублікованої як реліз 6.0.0), разом зі змінами версій\n5.3.0–5.4.2, яких тут ще не було:\n- сумісність з Unigram 13.3 (новий шар контейнерів у вікні) і виправлення\n  з PR #18 та #20 під Unigram 12.7–13.3: Space на медіа, команди\n  контекстного меню, режим вибору, видалення, Alt+C, Alt+M, Alt+1 у\n  налаштуваннях, Alt+E, перемотування, дзвінки, Alt+End, Alt+I, Alt+6,\n  опитування, теми форуму, альбоми;\n- безпечне оновлення через GitHub Releases замість http-сервера;\n- фонові перевірки в одному окремому потоці, швидкий пошук через UIA;\n- «Прикріпити файл» тепер Alt+Shift+A, прибрано непрацюючий Alt+7;\n- боснійська мова, модуль telegramDesctop.py.\n\nbuildVars.py: версія 6.0.0, перевірено з NVDA 2026.2.0. doc/en.txt і\ndoc/uk.txt — список змін 6.0.0 для сервера оновлень.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LGA3aG6ryWtzCb7X7qGLBU",
-      "sha": "e894bc7",
-      "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/e894bc78e9a9fec54af437283605c3f3b3d03768"
     },
     {
       "slug": "google-tts-for-nvda",
