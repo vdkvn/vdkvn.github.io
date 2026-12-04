@@ -1,18 +1,30 @@
 {
-  "lastChecked": "2026-12-02T21:16:10.406Z",
-  "lastCheckedVN": "03/12/2026",
+  "lastChecked": "2026-12-04T00:50:49.608Z",
+  "lastCheckedVN": "04/12/2026",
   "items": [
     {
       "slug": "nvdajp-community",
       "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
       "category": "Bản địa hóa & Giọng đọc",
       "type": "NVDA Nhật Bản",
-      "timestamp": "2026-12-02T01:42:12Z",
-      "date": "02/12/2026",
-      "summary": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21243)",
-      "fullMessage": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21243)",
-      "sha": "7d378b5",
-      "url": "https://github.com/nvdajp/nvdajp/commit/7d378b5decca0eede33d8422d4c8588cbd33d7cc"
+      "timestamp": "2026-12-03T05:46:35Z",
+      "date": "03/12/2026",
+      "summary": "Merge pull request #795 from nvdajp/fix/betajp-notepadpp-ime-candidate-792",
+      "fullMessage": "Merge pull request #795 from nvdajp/fix/betajp-notepadpp-ime-candidate-792\n\nfix(notepadPlusPlus): do not overlay NppEdit on IME virtual objects (#792)",
+      "sha": "f704b6e",
+      "url": "https://github.com/nvdajp/nvdajp/commit/f704b6e7c654f06c49756783eb2bb7972a06c129"
+    },
+    {
+      "slug": "nvda-screen-reader",
+      "projectName": "NVDA Screen Reader",
+      "category": "Phần mềm tiếp cận",
+      "type": "Trình đọc màn hình",
+      "timestamp": "2026-12-03T01:43:03Z",
+      "date": "03/12/2026",
+      "summary": "Beta to master (#21256)",
+      "fullMessage": "Beta to master (#21256)",
+      "sha": "d0891ff",
+      "url": "https://github.com/nvaccess/nvda/commit/d0891ffe05bfdd0d28ff25fbb240673a20b5c777"
     },
     {
       "slug": "nvdaru-unigram-plus",
@@ -25,18 +37,6 @@
       "fullMessage": "UnigramPlus 6.1.5\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LGA3aGT4R67LxByrsEqMsq",
       "sha": "954ba2b",
       "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/954ba2bd9c04b66b6e62ee965c50bb20acd435a8"
-    },
-    {
-      "slug": "nvda-screen-reader",
-      "projectName": "NVDA Screen Reader",
-      "category": "Phần mềm tiếp cận",
-      "type": "Trình đọc màn hình",
-      "timestamp": "2026-12-01T00:21:05Z",
-      "date": "01/12/2026",
-      "summary": "ci-cd: Update setup-uv and prek-action (#21232)",
-      "fullMessage": "ci-cd: Update setup-uv and prek-action (#21232)\n\nSummary of the issue:\n\nGitHub Actions dependencies required routine updates to their latest available releases.\nDescription of user facing changes:\n\nNone.\nDescription of developer facing changes:\n\n    Updated astral-sh/setup-uv from v10.3.3 to v10.4.0.\n    Updated j178/prek-action from v3.1.0 to v3.1.1.\n\nDescription of development approach:\n\nUpdated every existing setup-uv reference consistently across the affected\nworkflows. No workflow inputs or job logic were changed.\n\nsetup-uv v10.4.0 includes Windows cached-Python junction repairs, improved\nPEP 440 version-specifier handling, and updated known uv checksums.\nprek-action v3.1.1 adds known prek versions through 0.5.11.",
-      "sha": "b36dde7",
-      "url": "https://github.com/nvaccess/nvda/commit/b36dde798cf58d063f7b72e67456e71bfa66e4d4"
     },
     {
       "slug": "google-tts-for-nvda",
