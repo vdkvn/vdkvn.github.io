@@ -1,7 +1,19 @@
 {
-  "lastChecked": "2026-12-04T00:50:49.608Z",
-  "lastCheckedVN": "04/12/2026",
+  "lastChecked": "2026-12-05T07:18:24.959Z",
+  "lastCheckedVN": "05/12/2026",
   "items": [
+    {
+      "slug": "google-tts-for-nvda",
+      "projectName": "Google TTS for NVDA",
+      "category": "Bộ đọc tiếng nói",
+      "type": "Addon NVDA",
+      "timestamp": "2026-12-05T05:28:24Z",
+      "date": "05/12/2026",
+      "summary": "Refine vi, zh_CN, es, and uk translations and documentation",
+      "fullMessage": "Refine vi, zh_CN, es, and uk translations and documentation\n\n- locale/vi, locale/es, locale/zh_CN: align UI strings, NVDA terminology (such as \"Đọc tất cả\" and \"Verbalizar todo\"), and punctuation in nvda.po, sync manifest.ini changelogs, and recompile .mo catalogs.\n- doc/vi, doc/zh_CN, doc/es: improve phrasing clarity, punctuation, and consistency with NVDA and add-on UI terms.\n- doc/uk: align NVDA and add-on UI references and improve Ukrainian phrasing without modifying locale/uk.",
+      "sha": "44167a3",
+      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/44167a3278a4fb6e9aff799fff6ed66a95b616c2"
+    },
     {
       "slug": "nvdajp-community",
       "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
@@ -37,18 +49,6 @@
       "fullMessage": "UnigramPlus 6.1.5\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LGA3aGT4R67LxByrsEqMsq",
       "sha": "954ba2b",
       "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/954ba2bd9c04b66b6e62ee965c50bb20acd435a8"
-    },
-    {
-      "slug": "google-tts-for-nvda",
-      "projectName": "Google TTS for NVDA",
-      "category": "Bộ đọc tiếng nói",
-      "type": "Addon NVDA",
-      "timestamp": "2026-11-29T12:41:53Z",
-      "date": "29/11/2026",
-      "summary": "Merge pull request #75 from linyuqing222/zh-tw-1.1-final",
-      "fullMessage": "Merge pull request #75 from linyuqing222/zh-tw-1.1-final\n\nUpdate Traditional Chinese translation for version 1.1",
-      "sha": "a9df2eb",
-      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/a9df2eb45bc8b5f569d48c78475d476b078db797"
     },
     {
       "slug": "nvdaes-clip-contents-designer",
