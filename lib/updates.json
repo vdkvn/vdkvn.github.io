@@ -1,18 +1,42 @@
 {
-  "lastChecked": "2026-12-06T07:05:33.150Z",
-  "lastCheckedVN": "06/12/2026",
+  "lastChecked": "2026-12-07T07:42:22.889Z",
+  "lastCheckedVN": "07/12/2026",
   "items": [
     {
       "slug": "google-tts-for-nvda",
       "projectName": "Google TTS for NVDA",
       "category": "Bộ đọc tiếng nói",
       "type": "Addon NVDA",
-      "timestamp": "2026-12-05T05:28:24Z",
-      "date": "05/12/2026",
-      "summary": "Refine vi, zh_CN, es, and uk translations and documentation",
-      "fullMessage": "Refine vi, zh_CN, es, and uk translations and documentation\n\n- locale/vi, locale/es, locale/zh_CN: align UI strings, NVDA terminology (such as \"Đọc tất cả\" and \"Verbalizar todo\"), and punctuation in nvda.po, sync manifest.ini changelogs, and recompile .mo catalogs.\n- doc/vi, doc/zh_CN, doc/es: improve phrasing clarity, punctuation, and consistency with NVDA and add-on UI terms.\n- doc/uk: align NVDA and add-on UI references and improve Ukrainian phrasing without modifying locale/uk.",
-      "sha": "44167a3",
-      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/44167a3278a4fb6e9aff799fff6ed66a95b616c2"
+      "timestamp": "2026-12-07T05:02:14Z",
+      "date": "07/12/2026",
+      "summary": "Refine pause shortening, deduplicate helpers, balance tests, and polish locales",
+      "fullMessage": "Refine pause shortening, deduplicate helpers, balance tests, and polish locales\n\n- synthDrivers/speech_processing & __init__: add context-aware Unicode pause-punctuation helpers (`is_pause_punctuation_at`, `text_has_internal_pause_punctuation`, `span_is_pause_punctuation`, `mark_starts_pause_punctuation`) and punctuation-guided Mode 2 timepoint targeting (`punctuationGuided`, `note_timepoint`, `set_shorten_internal_pauses`) in `PcmSilenceShortener`; cap leading silence on unpunctuated Mode 1 utterances (`shortenLeadingSilence`), trim unpunctuated end-of-utterance padding before `BreakCommand` and inline switches while preserving punctuated pauses in modes 0/1, skip `onMark` on punctuation-free segments, and sync active `noiseFloor` into RAM audio cache audibility checks.\n- synthDrivers & globalPlugins: deduplicate shared prompts and helpers via `show_missing_voices_prompt()`, `no_browser_runtime_message()`, `ChromeTtsBridge._connect_engine()`, `_invoke_main_frame_popup()`, `_sync_installed_select_all_checkbox()`, `_PAUSE_PARENS`, and `_trim_trailing_space_and_variation_index()`, and keep technical comments neutral without third-party or promotional references.\n- locale & doc: refine natural phrasing, administrative punctuation, and NVDA UI terminology in `vi`, `es`, and `zh_CN` UI/manifest catalogs (recompiling `.mo`) and `vi`, `es`, `zh_CN`, and `uk` user guides without altering `uk` UI strings; resync `#:` source line references across all 7 locale `nvda.po` files (`es`, `pt_BR`, `ru`, `uk`, `vi`, `zh_CN`, `zh_TW`).",
+      "sha": "c57caf4",
+      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/c57caf46bbe7894e1aa4d0681953228c2ef259cc"
+    },
+    {
+      "slug": "nvda-screen-reader",
+      "projectName": "NVDA Screen Reader",
+      "category": "Phần mềm tiếp cận",
+      "type": "Trình đọc màn hình",
+      "timestamp": "2026-12-07T03:24:28Z",
+      "date": "07/12/2026",
+      "summary": "Auto sort imports for new code and when removing noqa comments (#21252)",
+      "fullMessage": "Auto sort imports for new code and when removing noqa comments (#21252)\n\nSummary of the issue:\n\nwhen removing noqa I001 comments or writing new code, imports must be sorted through IDE tools or explicitly enabling autofixing for I001 when linting.\nDescription of user facing changes:\n\nnone\nDescription of developer facing changes:\n\nremoving noqa comments should auto lint.\nNew code should have sorted imports.\nDescription of development approach:\n\nRemoving I001 rule, existing code should be protected by noqa comments",
+      "sha": "e6a1535",
+      "url": "https://github.com/nvaccess/nvda/commit/e6a15350ac009aca0dd1ee3a0f92ef11d4b76e57"
+    },
+    {
+      "slug": "nvdaes-clip-contents-designer",
+      "projectName": "Cộng đồng Tây Ban Nha (Clip Contents Designer)",
+      "category": "Công cụ tiếp cận",
+      "type": "Addon Tây Ban Nha",
+      "timestamp": "2026-12-07T00:19:08Z",
+      "date": "07/12/2026",
+      "summary": "Update translations for clipContentsDesigner from Crowdin (Automatic Sync)",
+      "fullMessage": "Update translations for clipContentsDesigner from Crowdin (Automatic Sync)",
+      "sha": "11d39fb",
+      "url": "https://github.com/nvdaes/clipContentsDesigner/commit/11d39fb4591b2d07c1378868c96560b1a64d0421"
     },
     {
       "slug": "nvdajp-community",
@@ -27,18 +51,6 @@
       "url": "https://github.com/nvdajp/nvdajp/commit/f704b6e7c654f06c49756783eb2bb7972a06c129"
     },
     {
-      "slug": "nvda-screen-reader",
-      "projectName": "NVDA Screen Reader",
-      "category": "Phần mềm tiếp cận",
-      "type": "Trình đọc màn hình",
-      "timestamp": "2026-12-03T01:43:03Z",
-      "date": "03/12/2026",
-      "summary": "Beta to master (#21256)",
-      "fullMessage": "Beta to master (#21256)",
-      "sha": "d0891ff",
-      "url": "https://github.com/nvaccess/nvda/commit/d0891ffe05bfdd0d28ff25fbb240673a20b5c777"
-    },
-    {
       "slug": "nvdaru-unigram-plus",
       "projectName": "Cộng đồng Nga (UnigramPlus Telegram)",
       "category": "Tiện ích ứng dụng",
@@ -49,18 +61,6 @@
       "fullMessage": "UnigramPlus 6.1.5\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LGA3aGT4R67LxByrsEqMsq",
       "sha": "954ba2b",
       "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/954ba2bd9c04b66b6e62ee965c50bb20acd435a8"
-    },
-    {
-      "slug": "nvdaes-clip-contents-designer",
-      "projectName": "Cộng đồng Tây Ban Nha (Clip Contents Designer)",
-      "category": "Công cụ tiếp cận",
-      "type": "Addon Tây Ban Nha",
-      "timestamp": "2026-11-28T00:25:33Z",
-      "date": "28/11/2026",
-      "summary": "Update translations",
-      "fullMessage": "Update translations",
-      "sha": "24f35f8",
-      "url": "https://github.com/nvdaes/clipContentsDesigner/commit/24f35f82663b3ebed25e457a5740b1286ca30724"
     },
     {
       "slug": "nvda-network-optimizer",

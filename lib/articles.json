@@ -1,5 +1,221 @@
 [
   {
+    "id": "review-btBatterytics",
+    "addonId": "btBatterytics",
+    "addonName": "BT-Batterytics",
+    "version": "2.0.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: BT-Batterytics (Bản 2.0.0)",
+    "summary": "Thông tin chi tiết về tiện ích BT-Batterytics trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "07/12/2026",
+    "timestamp": "2026-12-07T07:08:33Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **NVDA_TH** phát triển theo giấy phép **GPL v2**.\n\nBT-Batterytics báo mức pin của các thiết bị Bluetooth, ghi nhớ mỗi thiết bị dùng được bao lâu giữa hai lần sạc, và hiện thống kê về điều đó. Đây là bản chỉnh sửa của BlueToothBatteryReport do haitun001 và cary-rowen viết.\n\nBáo cáo pin\nNhấn NVDA+Alt+B (NVDA+Shift+B trên máy tính không có pin, như máy tính để bàn) để nghe mức pin của mọi thiết bị Bluetooth mà Windows đọc được. Nhấn hai lần để sao chép báo cáo, ba lần để mở thiết lập. Bạn chọn thiết bị nào được báo cáo và có gồm loại kết nối, thời gian kết nối và âm lượng hay không.\n\nThống kê\nTiện ích đo mỗi thiết bị được kết nối bao lâu giữa hai lần sạc. Cửa sổ thống kê hiện, cho từng thiết bị và từng chu kỳ, thời gian kết nối, pin đã dùng, tốc độ hao pin, âm lượng trung bình, thời lượng ước tính khi sạc đầy, xu hướng và thời gian còn lại ước tính. Bạn có thể đặt tên cho thiết bị, viết ghi chú cho chu kỳ, chọn cột, và xuất ra clipboard hoặc tệp (văn bản, Markdown, CSV, JSON, HTML) kèm ghi chú giải thích các giá trị. Mở từ thiết lập, hoặc gán phím cho nó trong hộp thoại Cử chỉ nhập.\n\nCảnh báo\nMỗi thiết bị có thể có cảnh báo riêng: pin yếu, mức pin giảm, kết nối và ngắt kết nối, và hộp sạc của tai nghe không dây hoàn toàn. Chúng có thể được đọc lên, phát bằng tiếng bíp, hoặc phát bằng các tệp âm thanh mà bạn có thể thay thế.\n\nĐể tự phân tích, mức pin và âm lượng của từng thiết bị cũng có thể được ghi vào một tệp riêng. Mọi thứ được đặt trong thiết lập NVDA, ở mục BT-Batterytics. Dữ liệu nằm trên máy tính của bạn, trong thư mục cấu hình NVDA.\n\nGhi công: ý tưởng và việc kiểm thử với NVDA là của NVDATH. Mọi chỉnh sửa mã đều do Claude, trợ lý AI của Anthropic, viết theo hướng dẫn của NVDATH.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải BT-Batterytics](https://github.com/NVDATH/BT-Batterytics/releases/download/v2.0.0/btBatterytics-2.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/NVDATH/BT-Batterytics/",
+    "downloadUrl": "https://github.com/NVDATH/BT-Batterytics/releases/download/v2.0.0/btBatterytics-2.0.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-enhanceAudioManager",
+    "addonId": "enhanceAudioManager",
+    "addonName": "Enhance Audio Manager",
+    "version": "1.5",
+    "title": "Hướng dẫn và đánh giá tiện ích: Enhance Audio Manager (Bản 1.5)",
+    "summary": "Thông tin chi tiết về tiện ích Enhance Audio Manager trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "07/12/2026",
+    "timestamp": "2026-12-07T00:27:34Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **roundface** phát triển theo giấy phép **GPL v2**.\n\nManage Windows audio devices, application volume, and NVDA output devices from the keyboard.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Enhance Audio Manager](https://github.com/maydayrag/enhance-audio-manager/releases/download/v1.5/enhanceAudioManager-1.5.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/maydayrag/enhance-audio-manager",
+    "downloadUrl": "https://github.com/maydayrag/enhance-audio-manager/releases/download/v1.5/enhanceAudioManager-1.5.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-systrayList",
+    "addonId": "systrayList",
+    "addonName": "Danh Sách Khay Hệ Thống",
+    "version": "2026.12.06",
+    "title": "Hướng dẫn và đánh giá tiện ích: Danh Sách Khay Hệ Thống (Bản 2026.12.06)",
+    "summary": "Thông tin chi tiết về tiện ích Danh Sách Khay Hệ Thống trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "07/12/2026",
+    "timestamp": "2026-12-06T23:03:11Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Rui Batista** phát triển theo giấy phép **GPL v2**.\n\nNhấn NVDA+f11 để mở danh sách các biểu tượng trên khay hệ thống; nhấn nhanh hai lần để mở danh sách các biểu tượng trên thanh tác vụ.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.2**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Danh Sách Khay Hệ Thống](https://github.com/ragb/systrayList/releases/download/2026.12.06/systrayList-2026.12.06.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/ragb/systrayList",
+    "downloadUrl": "https://github.com/ragb/systrayList/releases/download/2026.12.06/systrayList-2026.12.06.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-soundWave",
+    "addonId": "soundWave",
+    "addonName": "soundWave: Faster-than-realtime text-to-audio renderer",
+    "version": "1.2.18",
+    "title": "Hướng dẫn và đánh giá tiện ích: soundWave: Faster-than-realtime text-to-audio renderer (Bản 1.2.18)",
+    "summary": "Thông tin chi tiết về tiện ích soundWave: Faster-than-realtime text-to-audio renderer trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "07/12/2026",
+    "timestamp": "2026-12-06T22:34:28Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Andre Louis** phát triển theo giấy phép **GPL v2**.\n\nRender text to an audio file using supported NVDA synthesizers.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải soundWave: Faster-than-realtime text-to-audio renderer](https://github.com/OnjLouis/soundWave/releases/download/v1.2.18/soundWave-1.2.18.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/OnjLouis/soundWave",
+    "downloadUrl": "https://github.com/OnjLouis/soundWave/releases/download/v1.2.18/soundWave-1.2.18.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-ricerca_testuale_accesso_digitale",
+    "addonId": "ricerca_testuale_accesso_digitale",
+    "addonName": "Text Search Accesso Digitale",
+    "version": "2.0.20",
+    "title": "Hướng dẫn và đánh giá tiện ích: Text Search Accesso Digitale (Bản 2.0.20)",
+    "summary": "Thông tin chi tiết về tiện ích Text Search Accesso Digitale trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "06/12/2026",
+    "timestamp": "2026-12-06T12:15:33Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Maurizio Barra** phát triển theo giấy phép **GPL v2**.\n\nFast and accessible text and document search across files, folders and entire storage drives for NVDA, with RSS/Atom and Thunderbird Feeds support, local search history, direct jump to line, precise Word paragraph navigation, native EML reading, audio preview, earcons feedback, bookmarks, multi-format export and direct printing.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Text Search Accesso Digitale](https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.20/ricerca_testuale_accesso_digitale-2.0.20.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale",
+    "downloadUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.20/ricerca_testuale_accesso_digitale-2.0.20.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-AutoLang",
+    "addonId": "AutoLang",
+    "addonName": "AutoLang",
+    "version": "2026.11.13",
+    "title": "Hướng dẫn và đánh giá tiện ích: AutoLang (Bản 2026.11.13)",
+    "summary": "Thông tin chi tiết về tiện ích AutoLang trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "06/12/2026",
+    "timestamp": "2026-12-06T10:54:08Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Narayan Raikar** phát triển theo giấy phép **GPL v2**.\n\nAutoLang is a multilingual virtual synthesizer for NVDA. It finds the language of the text from its script and reads each part with the synthesizer, voice, rate, pitch, volume and punctuation level that you chose for that language.\nAutoLang is made and maintained by Dr. Narayan B Raikar.\nIt is based on the MultiLang add-on written by Alexander Linkov (Kvark). Original project: https://gitverse.ru/kvark128/MultiLang\nLicense: GNU General Public License. See the file COPYING.txt in the add-on.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải AutoLang](https://github.com/narayan-b-raikar/AutoLang/releases/download/V2026.11.13/AutoLangV2026.11.13.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/narayan-b-raikar/AutoLang",
+    "downloadUrl": "https://github.com/narayan-b-raikar/AutoLang/releases/download/V2026.11.13/AutoLangV2026.11.13.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
     "id": "review-extraTools",
     "addonId": "extraTools",
     "addonName": "Extra Tools",
@@ -72,42 +288,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-btBatterytics",
-    "addonId": "btBatterytics",
-    "addonName": "BT-Batterytics",
-    "version": "1.0.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: BT-Batterytics (Bản 1.0.0)",
-    "summary": "Thông tin chi tiết về tiện ích BT-Batterytics trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "06/12/2026",
-    "timestamp": "2026-12-06T01:43:51Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **NVDA_TH** phát triển theo giấy phép **GPL v2**.\n\nBT-Batterytics báo mức pin của thiết bị Bluetooth, ghi nhớ thời lượng mỗi thiết bị dùng giữa hai lần sạc và hiển thị thống kê. Đây là bản sửa đổi của BlueToothBatteryReport do haitun001 và cary-rowen phát triển.\n\nBáo cáo pin\nNhấn NVDA+Alt+B (NVDA+Shift+B trên máy tính không có pin, như máy để bàn) để nghe mức pin của mọi thiết bị Bluetooth mà Windows đọc được. Nhấn hai lần để sao chép báo cáo vào bộ nhớ tạm, ba lần để mở thiết lập. Thứ tự đọc: đã kết nối, không rõ, chưa kết nối. Bạn chọn nhóm cần đọc và có kèm loại kết nối (Classic hoặc LE), thời gian kết nối hay không. Chỉ liệt kê được thiết bị báo mức pin cho Windows.\n\nThời gian kết nối và thống kê\nTiện ích đo thời gian mỗi thiết bị kết nối giữa hai lần sạc, giúp bạn biết thời lượng thực tế mỗi lần sạc. Với thiết bị thường không kết nối, chẳng hạn bàn phím cũng dùng đầu thu, có thể tính thời gian đã trôi qua thay thế. Cửa sổ thống kê hiển thị thời gian kết nối, pin đã dùng, tốc độ hao pin, ước tính dùng khi sạc đầy, xu hướng các chu kỳ gần nhất và thời gian còn lại cho từng thiết bị, từng chu kỳ sạc. Bạn có thể đặt tên riêng, sắp xếp danh sách, chọn cột và xuất thống kê vào bộ nhớ tạm hoặc tệp dạng văn bản thuần, Markdown, CSV, giá trị phân cách bằng tab, JSON hoặc HTML, hay mở báo cáo trong trình duyệt. Mở cửa sổ từ thiết lập hoặc gán phím cho lệnh Mở thống kê pin Bluetooth trong hộp thoại Cử chỉ đầu vào. Với thiết bị có mức pin giảm không đều, bạn có thể đặt mức pin thường sạc lại để ước tính sát thực tế.\n\nCảnh báo\nMỗi thiết bị có thể có cảnh báo riêng: pin yếu, mức pin giảm, kết nối và ngắt kết nối. Với tai nghe không dây hoàn toàn, tiện ích còn ước tính số lần sạc còn lại trong hộp và báo khi cần sạc hộp. Có thể đọc cảnh báo, phát hai tiếng bíp hoặc phát tệp âm thanh; bạn có thể thay tệp bằng âm thanh riêng. Cảnh báo pin yếu còn hiện hộp thoại cảnh báo. Kiểm tra nền chạy mỗi năm phút và thường xuyên hơn khi có thiết bị bật cảnh báo kết nối hoặc ngắt kết nối.\n\nMọi thiết lập nằm trong danh mục BT-Batterytics của thiết lập NVDA. Bản ghi ở trên máy bạn, trong thư mục cấu hình NVDA.\n\nGhi công: ý tưởng và thử nghiệm với NVDA do NVDATH thực hiện. Mọi sửa đổi mã nguồn tiện ích gốc do Claude, trợ lý AI của Anthropic, viết theo chỉ dẫn của NVDATH.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải BT-Batterytics](https://github.com/NVDATH/BT-Batterytics/releases/download/v1.0.0/btBatterytics-1.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/NVDATH/BT-Batterytics/",
-    "downloadUrl": "https://github.com/NVDATH/BT-Batterytics/releases/download/v1.0.0/btBatterytics-1.0.0.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-voiceProfiles",
     "addonId": "voiceProfiles",
     "addonName": "Voice Profiles",
@@ -141,42 +321,6 @@
     ],
     "repoUrl": "https://github.com/adamsamec/VoiceProfiles/tree/main/addon",
     "downloadUrl": "https://github.com/adamsamec/VoiceProfiles/raw/main/dist/VoiceProfiles-1.0.0.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-ricerca_testuale_accesso_digitale",
-    "addonId": "ricerca_testuale_accesso_digitale",
-    "addonName": "Text Search Accesso Digitale",
-    "version": "2.0.19",
-    "title": "Hướng dẫn và đánh giá tiện ích: Text Search Accesso Digitale (Bản 2.0.19)",
-    "summary": "Thông tin chi tiết về tiện ích Text Search Accesso Digitale trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "06/12/2026",
-    "timestamp": "2026-12-05T20:47:46Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Maurizio Barra** phát triển theo giấy phép **GPL v2**.\n\nFast and accessible text and document search across files, folders and entire storage drives for NVDA, with RSS/Atom and Thunderbird Feeds support, local search history, direct jump to line, precise Word paragraph navigation, native EML reading, audio preview, earcons feedback, bookmarks, multi-format export and direct printing.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Text Search Accesso Digitale](https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.19/ricerca_testuale_accesso_digitale-2.0.19.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale",
-    "downloadUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.19/ricerca_testuale_accesso_digitale-2.0.19.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -3672,42 +3816,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-enhanceAudioManager",
-    "addonId": "enhanceAudioManager",
-    "addonName": "Enhance Audio Manager",
-    "version": "1.4",
-    "title": "Hướng dẫn và đánh giá tiện ích: Enhance Audio Manager (Bản 1.4)",
-    "summary": "Thông tin chi tiết về tiện ích Enhance Audio Manager trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "17/11/2026",
-    "timestamp": "2026-11-17T02:53:13Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **roundface** phát triển theo giấy phép **GPL v2**.\n\nManage Windows audio devices, application volume, and NVDA output devices from the keyboard.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Enhance Audio Manager](https://github.com/maydayrag/enhance-audio-manager/releases/download/v1.4/enhanceAudioManager-1.4.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/maydayrag/enhance-audio-manager",
-    "downloadUrl": "https://github.com/maydayrag/enhance-audio-manager/releases/download/v1.4/enhanceAudioManager-1.4.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-thunderbirdPlusG5",
     "addonId": "thunderbirdPlusG5",
     "addonName": "Thunderbird+ G5.1 (TB >= 140)",
@@ -5433,42 +5541,6 @@
     ],
     "repoUrl": "https://github.com/danijel-baricevic/DerDieDasPlusVerben",
     "downloadUrl": "https://github.com/danijel-baricevic/DerDieDasPlusVerben/releases/download/v1.2.1/derDieDasPlusVerben-1.2.1.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-soundWave",
-    "addonId": "soundWave",
-    "addonName": "soundWave: Faster-than-realtime text-to-audio renderer",
-    "version": "1.2.17",
-    "title": "Hướng dẫn và đánh giá tiện ích: soundWave: Faster-than-realtime text-to-audio renderer (Bản 1.2.17)",
-    "summary": "Thông tin chi tiết về tiện ích soundWave: Faster-than-realtime text-to-audio renderer trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "03/11/2026",
-    "timestamp": "2026-11-03T13:52:15Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Andre Louis** phát triển theo giấy phép **GPL v2**.\n\nRender text to an audio file using supported NVDA synthesizers.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải soundWave: Faster-than-realtime text-to-audio renderer](https://github.com/OnjLouis/soundWave/releases/download/v1.2.17/soundWave-1.2.17.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/OnjLouis/soundWave",
-    "downloadUrl": "https://github.com/OnjLouis/soundWave/releases/download/v1.2.17/soundWave-1.2.17.nvda-addon",
     "license": "GPL v2"
   },
   {
