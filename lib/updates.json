@@ -1,30 +1,54 @@
 {
-  "lastChecked": "2026-12-07T07:42:22.889Z",
-  "lastCheckedVN": "07/12/2026",
+  "lastChecked": "2026-12-08T10:42:21.118Z",
+  "lastCheckedVN": "08/12/2026",
   "items": [
+    {
+      "slug": "nvdajp-community",
+      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
+      "category": "Bản địa hóa & Giọng đọc",
+      "type": "NVDA Nhật Bản",
+      "timestamp": "2026-12-08T03:07:04Z",
+      "date": "08/12/2026",
+      "summary": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21275)",
+      "fullMessage": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21275)",
+      "sha": "f2f2435",
+      "url": "https://github.com/nvdajp/nvdajp/commit/f2f2435d90eeafb5af4ba099468ced7c1bf6a135"
+    },
+    {
+      "slug": "nvdaru-unigram-plus",
+      "projectName": "Cộng đồng Nga (UnigramPlus Telegram)",
+      "category": "Tiện ích ứng dụng",
+      "type": "Addon Nga",
+      "timestamp": "2026-12-07T14:58:18Z",
+      "date": "07/12/2026",
+      "summary": "sr: use Unigram's Cyrillic strings for chat-list status markers",
+      "fullMessage": "sr: use Unigram's Cyrillic strings for chat-list status markers\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LGA3aFML6Wrekezurw6UdS",
+      "sha": "5084fc9",
+      "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/5084fc9077bc91b8a22c70a7ca2938aa54c9e57c"
+    },
     {
       "slug": "google-tts-for-nvda",
       "projectName": "Google TTS for NVDA",
       "category": "Bộ đọc tiếng nói",
       "type": "Addon NVDA",
-      "timestamp": "2026-12-07T05:02:14Z",
+      "timestamp": "2026-12-07T08:56:48Z",
       "date": "07/12/2026",
-      "summary": "Refine pause shortening, deduplicate helpers, balance tests, and polish locales",
-      "fullMessage": "Refine pause shortening, deduplicate helpers, balance tests, and polish locales\n\n- synthDrivers/speech_processing & __init__: add context-aware Unicode pause-punctuation helpers (`is_pause_punctuation_at`, `text_has_internal_pause_punctuation`, `span_is_pause_punctuation`, `mark_starts_pause_punctuation`) and punctuation-guided Mode 2 timepoint targeting (`punctuationGuided`, `note_timepoint`, `set_shorten_internal_pauses`) in `PcmSilenceShortener`; cap leading silence on unpunctuated Mode 1 utterances (`shortenLeadingSilence`), trim unpunctuated end-of-utterance padding before `BreakCommand` and inline switches while preserving punctuated pauses in modes 0/1, skip `onMark` on punctuation-free segments, and sync active `noiseFloor` into RAM audio cache audibility checks.\n- synthDrivers & globalPlugins: deduplicate shared prompts and helpers via `show_missing_voices_prompt()`, `no_browser_runtime_message()`, `ChromeTtsBridge._connect_engine()`, `_invoke_main_frame_popup()`, `_sync_installed_select_all_checkbox()`, `_PAUSE_PARENS`, and `_trim_trailing_space_and_variation_index()`, and keep technical comments neutral without third-party or promotional references.\n- locale & doc: refine natural phrasing, administrative punctuation, and NVDA UI terminology in `vi`, `es`, and `zh_CN` UI/manifest catalogs (recompiling `.mo`) and `vi`, `es`, `zh_CN`, and `uk` user guides without altering `uk` UI strings; resync `#:` source line references across all 7 locale `nvda.po` files (`es`, `pt_BR`, `ru`, `uk`, `vi`, `zh_CN`, `zh_TW`).",
-      "sha": "c57caf4",
-      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/c57caf46bbe7894e1aa4d0681953228c2ef259cc"
+      "summary": "Add Code of Conduct",
+      "fullMessage": "Add Code of Conduct\n\n- Add CODE_OF_CONDUCT.md based on Contributor Covenant v2.1 with the maintainer contact email for enforcement reports.",
+      "sha": "5f78519",
+      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/5f78519a6c3baf05ef4c6f6564b55397288c7a76"
     },
     {
       "slug": "nvda-screen-reader",
       "projectName": "NVDA Screen Reader",
       "category": "Phần mềm tiếp cận",
       "type": "Trình đọc màn hình",
-      "timestamp": "2026-12-07T03:24:28Z",
+      "timestamp": "2026-12-07T07:52:08Z",
       "date": "07/12/2026",
-      "summary": "Auto sort imports for new code and when removing noqa comments (#21252)",
-      "fullMessage": "Auto sort imports for new code and when removing noqa comments (#21252)\n\nSummary of the issue:\n\nwhen removing noqa I001 comments or writing new code, imports must be sorted through IDE tools or explicitly enabling autofixing for I001 when linting.\nDescription of user facing changes:\n\nnone\nDescription of developer facing changes:\n\nremoving noqa comments should auto lint.\nNew code should have sorted imports.\nDescription of development approach:\n\nRemoving I001 rule, existing code should be protected by noqa comments",
-      "sha": "e6a1535",
-      "url": "https://github.com/nvaccess/nvda/commit/e6a15350ac009aca0dd1ee3a0f92ef11d4b76e57"
+      "summary": "Keep the installed configuration when an earlier NVDA installer can't load it (#21031)",
+      "fullMessage": "Keep the installed configuration when an earlier NVDA installer can't load it (#21031)\n\nFixes #18905\n\n### Summary of the issue:\n\nThe NVDA installer (launcher) uses the installed copy's configuration.\nIf that configuration was saved by a newer version of NVDA, an earlier\ninstaller may not be able to load it.\nThe installer then treats the file as corrupted: it renames `nvda.ini`\nto `nvda.ini.corrupted.bak` and continues with factory defaults.\nSo just running an earlier installer, even only to create a portable\ncopy, resets the installed copy's configuration.\n\n### Description of user facing changes:\n\n* When the installer can't load the configuration, it uses factory\ndefaults without changing the file.\nThe startup message says the configuration could not be loaded, possibly\nbecause a newer version of NVDA saved it, instead of saying it has been\nreset.\n* If the user chooses to install that earlier version, the warning about\ninstalling an earlier version also says their configuration will be\nreset to factory defaults.\n\n### Description of developer facing changes:\n\nNone.\n\n### Description of development approach:\n\n* In `ConfigManager._initBaseConf`, when the configuration can't be\nloaded, factory defaults are loaded once before logging, because\nhandling a logged error reads the configuration, which is empty while\nreverting to the saved configuration.\n* Only copies where `NVDAState.shouldWriteToDisk()` is `True` back up\nand reset `nvda.ini`; non-writable copies (such as the launcher and\nsecure mode) leave the file unchanged.\n* `InstallingOverNewerVersionDialog` adds the reset warning when running\nas the launcher with `config.conf.baseConfigError` set.\n`PortableCopyOverNewerVersionDialog` doesn't, as a portable copy has its\nown configuration.\n\n### Testing strategy:\n\n* Unit tests cover the launcher, a normal copy and secure mode loading\nan invalid configuration, reverting in both the launcher and a writable\ncopy, and the warning text.\n* Manual testing with this PR's launcher, run in Windows Sandbox with\nNVDA alpha 58175 installed, and an `nvda.ini` that fails validation:\n- [x] Exit at the launcher dialog: `nvda.ini` is unchanged and no backup\nis created.\n- [x] Continue running: the new message appears, and the file is\nunchanged after exit.\n- [x] Revert to saved configuration, reset to factory defaults, and\nsave: NVDA keeps working and nothing is written.\n- [x] Create a portable copy: the copy is created and the file is\nunchanged.\n- [x] Install: the warning includes the reset paragraph. With a valid\nconfiguration, it doesn't.\n- [x] Replace a newer portable copy: the warning doesn't include the\nreset paragraph.\n- [x] `--secure`, and the installed copy's configuration without\n`--config-path`: the file is unchanged.\n- [x] Install and proceed: the installed earlier copy resets the\nconfiguration and backs up the original, as the warning says.\n\n### Known issues with pull request:\n\nNone.",
+      "sha": "237ebcc",
+      "url": "https://github.com/nvaccess/nvda/commit/237ebcc6048bee956030b40c9ab8384dd628bcc3"
     },
     {
       "slug": "nvdaes-clip-contents-designer",
@@ -37,30 +61,6 @@
       "fullMessage": "Update translations for clipContentsDesigner from Crowdin (Automatic Sync)",
       "sha": "11d39fb",
       "url": "https://github.com/nvdaes/clipContentsDesigner/commit/11d39fb4591b2d07c1378868c96560b1a64d0421"
-    },
-    {
-      "slug": "nvdajp-community",
-      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
-      "category": "Bản địa hóa & Giọng đọc",
-      "type": "NVDA Nhật Bản",
-      "timestamp": "2026-12-03T05:46:35Z",
-      "date": "03/12/2026",
-      "summary": "Merge pull request #795 from nvdajp/fix/betajp-notepadpp-ime-candidate-792",
-      "fullMessage": "Merge pull request #795 from nvdajp/fix/betajp-notepadpp-ime-candidate-792\n\nfix(notepadPlusPlus): do not overlay NppEdit on IME virtual objects (#792)",
-      "sha": "f704b6e",
-      "url": "https://github.com/nvdajp/nvdajp/commit/f704b6e7c654f06c49756783eb2bb7972a06c129"
-    },
-    {
-      "slug": "nvdaru-unigram-plus",
-      "projectName": "Cộng đồng Nga (UnigramPlus Telegram)",
-      "category": "Tiện ích ứng dụng",
-      "type": "Addon Nga",
-      "timestamp": "2026-12-01T18:52:03Z",
-      "date": "02/12/2026",
-      "summary": "UnigramPlus 6.1.5",
-      "fullMessage": "UnigramPlus 6.1.5\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LGA3aGT4R67LxByrsEqMsq",
-      "sha": "954ba2b",
-      "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/954ba2bd9c04b66b6e62ee965c50bb20acd435a8"
     },
     {
       "slug": "nvda-network-optimizer",
