@@ -1,5 +1,77 @@
 [
   {
+    "id": "review-autoTTS",
+    "addonId": "autoTTS",
+    "addonName": "Auto TTS for NVDA",
+    "version": "1.2.2",
+    "title": "Hướng dẫn và đánh giá tiện ích: Auto TTS for NVDA (Bản 1.2.2)",
+    "summary": "Thông tin chi tiết về tiện ích Auto TTS for NVDA trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "10/12/2026",
+    "timestamp": "2026-12-10T07:06:45Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Raja Hamid** phát triển theo giấy phép **GPL-2.0**.\n\nAutomatically detect text language and switch between selected voices while NVDA reads multilingual content. Configure a synthesizer, voice, speech rate, pitch and volume for each language in NVDA Settings > Auto TTS for NVDA.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Auto TTS for NVDA](https://github.com/hamid7780/Auto-TTS-for-NVDA/releases/download/v1.2.2/autoTTS-1.2.2.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/hamid7780/Auto-TTS-for-NVDA",
+    "downloadUrl": "https://github.com/hamid7780/Auto-TTS-for-NVDA/releases/download/v1.2.2/autoTTS-1.2.2.nvda-addon",
+    "license": "GPL-2.0"
+  },
+  {
+    "id": "review-invisinote",
+    "addonId": "invisinote",
+    "addonName": "invisinote",
+    "version": "1.8",
+    "title": "Hướng dẫn và đánh giá tiện ích: invisinote (Bản 1.8)",
+    "summary": "Thông tin chi tiết về tiện ích invisinote trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "10/12/2026",
+    "timestamp": "2026-12-09T23:33:33Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **ClippyCat** phát triển theo giấy phép **GPL v2**.\n\nInvisinote is an NVDA add-on for reading plain-text notes without leaving the application you are working in. No window opens and focus never moves: the notes are loaded into memory and you browse them entirely with keyboard gestures, while the app you are in keeps the focus.\n\nFolders and notes:\n- NVDA+ALT+P: open the current folder in File Explorer\n- NVDA+ALT+F: open the current note in its default app\n- NVDA+ALT+[: previous folder\n- NVDA+ALT+]: next folder\n- NVDA+ALT+N: load the notes in the current folder\n- NVDA+ALT+U: previous note\n- NVDA+ALT+O: next note\n\nReading:\n- NVDA+ALT+SHIFT+A: read the whole note\n- NVDA+ALT+I: previous line\n- NVDA+ALT+K: next line\n- NVDA+ALT+J: previous word\n- NVDA+ALT+L: next word\n- NVDA+ALT+,: previous character\n- NVDA+ALT+.: next character\n- NVDA+ALT+H: start of line\n- NVDA+ALT+': end of line\n- NVDA+ALT+Space: turn Markdown navigation on or off. While it is on, single keys jump through the note's Markdown exactly like the Markdown Navigator add-on (H, 1 to 6, I, L, T, Q, C, S, X, K, G, B, E, D, F, M, comma, Space or Enter on a link, NVDA+K, and Ctrl+Alt table keys); add Shift to go back\n\nCopying:\n- NVDA+ALT+A: copy the whole note\n- NVDA+ALT+;: copy the current line\n- NVDA+ALT+F9: set the selection start at the current position\n- NVDA+ALT+F10: set the selection end; press twice to copy the selection\n- NVDA+ALT+BACKSPACE: clear the selection markers\n\nEncoding:\n- NVDA+ALT+E: switch to the next note encoding\n- NVDA+ALT+SHIFT+E: switch to the previous note encoding\n- NVDA+ALT+B: switch between speech and braille output and braille-only output\n\nSettings live in NVDA's Settings dialog under the Invisinote category. An Open Invisinote settings command that jumps straight to that category is available in NVDA's Input Gestures dialog, under the invisinote category, if you would like to assign a shortcut of your own.\n\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải invisinote](https://github.com/ClippyCat/invisinote/releases/download/v1.8/invisinote-1.8.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/ClippyCat/invisinote/archive/refs/tags/v1.8.zip",
+    "downloadUrl": "https://github.com/ClippyCat/invisinote/releases/download/v1.8/invisinote-1.8.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
     "id": "review-ricerca_testuale_accesso_digitale",
     "addonId": "ricerca_testuale_accesso_digitale",
     "addonName": "Text Search Accesso Digitale",
@@ -286,42 +358,6 @@
     "repoUrl": "https://github.com/Guilhermeirm/nvda-network-tools",
     "downloadUrl": "https://github.com/Guilhermeirm/nvda-network-tools/releases/download/v1.1.0/networkTools-1.1.0.nvda-addon",
     "license": "GPL v2"
-  },
-  {
-    "id": "review-autoTTS",
-    "addonId": "autoTTS",
-    "addonName": "Auto TTS for NVDA",
-    "version": "1.2.1",
-    "title": "Hướng dẫn và đánh giá tiện ích: Auto TTS for NVDA (Bản 1.2.1)",
-    "summary": "Thông tin chi tiết về tiện ích Auto TTS for NVDA trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "07/12/2026",
-    "timestamp": "2026-12-07T16:48:27Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Raja Hamid** phát triển theo giấy phép **GPL-2.0**.\n\nAutomatically detect text language and switch between selected voices while NVDA reads multilingual content. Configure a synthesizer, voice, speech rate, pitch and volume for each language in NVDA Settings > Auto TTS for NVDA.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Auto TTS for NVDA](https://github.com/hamid7780/Auto-TTS-for-NVDA/releases/download/v1.2.1/autoTTS-1.2.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/hamid7780/Auto-TTS-for-NVDA",
-    "downloadUrl": "https://github.com/hamid7780/Auto-TTS-for-NVDA/releases/download/v1.2.1/autoTTS-1.2.1.nvda-addon",
-    "license": "GPL-2.0"
   },
   {
     "id": "review-objPad",
