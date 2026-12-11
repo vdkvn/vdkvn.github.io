@@ -149,7 +149,7 @@ p {
 .access-section { background: var(--green-soft); }
 .access-section h2 { font-size: 1.5rem; }
 .access-section p:last-child { margin-bottom: 0; }
-.site-footer { padding-block: 1.5rem; border-top: 1px solid var(--line); }
+.site-footer { padding-block: 1.5rem 5rem; border-top: 1px solid var(--line); }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; font-size: .9375rem; }
 .footer-inner p { margin: 0; }
 .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
@@ -331,7 +331,7 @@ kbd { font-family: inherit; font-size: .9375rem; white-space: normal; }
   align-items: flex-start;
   gap: .85rem;
 }
-.notice-item strong {
+.notice-item > div > strong {
   display: block;
   font-size: 1rem;
   color: #2e261d;
@@ -554,7 +554,10 @@ kbd { font-family: inherit; font-size: .9375rem; white-space: normal; }
   color: var(--muted-ink);
   line-height: 1.55;
   margin: 0 0 1rem;
-  flex-grow: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .addon-shortcut-box {
@@ -929,7 +932,10 @@ kbd { font-family: inherit; font-size: .9375rem; white-space: normal; }
   color: var(--muted-ink);
   line-height: 1.55;
   margin-bottom: 0.85rem;
-  flex-grow: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .recent-addon-author {

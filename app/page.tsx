@@ -12,7 +12,7 @@ import {
   Store,
   Wifi,
 } from "lucide-react";
-import Link from "next/link";
+import { AppLink as Link } from "@/components/AppLink";
 import { SiteFooter, SiteHeader } from "@/components/SiteNavigation";
 import { allAddonsList } from "@/lib/addons-data";
 import { projectsDetailList } from "@/lib/projects-data";
@@ -39,7 +39,7 @@ export default function Home() {
           <div className="shell hero-copy">
             <p className="eyebrow">Dự án của Khánh · Tiện ích cộng đồng NVDA</p>
             <h1 id="hero-title">Công nghệ dễ tiếp cận,<br />bắt đầu từ việc hằng ngày.</h1>
-            <p className="hero-lead">Tìm và tải tiện ích cho NVDA, cập nhật bản NVDA mới nhất và xem hướng dẫn bằng tiếng Việt. Tra cứu nhanh hơn 530+ add-on với đầy đủ thông tin phím tắt và ghi chú cài đặt.</p>
+            <p className="hero-lead">Tìm và tải tiện ích cho NVDA, cập nhật bản NVDA mới nhất và xem hướng dẫn bằng tiếng Việt. Tra cứu nhanh {allAddonsList.length}+ add-on với đầy đủ thông tin phím tắt và ghi chú cài đặt.</p>
             
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.85rem", marginTop: "1rem" }}>
               <a 
@@ -50,7 +50,7 @@ export default function Home() {
                 <Download size={18} aria-hidden="true" /> Tải NVDA 2026.2 mới nhất (61.5 MB)
               </a>
               <Link className="button button-secondary" href="/kho-addon">
-                Khám phá Kho 530+ Add-on <ArrowRight size={18} aria-hidden="true" />
+                Khám phá Kho {allAddonsList.length}+ Add-on <ArrowRight size={18} aria-hidden="true" />
               </Link>
             </div>
 
@@ -144,7 +144,7 @@ export default function Home() {
 
             <div style={{ marginTop: "1.75rem", textAlign: "center" }}>
               <Link href="/kho-addon" className="button button-secondary">
-                <Store size={18} aria-hidden="true" /> Xem toàn bộ 530+ tiện ích tại Kho Add-on <ArrowRight size={17} aria-hidden="true" />
+                <Store size={18} aria-hidden="true" /> Xem toàn bộ {allAddonsList.length}+ tiện ích tại Kho Add-on <ArrowRight size={17} aria-hidden="true" />
               </Link>
             </div>
           </div>

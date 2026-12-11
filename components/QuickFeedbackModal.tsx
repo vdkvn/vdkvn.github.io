@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { AlertTriangle, CheckCircle2, MessageSquare, Send, X } from "lucide-react";
+import { AlertTriangle, MessageSquare, Send, X } from "lucide-react";
 
 export function QuickFeedbackModal() {
   const [isOpen, setIsOpen] = useState(false);
@@ -15,6 +15,17 @@ export function QuickFeedbackModal() {
       setPageUrl(window.location.href);
     }
   }, []);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setIsOpen(false);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isOpen]);
 
   const issueLabels: Record<string, string> = {
     link_error: "Đường dẫn hỏng (Link chết / lỗi 404)",
@@ -92,16 +103,17 @@ export function QuickFeedbackModal() {
 
             <form
               className="article-modal-body"
+              style={{ padding: "1.25rem 1.5rem" }}
               onSubmit={(e) => {
                 e.preventDefault();
                 window.location.href = mailtoUrl;
               }}
             >
-              <p style={{ fontSize: "0.9375rem", color: "var(--muted-ink)", marginBottom: "1.25rem" }}>
+              <p style={{ fontSize: "0.9rem", color: "var(--muted-ink)", margin: "0 0 0.9rem" }}>
                 Khánh sẽ kiểm tra và khắc phục ngay khi nhận được thông báo. Bạn có thể gửi nhanh qua Email hoặc đăng lên GitHub.
               </p>
 
-              <div style={{ marginBottom: "1.1rem" }}>
+              <div style={{ marginBottom: "0.85rem" }}>
                 <label htmlFor="issue-type-select" style={{ display: "block", fontWeight: 650, marginBottom: "0.4rem", fontSize: "0.9375rem" }}>
                   Bạn đang gặp vấn đề gì?
                 </label>
@@ -118,7 +130,7 @@ export function QuickFeedbackModal() {
                 </select>
               </div>
 
-              <div style={{ marginBottom: "1.1rem" }}>
+              <div style={{ marginBottom: "0.85rem" }}>
                 <label htmlFor="issue-page-input" style={{ display: "block", fontWeight: 650, marginBottom: "0.4rem", fontSize: "0.9375rem" }}>
                   Trang gặp sự cố
                 </label>
@@ -131,13 +143,13 @@ export function QuickFeedbackModal() {
                 />
               </div>
 
-              <div style={{ marginBottom: "1.1rem" }}>
+              <div style={{ marginBottom: "0.85rem" }}>
                 <label htmlFor="issue-desc-textarea" style={{ display: "block", fontWeight: 650, marginBottom: "0.4rem", fontSize: "0.9375rem" }}>
                   Mô tả sự cố (nếu có)
                 </label>
                 <textarea
                   id="issue-desc-textarea"
-                  rows={3}
+                  rows={2}
                   placeholder="Ví dụ: Bấm tải file addon nhưng báo không tìm thấy, hoặc phím nào khó bấm..."
                   value={description}
                   onChange={(e) => setDescription(e.target.value)}
@@ -145,7 +157,7 @@ export function QuickFeedbackModal() {
                 />
               </div>
 
-              <div style={{ marginBottom: "1.25rem" }}>
+              <div style={{ marginBottom: "0.95rem" }}>
                 <label htmlFor="issue-contact-input" style={{ display: "block", fontWeight: 650, marginBottom: "0.4rem", fontSize: "0.9375rem" }}>
                   Email hoặc Facebook của bạn (tùy chọn)
                 </label>

@@ -1,5 +1,5 @@
 import { AlertCircle, Compass, Home, Mail } from "lucide-react";
-import Link from "next/link";
+import { AppLink as Link } from "@/components/AppLink";
 import { SiteFooter, SiteHeader } from "@/components/SiteNavigation";
 
 export const metadata = {

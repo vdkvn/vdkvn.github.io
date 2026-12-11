@@ -1,7 +1,7 @@
 import { projectsDetailList } from "@/lib/projects-data";
 import { SiteFooter, SiteHeader } from "@/components/SiteNavigation";
 import { notFound } from "next/navigation";
-import Link from "next/link";
+import { AppLink as Link } from "@/components/AppLink";
 import { Download, ExternalLink } from "lucide-react";
 
 export function ProjectDetailPageView({ slug }: { slug: string }) {

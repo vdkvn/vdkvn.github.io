@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { QuickFeedbackModal } from "@/components/QuickFeedbackModal";
+import { allAddonsList } from "@/lib/addons-data";
 import "./globals.css";
 
 const siteUrl = "https://vdk.is-a.dev";
 const siteTitle = "Võ Duy Khánh | Kho Tiện Ích NVDA Việt Nam & Quốc Tế";
+const addonCount = allAddonsList.length;
 const siteDescription =
-  "Kho tiện ích bổ trợ NVDA dành cho người khiếm thị: hơn 530+ add-on từ Cửa hàng chính thức và cộng đồng quốc tế. Tải NVDA mới nhất, tìm phím tắt và xem hướng dẫn sử dụng tiếng Việt.";
+  `Kho tiện ích bổ trợ NVDA dành cho người khiếm thị: ${addonCount}+ add-on từ Cửa hàng chính thức và cộng đồng quốc tế. Tải NVDA mới nhất, tìm phím tắt và xem hướng dẫn sử dụng tiếng Việt.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -138,7 +140,7 @@ const jsonLdSchema = {
           applicationCategory: "UtilitiesApplication",
           operatingSystem: "Windows 10, Windows 11",
           url: "https://vdk.is-a.dev/kho-addon/",
-          description: "Kho lưu trữ hơn 530 tiện ích bổ trợ cho NVDA với phân loại tự động và AI đánh giá chuyên sâu.",
+          description: `Kho lưu trữ ${addonCount}+ tiện ích bổ trợ cho NVDA với phân loại tự động và ghi chú hướng dẫn chi tiết.`,
           offers: {
             "@type": "Offer",
             price: "0",
@@ -229,12 +231,6 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdSchema) }}
-        />
-        {/* Cloudflare Web Analytics: Nhẹ ~5KB, không lưu cookie cá nhân, bảo vệ quyền riêng tư tuyệt đối */}
-        <script
-          defer
-          src="https://static.cloudflareinsights.com/beacon.min.js"
-          data-cf-beacon='{"token": "a0c2295fa9664f92a81cde1a055d8916"}'
         />
       </head>
       <body>

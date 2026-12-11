@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import {
   BookOpen,
   Compass,
@@ -12,10 +12,44 @@ import {
   Sparkles,
   Store,
 } from "lucide-react";
-import Link from "next/link";
+import { AppLink as Link } from "@/components/AppLink";
 import { SiteFooter, SiteHeader } from "@/components/SiteNavigation";
 import { AddonItem, allAddonsList } from "@/lib/addons-data";
 import articlesJson from "@/lib/articles.json";
+
+function renderInlineMarkdown(text: string): ReactNode[] {
+  const tokenRegex = /(\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|\*\*([^*]+)\*\*)/g;
+  const parts: ReactNode[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = tokenRegex.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push(text.slice(lastIndex, match.index));
+    }
+    if (match[2] && match[3]) {
+      parts.push(
+        <a
+          key={`link-${match.index}`}
+          href={match[3]}
+          target="_blank"
+          rel="noreferrer"
+          style={{ color: "var(--green-dark)", textDecoration: "underline", fontWeight: 600 }}
+        >
+          {match[2]}
+        </a>
+      );
+    } else if (match[4]) {
+      parts.push(<strong key={`bold-${match.index}`}>{match[4]}</strong>);
+    }
+    lastIndex = tokenRegex.lastIndex;
+  }
+
+  if (lastIndex < text.length) {
+    parts.push(text.slice(lastIndex));
+  }
+  return parts;
+}
 
 export default function KhoAddonPage() {
   const [search, setSearch] = useState("");
@@ -25,6 +59,27 @@ export default function KhoAddonPage() {
   const [sortBy, setSortBy] = useState<"newest" | "name">("newest");
   const [visibleCount, setVisibleCount] = useState(48);
   const [selectedArticle, setSelectedArticle] = useState<any | null>(null);
+
+  useEffect(() => {
+    if (typeof window !== "undefined") {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get("q");
+      if (q) {
+        setSearch(q);
+      }
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!selectedArticle) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setSelectedArticle(null);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [selectedArticle]);
 
   const filteredAddons = useMemo(() => {
     const list = allAddonsList.filter((item) => {
@@ -536,7 +591,7 @@ export default function KhoAddonPage() {
                     <div
                       style={{ whiteSpace: "pre-line", lineHeight: "1.65", color: "#334155", fontSize: "0.95rem" }}
                     >
-                      {sec.content}
+                      {renderInlineMarkdown(sec.content)}
                     </div>
                   </section>
                 ))}
