@@ -1,18 +1,18 @@
 {
-  "lastChecked": "2026-12-10T14:09:33.107Z",
-  "lastCheckedVN": "10/12/2026",
+  "lastChecked": "2026-12-11T08:15:57.133Z",
+  "lastCheckedVN": "11/12/2026",
   "items": [
     {
       "slug": "nvda-screen-reader",
       "projectName": "NVDA Screen Reader",
       "category": "Phần mềm tiếp cận",
       "type": "Trình đọc màn hình",
-      "timestamp": "2026-12-10T02:35:28Z",
-      "date": "10/12/2026",
-      "summary": "Fix OneCore speech staying silent after its audio player fails to open (#21213)",
-      "fullMessage": "Fix OneCore speech staying silent after its audio player fails to open (#21213)\n\nFixes #21212\nSummary of the issue:\n\nIf OneCore cannot create its audio player the first time it speaks, the OSError from nvwave.WavePlayer escapes _callback().\n_isProcessing then stays True, so all later speech is only queued.\nOneCore stays silent until NVDA is restarted, even after an audio device becomes available.\nThis happens, for example, when NVDA starts in a Remote Desktop session without remote audio.\nDescription of user facing changes:\n\nOneCore speaks again once an audio device becomes available.\nDescription of developer facing changes:\n\nNone.\nDescription of development approach:\n\nIn synthDrivers/oneCore.py:\n\n    _callback() catches the OSError from _maybeInitPlayer(), logs it and continues with the queue.\n    _processQueue() resets _isProcessing when there is no player and nothing is queued.\n\nA missing audio device is not counted as a synthesizer failure.\nOtherwise NVDA would switch to another synthesizer, which cannot play audio either.",
-      "sha": "161905d",
-      "url": "https://github.com/nvaccess/nvda/commit/161905d38f5cc622bf7d9da1b9759824180e4d93"
+      "timestamp": "2026-12-11T03:40:27Z",
+      "date": "11/12/2026",
+      "summary": "Fixed an issue where updates were blocked when launching the speech viewer without moving the mouse. (#21271)",
+      "fullMessage": "Fixed an issue where updates were blocked when launching the speech viewer without moving the mouse. (#21271)\n\nFixes: #21265\n\n### Summary of the issue:\n\nWhen the Speech Viewer is launched, if the mouse is hovering over the\nSpeech Viewer without moving, this will prevent updates from occurring.\n\n### Description of user facing changes:\n\nWhen the Speech Viewer is launched, if the mouse is over the Speech\nViewer, keeping it stationary will not prevent updates from occurring.\n\n### Description of developer facing changes:\n\n### Description of development approach:\n\nRecord the initial mouse position when the Speech Viewer is initialized,\nand check whether the mouse has moved in the mouse move event of the\ntext control.\n\n### Testing strategy:\n\nManual Testing:\n\nSet up a gesture to launch the Speech Viewer.\n\n1.  Move the mouse to the location where the Speech Viewer will appear.\n2. Use the gesture to open the Speech Viewer.\n3.  Perform some actions using the keyboard.\n4.  Move the mouse slightly.\n\nIn step 3, the text updates correctly; after step 4, if the mouse is\npositioned over a text control, the text stops updating.\n\nRepeatedly launching and closing the Speech Viewer works as expected.\n\nWhen switching between windows multiple times using `alt+tab` without\nmoving the mouse, the Speech Viewer updates normally.",
+      "sha": "fb1d37f",
+      "url": "https://github.com/nvaccess/nvda/commit/fb1d37fb019a66e77ce9a6e86cb9b62c7793967f"
     },
     {
       "slug": "nvdajp-community",
