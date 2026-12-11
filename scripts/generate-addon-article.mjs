@@ -42,7 +42,7 @@ export function generateAccessibleReview(addon) {
     {
       heading: "3. Phím tắt và thao tác bàn phím",
       content: addon.shortcuts
-        ? `Phím tắt mặc định:\n- **${addon.shortcuts}**\n\nNếu muốn đổi phím khác: Mở menu NVDA (NVDA + N) &rarr; Tùy chọn &rarr; Cử chỉ nhập liệu.`
+        ? `Phím tắt mặc định:\n- **${addon.shortcuts}**\n\nNếu muốn đổi phím khác: Mở menu NVDA (NVDA + N) → Tùy chọn → Cử chỉ nhập liệu.`
         : `Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA.`,
     },
     {

@@ -44,10 +44,10 @@ export default function Home() {
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.85rem", marginTop: "1rem" }}>
               <a 
                 className="button button-primary" 
-                href="https://github.com/nvaccess/nvda/releases/download/release-2026.2/nvda_2026.2.exe"
-                title="Tải bộ cài đặt chính thức NVDA 2026.2 cho Windows"
+                href="https://github.com/nvaccess/nvda/releases/download/release-2026.3.2/nvda_2026.3.2.exe"
+                title="Tải bộ cài đặt chính thức NVDA 2026.3.2 cho Windows"
               >
-                <Download size={18} aria-hidden="true" /> Tải NVDA 2026.2 mới nhất (61.5 MB)
+                <Download size={18} aria-hidden="true" /> Tải NVDA 2026.3.2 mới nhất (67 MB)
               </a>
               <Link className="button button-secondary" href="/kho-addon">
                 Khám phá Kho {allAddonsList.length}+ Add-on <ArrowRight size={18} aria-hidden="true" />
@@ -60,14 +60,14 @@ export default function Home() {
                 <span className="nvda-hero-tag">
                   <Accessibility size={15} aria-hidden="true" /> Bản chính thức từ NV Access
                 </span>
-                <h2 className="nvda-hero-title">NVDA 2026.2 dành cho Windows</h2>
+                <h2 className="nvda-hero-title">NVDA 2026.3.2 dành cho Windows</h2>
                 <p className="nvda-hero-desc">
                   Bản phát hành ổn định nhất hiện nay. Nâng cấp khả năng duyệt web nhanh, hỗ trợ chuẩn hiển thị mới và tối ưu cho máy tính Windows 10/11 64-bit.
                 </p>
               </div>
               <div className="nvda-hero-actions">
                 <a 
-                  href="https://github.com/nvaccess/nvda/releases/download/release-2026.2/nvda_2026.2.exe" 
+                  href="https://github.com/nvaccess/nvda/releases/download/release-2026.3.2/nvda_2026.3.2.exe" 
                   className="btn-nvda-download"
                 >
                   <Download size={18} aria-hidden="true" /> Tải bộ cài đặt ngay

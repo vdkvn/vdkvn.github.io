@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
   BookOpen,
   Compass,
@@ -16,6 +16,40 @@ import { AppLink as Link } from "@/components/AppLink";
 import { SiteFooter, SiteHeader } from "@/components/SiteNavigation";
 import { AddonItem, allAddonsList } from "@/lib/addons-data";
 import articlesJson from "@/lib/articles.json";
+
+function normalizeSearchText(input: string): string {
+  return input
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d")
+    .replace(/Đ/g, "D")
+    .toLowerCase()
+    .replace(/[-_/]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const indexedAddons = allAddonsList.map((item) => {
+  const normId = normalizeSearchText(item.id);
+  const normName = normalizeSearchText(item.name);
+  const normDesc = normalizeSearchText(item.description);
+  const normAuthor = normalizeSearchText(item.author);
+  const normShortcuts = normalizeSearchText(item.shortcuts || "");
+  const normCategory = normalizeSearchText(item.categoryLabel || "");
+  const normOrigin = normalizeSearchText(item.originLabel || "");
+  const combined = `${normName} ${normId} ${normAuthor} ${normShortcuts} ${normCategory} ${normOrigin} ${normDesc}`;
+  return {
+    item,
+    normId,
+    normName,
+    normDesc,
+    normAuthor,
+    normShortcuts,
+    normCategory,
+    normOrigin,
+    combined,
+  };
+});
 
 function renderInlineMarkdown(text: string): ReactNode[] {
   const tokenRegex = /(\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|\*\*([^*]+)\*\*)/g;
@@ -59,6 +93,7 @@ export default function KhoAddonPage() {
   const [sortBy, setSortBy] = useState<"newest" | "name">("newest");
   const [visibleCount, setVisibleCount] = useState(48);
   const [selectedArticle, setSelectedArticle] = useState<any | null>(null);
+  const searchInputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     if (typeof window !== "undefined") {
@@ -68,6 +103,21 @@ export default function KhoAddonPage() {
         setSearch(q);
       }
     }
+  }, []);
+
+  useEffect(() => {
+    const handleSlashShortcut = (e: KeyboardEvent) => {
+      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      const tag = target?.tagName?.toLowerCase();
+      if (tag === "input" || tag === "textarea" || tag === "select" || target?.isContentEditable) {
+        return;
+      }
+      e.preventDefault();
+      searchInputRef.current?.focus();
+    };
+    window.addEventListener("keydown", handleSlashShortcut);
+    return () => window.removeEventListener("keydown", handleSlashShortcut);
   }, []);
 
   useEffect(() => {
@@ -82,40 +132,70 @@ export default function KhoAddonPage() {
   }, [selectedArticle]);
 
   const filteredAddons = useMemo(() => {
-    const list = allAddonsList.filter((item) => {
-      const query = search.toLowerCase().trim();
-      const matchQuery =
-        !query ||
-        item.name.toLowerCase().includes(query) ||
-        item.description.toLowerCase().includes(query) ||
-        item.author.toLowerCase().includes(query) ||
-        (item.shortcuts && item.shortcuts.toLowerCase().includes(query));
+    const normQuery = normalizeSearchText(search);
+    const tokens = normQuery ? normQuery.split(" ").filter(Boolean) : [];
 
-      const matchStore =
-        storeFilter === "all" ||
-        (storeFilter === "inStore" && item.inStore) ||
-        (storeFilter === "notInStore" && !item.inStore);
+    const matched: { item: AddonItem; score: number }[] = [];
 
-      const matchLang =
-        langFilter === "all" ||
-        (langFilter === "vi" && item.hasVietnamese) ||
-        (langFilter === "other" && !item.hasVietnamese);
+    for (const entry of indexedAddons) {
+      const { item } = entry;
+      if (
+        storeFilter !== "all" &&
+        ((storeFilter === "inStore" && !item.inStore) || (storeFilter === "notInStore" && item.inStore))
+      ) {
+        continue;
+      }
+      if (
+        langFilter !== "all" &&
+        ((langFilter === "vi" && !item.hasVietnamese) || (langFilter === "other" && item.hasVietnamese))
+      ) {
+        continue;
+      }
+      if (originFilter !== "all" && item.origin !== originFilter) {
+        continue;
+      }
 
-      const matchOrigin = originFilter === "all" || item.origin === originFilter;
+      if (tokens.length === 0) {
+        matched.push({ item, score: 0 });
+        continue;
+      }
 
-      return matchQuery && matchStore && matchLang && matchOrigin;
-    });
+      const allMatch = tokens.every((token) => entry.combined.includes(token));
+      if (!allMatch) continue;
 
-    if (sortBy === "name") {
-      return [...list].sort((a, b) => a.name.localeCompare(b.name, "vi"));
+      let score = 0;
+      if (entry.normId === normQuery || entry.normName === normQuery) score += 1000;
+      else if (entry.normName.startsWith(normQuery)) score += 500;
+      else if (entry.normName.includes(normQuery)) score += 250;
+
+      if (entry.normId.includes(normQuery)) score += 180;
+      if (entry.normShortcuts.includes(normQuery)) score += 100;
+      if (entry.normAuthor.includes(normQuery) || entry.normCategory.includes(normQuery) || entry.normOrigin.includes(normQuery)) {
+        score += 80;
+      }
+
+      for (const token of tokens) {
+        if (entry.normName.includes(token)) score += 40;
+        if (entry.normId.includes(token)) score += 25;
+        if (entry.normDesc.includes(token)) score += 10;
+      }
+
+      matched.push({ item, score });
     }
 
-    // Mặc định: MỚI CẬP NHẬT LÊN ĐẦU TIÊN (Newest update first)
-    return [...list].sort((a, b) => {
-      const timeA = a.updatedAt ? new Date(a.updatedAt).getTime() : 0;
-      const timeB = b.updatedAt ? new Date(b.updatedAt).getTime() : 0;
+    matched.sort((a, b) => {
+      if (tokens.length > 0 && b.score !== a.score) {
+        return b.score - a.score;
+      }
+      if (sortBy === "name") {
+        return a.item.name.localeCompare(b.item.name, "vi");
+      }
+      const timeA = a.item.updatedAt ? new Date(a.item.updatedAt).getTime() : 0;
+      const timeB = b.item.updatedAt ? new Date(b.item.updatedAt).getTime() : 0;
       return timeB - timeA;
     });
+
+    return matched.map((m) => m.item);
   }, [search, storeFilter, langFilter, originFilter, sortBy]);
 
   const displayedAddons = useMemo(() => {
@@ -263,18 +343,26 @@ export default function KhoAddonPage() {
               <div className="search-box-wrap">
                 <Search size={20} className="search-icon" aria-hidden="true" />
                 <input
+                  ref={searchInputRef}
                   type="search"
                   className="search-input"
-                  placeholder="Gõ từ khóa tìm tiện ích: 'radio', 'toán', 'bluetooth', 'pin', 'chuột'..."
+                  placeholder="Nhấn / để tìm nhanh (có dấu hoặc không dấu): 'tieng viet', 'radio', 'bluetooth', 'doc bao'..."
                   value={search}
-                  onChange={(e) => setSearch(e.target.value)}
-                  aria-label="Ô tìm kiếm tiện ích theo tên, tác giả hoặc phím tắt"
+                  onChange={(e) => {
+                    setSearch(e.target.value);
+                    setVisibleCount(48);
+                  }}
+                  aria-label="Ô tìm kiếm tiện ích theo tên, mã add-on, tác giả, chuyên mục hoặc phím tắt (hỗ trợ gõ không dấu, nhấn gạch chéo để nhảy nhanh tới ô này)"
                 />
                 {search && (
                   <button
                     type="button"
                     className="clear-search-btn"
-                    onClick={() => setSearch("")}
+                    onClick={() => {
+                      setSearch("");
+                      setVisibleCount(48);
+                      searchInputRef.current?.focus();
+                    }}
                     aria-label="Xóa nội dung tìm kiếm"
                   >
                     ✕
