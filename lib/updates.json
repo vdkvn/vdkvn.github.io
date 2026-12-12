@@ -1,7 +1,19 @@
 {
-  "lastChecked": "2026-12-11T14:44:44.937Z",
-  "lastCheckedVN": "11/12/2026",
+  "lastChecked": "2026-12-12T14:33:14.352Z",
+  "lastCheckedVN": "12/12/2026",
   "items": [
+    {
+      "slug": "nvdaes-clip-contents-designer",
+      "projectName": "Cộng đồng Tây Ban Nha (Clip Contents Designer)",
+      "category": "Công cụ tiếp cận",
+      "type": "Addon Tây Ban Nha",
+      "timestamp": "2026-12-12T00:29:52Z",
+      "date": "12/12/2026",
+      "summary": "Update translations",
+      "fullMessage": "Update translations",
+      "sha": "811d12c",
+      "url": "https://github.com/nvdaes/clipContentsDesigner/commit/811d12cac92abac5721ac31ec5bf7407ff3574a5"
+    },
     {
       "slug": "nvda-screen-reader",
       "projectName": "NVDA Screen Reader",
@@ -49,18 +61,6 @@
       "fullMessage": "Add Code of Conduct\n\n- Add CODE_OF_CONDUCT.md based on Contributor Covenant v2.1 with the maintainer contact email for enforcement reports.",
       "sha": "5f78519",
       "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/5f78519a6c3baf05ef4c6f6564b55397288c7a76"
-    },
-    {
-      "slug": "nvdaes-clip-contents-designer",
-      "projectName": "Cộng đồng Tây Ban Nha (Clip Contents Designer)",
-      "category": "Công cụ tiếp cận",
-      "type": "Addon Tây Ban Nha",
-      "timestamp": "2026-12-07T00:19:08Z",
-      "date": "07/12/2026",
-      "summary": "Update translations for clipContentsDesigner from Crowdin (Automatic Sync)",
-      "fullMessage": "Update translations for clipContentsDesigner from Crowdin (Automatic Sync)",
-      "sha": "11d39fb",
-      "url": "https://github.com/nvdaes/clipContentsDesigner/commit/11d39fb4591b2d07c1378868c96560b1a64d0421"
     },
     {
       "slug": "nvda-network-optimizer",

@@ -1,5 +1,365 @@
 [
   {
+    "id": "review-ricerca_testuale_accesso_digitale",
+    "addonId": "ricerca_testuale_accesso_digitale",
+    "addonName": "Text Search Accesso Digitale",
+    "version": "2.0.26",
+    "title": "Hướng dẫn và đánh giá tiện ích: Text Search Accesso Digitale (Bản 2.0.26)",
+    "summary": "Thông tin chi tiết về tiện ích Text Search Accesso Digitale trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-12T12:23:48Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Maurizio Barra** phát triển theo giấy phép **GPL v2**.\n\nFast and accessible text and document search across files, folders and entire storage drives for NVDA, with RSS/Atom and Thunderbird Feeds support, local search history, direct jump to line, precise Word paragraph navigation, native EML reading, audio preview, earcons feedback, bookmarks, multi-format export and direct printing.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Text Search Accesso Digitale](https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.26/ricerca_testuale_accesso_digitale-2.0.26.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale",
+    "downloadUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.26/ricerca_testuale_accesso_digitale-2.0.26.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-win11_access",
+    "addonId": "win11_access",
+    "addonName": "Accessibility enhancement for windows 11",
+    "version": "1.2",
+    "title": "Hướng dẫn và đánh giá tiện ích: Accessibility enhancement for windows 11 (Bản 1.2)",
+    "summary": "Thông tin chi tiết về tiện ích Accessibility enhancement for windows 11 trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-12T10:06:23Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Bibek Sharma Dhakal** phát triển theo giấy phép **GPL v2**.\n\nThis add-on provides lightweight but important accessibility enhancements for Windows 11, inspired by Windows App Essentials.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Accessibility enhancement for windows 11](https://github.com/Bibeksharma5/win11_access/releases/download/V1.2/win11_access.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/Bibeksharma5/win11_access",
+    "downloadUrl": "https://github.com/Bibeksharma5/win11_access/releases/download/V1.2/win11_access.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-termAssist",
+    "addonId": "termAssist",
+    "addonName": "TermAssist — terminal assistant",
+    "version": "1.1.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: TermAssist — terminal assistant (Bản 1.1.0)",
+    "summary": "Thông tin chi tiết về tiện ích TermAssist — terminal assistant trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-12T08:23:09Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Peera Pilarit** phát triển theo giấy phép **GPL v2**.\n\nMakes PuTTY, KiTTY, Windows Terminal and the Windows console easier to use with NVDA when working on Linux servers: sounds when a command finishes or shows an error, output viewer and line review, editing the command line in a normal edit field, writing multi-line text and files, muting typed characters at password prompts, nano/vim/pager announcements, and a searchable Thai/English Ubuntu command library with 13 service packs (Docker, Nginx, MySQL, PostgreSQL and more) that can pick values from the server. Press NVDA+Control+Shift+P in a terminal, then H for help.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải TermAssist — terminal assistant](https://github.com/9Peera/termAssist/releases/download/v1.1.0/termAssist-1.1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/9Peera/termAssist",
+    "downloadUrl": "https://github.com/9Peera/termAssist/releases/download/v1.1.0/termAssist-1.1.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-wordDocAssistant",
+    "addonId": "wordDocAssistant",
+    "addonName": "Word Document Assistant",
+    "version": "1.1.3",
+    "title": "Hướng dẫn và đánh giá tiện ích: Word Document Assistant (Bản 1.1.3)",
+    "summary": "Thông tin chi tiết về tiện ích Word Document Assistant trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-12T08:12:33Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Peera Pilarit** phát triển theo giấy phép **GPL v2**.\n\nRead, manage and format Microsoft Word documents from the keyboard with NVDA. Works with Microsoft 365, Office 2021 and Office 2019, in any document language.\nLanguage support: navigation, comments, notes, tracked changes, structure, the accessibility checker and the AI tools work with documents in any language; spelling and grammar use Word's own checker for the document's language. A few extras are made for Thai users: the Thai word list check, Buddhist era years and the Thai official document formats.\nMain features:\n- Document navigation mode (NVDA+Shift+F8): move to spelling errors (S), grammar issues (G), comments (C), footnotes (F), endnotes (E), tracked changes (R), headings (O), tables (U), pictures (M), links (K), cross-references (X), citations (I), bookmarks (B), fields (D), language problems (L), accessibility problems (A) and the word list check (Z); Shift with the letter moves back, arrow keys move and change the type, Home and End go to the first and last item.\n- When you leave the mode the caret stays at the last item, ready to edit; Enter leaves and lets you type straight away, Backspace returns to where you started.\n- Item lists (Space) with each detail in its own field: author, date, status, commented text, comment and replies; copy the text or all details.\n- Actions (Applications key): replace misspelled words, reply to, edit, resolve and delete comments, insert, edit, delete and convert footnotes and endnotes, accept and reject tracked changes one by one, by author or all.\n- Track Changes status and toggle (T, Shift+T), note at the caret (N), page, section and heading (P), document summary (Q).\n- Language check (L): text marked with the language of another writing system (Thai, Lao, Khmer, Burmese, Arabic, Hebrew, Cyrillic, Greek, Devanagari, Bengali, Tamil and more, or Latin-script text marked with one of those), which makes screen readers speak it with the wrong voice; fix a paragraph or the whole document.\n- Accessibility checker (A): pictures without alternative text, tables without header rows, skipped heading levels, empty paragraphs used for spacing, unclear link text, missing title and wrong language, each with a fix. AI writes alternative text for pictures and tables for you to check.\n- Structure: promote and demote headings, header rows and alternative text of tables, edit and check links, add bookmarks, update fields, insert cross-references, citations and the bibliography.\n- Optional AI suggestions in the language of the document: proofread a paragraph or the selection (W), suggestions for a misspelled word, drafts of comment replies. AI tools (V): summaries, rewriting in formal, polite, concise or easy-to-read style, translation into more than 50 languages, comment summary and consistency check, always shown next to the original before anything changes.\n- Numbers and dates (Y): change 0-9 to and from Thai, Lao, Khmer, Burmese, Arabic-Indic, Persian, Devanagari, Bengali, Tamil and other digits; Buddhist and Christian era years for Thai.\n- Word list check (Z): commonly misspelled words in any language from a bundled English and Thai list, your own list and an organization list; for Thai also words not in open word lists (PyThaiNLP CC0, optional LibreOffice NECTEC dictionary), with suggestions and an optional weekly check for new word lists.\n- Format the document with AI (J): APA 7, MLA 9 and Harvard papers, report, article, academic paper, business and general letters, an accessible easy-to-read format, and Thai official letter, memo, announcement and meeting minutes. AI only decides the role of each paragraph; the words are not changed, you check a preview and Control+Z undoes it.\n- AI services: Google Gemini (free tier), Anthropic Claude and OpenAI (paid), OpenAI compatible services, or Ollama on this computer for confidential documents. Guided API key setup (NVDA+Control+Shift+F8) with automatic model choice.\n- Every change is one Word undo step. Long documents are searched within a time limit so NVDA never freezes. API keys are encrypted for the Windows user. Keys work with any keyboard layout. English and Thai interface; translations are welcome.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Word Document Assistant](https://github.com/9Peera/word-document-assistant/releases/download/v1.1.3/wordDocAssistant-1.1.3.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/9Peera/word-document-assistant/tree/v1.1.3",
+    "downloadUrl": "https://github.com/9Peera/word-document-assistant/releases/download/v1.1.3/wordDocAssistant-1.1.3.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-sayCurrentKeyboardLanguage",
+    "addonId": "sayCurrentKeyboardLanguage",
+    "addonName": "sayCurrentKeyboardLanguage",
+    "version": "20261211.0.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: sayCurrentKeyboardLanguage (Bản 20261211.0.0)",
+    "summary": "Thông tin chi tiết về tiện ích sayCurrentKeyboardLanguage trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-11T23:42:47Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **abdel792** phát triển theo giấy phép **GPL v2**.\n\nThis addon provides a command to know the language of the keyboard in use, as well as the default language of the system\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải sayCurrentKeyboardLanguage](https://github.com/abdel792/sayCurrentKeyboardLanguage/releases/download/v26.12.11/sayCurrentKeyboardLanguage-20261211.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/abdel792/sayCurrentKeyboardLanguage/",
+    "downloadUrl": "https://github.com/abdel792/sayCurrentKeyboardLanguage/releases/download/v26.12.11/sayCurrentKeyboardLanguage-20261211.0.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-notepadMarkdownBrowseMode",
+    "addonId": "notepadMarkdownBrowseMode",
+    "addonName": "Điều Hướng Notepad Markdown",
+    "version": "20261211.0.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Điều Hướng Notepad Markdown (Bản 20261211.0.0)",
+    "summary": "Thông tin chi tiết về tiện ích Điều Hướng Notepad Markdown trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-11T23:40:24Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **abdel792** phát triển theo giấy phép **GPL v2**.\n\nMột tiện ích bổ sung cho trình đọc màn hình NVDA cung cấp hỗ trợ bộ đệm ảo và điều hướng nhanh cho tài liệu Markdown trong Microsoft Notepad (IAccessible và UIA).\nTính Năng:\nĐiều hướng nhanh:\nH / Shift+H: Tiêu đề (cấp độ 1 đến 6)\nK / Shift+K: Liên kết\nQ / Shift+Q: Trích dẫn khối\nL / Shift+L: Danh sách\nI / Shift+I: Liệt kê các mục\nMở hộp thoại Danh sách phần tử (NVDA+F7) để kiểm tra và chuyển đến các phần tử kết cấu.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Điều Hướng Notepad Markdown](https://github.com/abdel792/notepadMarkdownBrowseMode/releases/download/v26.12.11/notepadMarkdownBrowseMode-20261211.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/abdel792/notepadMarkdownBrowseMode/",
+    "downloadUrl": "https://github.com/abdel792/notepadMarkdownBrowseMode/releases/download/v26.12.11/notepadMarkdownBrowseMode-20261211.0.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-mp3DirectCut",
+    "addonId": "mp3DirectCut",
+    "addonName": "mp3DirectCut",
+    "version": "20261211.0.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: mp3DirectCut (Bản 20261211.0.0)",
+    "summary": "Thông tin chi tiết về tiện ích mp3DirectCut trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-11T23:37:54Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **abdel792** phát triển theo giấy phép **GPL v2**.\n\nsome commands to use mp3directcut with NVDA\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải mp3DirectCut](https://github.com/abdel792/mp3DirectCut/releases/download/v26.12.11/mp3DirectCut-20261211.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/abdel792/mp3DirectCut/",
+    "downloadUrl": "https://github.com/abdel792/mp3DirectCut/releases/download/v26.12.11/mp3DirectCut-20261211.0.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-dayOfTheWeek",
+    "addonId": "dayOfTheWeek",
+    "addonName": "Ngày của tuần",
+    "version": "20261211.0.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Ngày của tuần (Bản 20261211.0.0)",
+    "summary": "Thông tin chi tiết về tiện ích Ngày của tuần trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-11T23:35:48Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **abdel792** phát triển theo giấy phép **GPL v2**.\n\nVới add-on này, bạn sẽ tìm được ngày trong tuần cắn cứ theo ngày đã chọn.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Ngày của tuần](https://github.com/abdel792/dayOfTheWeek/releases/download/v26.12.11/dayOfTheWeek-20261211.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/abdel792/dayOfTheWeek/",
+    "downloadUrl": "https://github.com/abdel792/dayOfTheWeek/releases/download/v26.12.11/dayOfTheWeek-20261211.0.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-askOpenRouter",
+    "addonId": "askOpenRouter",
+    "addonName": "Ask OpenRouter",
+    "version": "20261211.0.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Ask OpenRouter (Bản 20261211.0.0)",
+    "summary": "Thông tin chi tiết về tiện ích Ask OpenRouter trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-11T23:32:46Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **abdel792** phát triển theo giấy phép **GPL v2**.\n\nThis add-on allows you to ask questions to Artificial Intelligence models available on the OpenRouter platform.\nYou can either use automatic random selection of free models or choose a specific model manually, including paid ones.\nTo use this add-on, you must create an account on https://openrouter.ai and generate an API key.\nOnce configured, you can open a dialog that lets you start a new conversation or continue an existing one.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Ask OpenRouter](https://github.com/abdel792/askOpenRouter/releases/download/v26.12.11/askOpenRouter-20261211.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/abdel792/askOpenRouter/",
+    "downloadUrl": "https://github.com/abdel792/askOpenRouter/releases/download/v26.12.11/askOpenRouter-20261211.0.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-voiceProfiles",
+    "addonId": "voiceProfiles",
+    "addonName": "Voice Profiles",
+    "version": "1.1.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Voice Profiles (Bản 1.1.0)",
+    "summary": "Thông tin chi tiết về tiện ích Voice Profiles trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "11/12/2026",
+    "timestamp": "2026-12-11T16:18:43Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Adam Samec** phát triển theo giấy phép **GPL v2**.\n\nAllows creation of voice profiles and easy switching between them.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Voice Profiles](https://github.com/adamsamec/VoiceProfiles/raw/main/dist/VoiceProfiles-1.1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/adamsamec/VoiceProfiles/tree/main/addon",
+    "downloadUrl": "https://github.com/adamsamec/VoiceProfiles/raw/main/dist/VoiceProfiles-1.1.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
     "id": "review-dialingo",
     "addonId": "dialingo",
     "addonName": "Dialingo",
@@ -105,42 +465,6 @@
     ],
     "repoUrl": "https://github.com/Guilhermeirm/nvda-network-tools/",
     "downloadUrl": "https://github.com/Guilhermeirm/nvda-network-tools/releases/download/v1.2.0/networkTools-1.2.0.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-ricerca_testuale_accesso_digitale",
-    "addonId": "ricerca_testuale_accesso_digitale",
-    "addonName": "Text Search Accesso Digitale",
-    "version": "2.0.24",
-    "title": "Hướng dẫn và đánh giá tiện ích: Text Search Accesso Digitale (Bản 2.0.24)",
-    "summary": "Thông tin chi tiết về tiện ích Text Search Accesso Digitale trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "10/12/2026",
-    "timestamp": "2026-12-10T16:42:09Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Maurizio Barra** phát triển theo giấy phép **GPL v2**.\n\nFast and accessible text and document search across files, folders and entire storage drives for NVDA, with RSS/Atom and Thunderbird Feeds support, local search history, direct jump to line, precise Word paragraph navigation, native EML reading, audio preview, earcons feedback, bookmarks, multi-format export and direct printing.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Text Search Accesso Digitale](https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.24/ricerca_testuale_accesso_digitale-2.0.24.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale",
-    "downloadUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.24/ricerca_testuale_accesso_digitale-2.0.24.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -825,42 +1149,6 @@
     ],
     "repoUrl": "https://github.com/mohammadhoseinGhezelsofla/espeakSilenceRawEmoji",
     "downloadUrl": "https://github.com/mohammadhoseinGhezelsofla/espeakSilenceRawEmoji/releases/download/v1.0.0/espeakSilenceRawEmoji-1.0.0.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-voiceProfiles",
-    "addonId": "voiceProfiles",
-    "addonName": "Voice Profiles",
-    "version": "1.0.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: Voice Profiles (Bản 1.0.0)",
-    "summary": "Thông tin chi tiết về tiện ích Voice Profiles trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "06/12/2026",
-    "timestamp": "2026-12-06T01:40:34Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Adam Samec** phát triển theo giấy phép **GPL v2**.\n\nAllows creation of voice profiles and easy switching between them.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Voice Profiles](https://github.com/adamsamec/VoiceProfiles/raw/main/dist/VoiceProfiles-1.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/adamsamec/VoiceProfiles/tree/main/addon",
-    "downloadUrl": "https://github.com/adamsamec/VoiceProfiles/raw/main/dist/VoiceProfiles-1.0.0.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -1692,42 +1980,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-wordDocAssistant",
-    "addonId": "wordDocAssistant",
-    "addonName": "Word Document Assistant",
-    "version": "1.1.1",
-    "title": "Hướng dẫn và đánh giá tiện ích: Word Document Assistant (Bản 1.1.1)",
-    "summary": "Thông tin chi tiết về tiện ích Word Document Assistant trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "01/12/2026",
-    "timestamp": "2026-12-01T08:57:58Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Peera Pilarit** phát triển theo giấy phép **GPL v2**.\n\nRead, manage and format Microsoft Word documents from the keyboard with NVDA. Works with Microsoft 365, Office 2021 and Office 2019, in any document language.\nLanguage support: navigation, comments, notes, tracked changes, structure, the accessibility checker and the AI tools work with documents in any language; spelling and grammar use Word's own checker for the document's language. A few extras are made for Thai users: the Thai word list check, Buddhist era years and the Thai official document formats.\nMain features:\n- Document navigation mode (NVDA+Shift+F8): move to spelling errors (S), grammar issues (G), comments (C), footnotes (F), endnotes (E), tracked changes (R), headings (O), tables (U), pictures (M), links (K), cross-references (X), citations (I), bookmarks (B), fields (D), language problems (L), accessibility problems (A) and the word list check (Z); Shift with the letter moves back, arrow keys move and change the type, Home and End go to the first and last item.\n- When you leave the mode the caret stays at the last item, ready to edit; Enter leaves and lets you type straight away, Backspace returns to where you started.\n- Item lists (Space) with each detail in its own field: author, date, status, commented text, comment and replies; copy the text or all details.\n- Actions (Applications key): replace misspelled words, reply to, edit, resolve and delete comments, insert, edit, delete and convert footnotes and endnotes, accept and reject tracked changes one by one, by author or all.\n- Track Changes status and toggle (T, Shift+T), note at the caret (N), page, section and heading (P), document summary (Q).\n- Language check (L): text marked with the language of another writing system (Thai, Lao, Khmer, Burmese, Arabic, Hebrew, Cyrillic, Greek, Devanagari, Bengali, Tamil and more, or Latin-script text marked with one of those), which makes screen readers speak it with the wrong voice; fix a paragraph or the whole document.\n- Accessibility checker (A): pictures without alternative text, tables without header rows, skipped heading levels, empty paragraphs used for spacing, unclear link text, missing title and wrong language, each with a fix. AI writes alternative text for pictures and tables for you to check.\n- Structure: promote and demote headings, header rows and alternative text of tables, edit and check links, add bookmarks, update fields, insert cross-references, citations and the bibliography.\n- Optional AI suggestions in the language of the document: proofread a paragraph or the selection (W), suggestions for a misspelled word, drafts of comment replies. AI tools (V): summaries, rewriting in formal, polite, concise or easy-to-read style, translation into more than 50 languages, comment summary and consistency check, always shown next to the original before anything changes.\n- Numbers and dates (Y): change 0-9 to and from Thai, Lao, Khmer, Burmese, Arabic-Indic, Persian, Devanagari, Bengali, Tamil and other digits; Buddhist and Christian era years for Thai.\n- Word list check (Z): commonly misspelled words in any language from a bundled English and Thai list, your own list and an organization list; for Thai also words not in open word lists (PyThaiNLP CC0, optional LibreOffice NECTEC dictionary), with suggestions and an optional weekly check for new word lists.\n- Format the document with AI (J): APA 7, MLA 9 and Harvard papers, report, article, academic paper, business and general letters, an accessible easy-to-read format, and Thai official letter, memo, announcement and meeting minutes. AI only decides the role of each paragraph; the words are not changed, you check a preview and Control+Z undoes it.\n- AI services: Google Gemini (free tier), Anthropic Claude and OpenAI (paid), OpenAI compatible services, or Ollama on this computer for confidential documents. Guided API key setup (NVDA+Control+Shift+F8) with automatic model choice.\n- Every change is one Word undo step. Long documents are searched within a time limit so NVDA never freezes. API keys are encrypted for the Windows user. Keys work with any keyboard layout. English and Thai interface; translations are welcome.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Word Document Assistant](https://github.com/9Peera/word-document-assistant/releases/download/v1.1.1/wordDocAssistant-1.1.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/9Peera/word-document-assistant/tree/v1.1.1",
-    "downloadUrl": "https://github.com/9Peera/word-document-assistant/releases/download/v1.1.1/wordDocAssistant-1.1.1.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-musicLyricFinder",
     "addonId": "musicLyricFinder",
     "addonName": "Music & Lyrics Finder",
@@ -2409,42 +2661,6 @@
     ],
     "repoUrl": "https://github.com/chaichaimee/Listen",
     "downloadUrl": "https://github.com/chaichaimee/Listen/releases/download/2026.12.0/Listen-v2026.12.0.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-win11_access",
-    "addonId": "win11_access",
-    "addonName": "Accessibility enhancement for windows 11",
-    "version": "1.1",
-    "title": "Hướng dẫn và đánh giá tiện ích: Accessibility enhancement for windows 11 (Bản 1.1)",
-    "summary": "Thông tin chi tiết về tiện ích Accessibility enhancement for windows 11 trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "27/11/2026",
-    "timestamp": "2026-11-26T23:05:53Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Bibek Sharma Dhakal** phát triển theo giấy phép **GPL v2**.\n\nThis add-on provides lightweight but important accessibility enhancements for Windows 11, inspired by Windows App Essentials.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Accessibility enhancement for windows 11](https://github.com/Bibeksharma5/win11_access/releases/download/V1.1/win11_access.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/Bibeksharma5/win11_access",
-    "downloadUrl": "https://github.com/Bibeksharma5/win11_access/releases/download/V1.1/win11_access.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -3561,42 +3777,6 @@
     ],
     "repoUrl": "https://github.com/sightless-coders/bluetoothKeepAwake/",
     "downloadUrl": "https://github.com/sightless-coders/bluetoothKeepAwake/releases/download/v1.0.4/bluetoothKeepAwake-1.0.4.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-termAssist",
-    "addonId": "termAssist",
-    "addonName": "TermAssist — terminal assistant",
-    "version": "1.0.1",
-    "title": "Hướng dẫn và đánh giá tiện ích: TermAssist — terminal assistant (Bản 1.0.1)",
-    "summary": "Thông tin chi tiết về tiện ích TermAssist — terminal assistant trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "23/11/2026",
-    "timestamp": "2026-11-22T18:40:07Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Peera Pilarit** phát triển theo giấy phép **GPL v2**.\n\nMakes PuTTY, KiTTY, Windows Terminal and the Windows console easier to use with NVDA when working on Linux servers: sounds when a command finishes or shows an error, output viewer and line review, editing the command line in a normal edit field, writing multi-line text and files, muting typed characters at password prompts, nano/vim/pager announcements, and a searchable Thai/English Ubuntu command library with 13 service packs (Docker, Nginx, MySQL, PostgreSQL and more) that can pick values from the server. Press NVDA+Control+Shift+P in a terminal, then H for help.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải TermAssist — terminal assistant](https://github.com/9Peera/termAssist/releases/download/v1.0.1/termAssist-1.0.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/9Peera/termAssist",
-    "downloadUrl": "https://github.com/9Peera/termAssist/releases/download/v1.0.1/termAssist-1.0.1.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -8277,42 +8457,6 @@
     ],
     "repoUrl": "https://github.com/securecat/nvda-dev-status-panel/tree/v1.0.2",
     "downloadUrl": "https://github.com/securecat/nvda-dev-status-panel/releases/download/v1.0.2/devStatusPanel-1.0.2.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-mp3DirectCut",
-    "addonId": "mp3DirectCut",
-    "addonName": "mp3DirectCut",
-    "version": "20261018.0.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: mp3DirectCut (Bản 20261018.0.0)",
-    "summary": "Thông tin chi tiết về tiện ích mp3DirectCut trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "18/10/2026",
-    "timestamp": "2026-10-18T13:55:01Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **abdel792** phát triển theo giấy phép **GPL v2**.\n\nsome commands to use mp3directcut with NVDA\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải mp3DirectCut](https://github.com/abdel792/mp3DirectCut/releases/download/v26.10.18/mp3DirectCut-20261018.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/abdel792/mp3DirectCut/",
-    "downloadUrl": "https://github.com/abdel792/mp3DirectCut/releases/download/v26.10.18/mp3DirectCut-20261018.0.0.nvda-addon",
     "license": "GPL v2"
   },
   {
