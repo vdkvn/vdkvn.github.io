@@ -1,5 +1,329 @@
 [
   {
+    "id": "review-largePrint",
+    "addonId": "largePrint",
+    "addonName": "Large Print",
+    "version": "1.2.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Large Print (Bản 1.2.0)",
+    "summary": "Thông tin chi tiết về tiện ích Large Print trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "13/12/2026",
+    "timestamp": "2026-12-13T12:24:02Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **hurt** phát triển theo giấy phép **GPL v2**.\n\nRedraws what NVDA speaks in large print, so text stays sharp at any magnification. NVDA+Shift+Z toggles it; NVDA's magnifier is paused while it is shown.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Large Print](https://github.com/hurthuang/NVDA-largePrint/releases/download/v1.2.0/largePrint-1.2.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/hurthuang/NVDA-largePrint",
+    "downloadUrl": "https://github.com/hurthuang/NVDA-largePrint/releases/download/v1.2.0/largePrint-1.2.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-YoutubePlus",
+    "addonId": "YoutubePlus",
+    "addonName": "YouTubePlus",
+    "version": "2026.12.12",
+    "title": "Hướng dẫn và đánh giá tiện ích: YouTubePlus (Bản 2026.12.12)",
+    "summary": "Thông tin chi tiết về tiện ích YouTubePlus trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "13/12/2026",
+    "timestamp": "2026-12-13T06:30:48Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **NVDA_TH** phát triển theo giấy phép **GPL v2**.\n\nYoutubePlus là một add-on dành cho những ai yêu thích YouTube nhưng thấy nhiều tính năng trên web khó tiếp cận, chẳng hạn như đọc bình luận hoặc trò chuyện trực tiếp.\nChúng tôi mang những tính năng này đến với bạn thông qua giao diện người dùng của NVDA, theo cách dễ tiếp cận, vận hành bằng phím tắt và có thể tùy chỉnh.\nNgười dùng không cần phải quan tâm đến khóa API hay liên kết bất kỳ dữ liệu cá nhân nào với add-on.\n\nCác tính năng:\n• Theo dõi các kênh yêu thích của bạn và chắc chắn sẽ thấy mọi video họ đăng, không bị thuật toán của YouTube lọc bỏ.\n• Hệ thống Yêu thích đầy đủ cho video, kênh và danh sách phát, cùng Danh sách xem sau cho những video bạn muốn xem lúc khác — có danh mục, sắp xếp, và tự động cập nhật ngầm để giữ thông tin kênh, danh sách phát luôn mới.\n• Tìm kiếm tích hợp sẵn với lịch sử tìm kiếm được lưu lại, cùng phím tắt Tìm kiếm nhanh để tìm ngay lập tức bằng văn bản đang chọn hoặc nội dung trong bộ nhớ tạm.\n• Duyệt trực tiếp video, video ngắn, luồng phát trực tiếp, danh sách phát và podcast của một kênh, mà không cần rời khỏi giao diện dễ tiếp cận.\n• Đọc bình luận và bản phát lại trò chuyện trực tiếp, đồng thời theo dõi trò chuyện trực tiếp ngay khi diễn ra: đọc to bằng một giọng riêng do bạn chọn, kèm âm thanh cảnh báo cho Super Chat, Super Sticker và thành viên kênh mới.\n• Gửi ảnh thu nhỏ của video thẳng đến ứng dụng Be My Eyes để nghe mô tả trực tiếp (yêu cầu đã cài đặt Be My Eyes)\n• Tải xuống video, âm thanh hoặc phụ đề (với nhiều tùy chọn định dạng) để dùng ngoại tuyến.\n• Hỗ trợ nhiều hồ sơ người dùng, có sẵn chức năng sao lưu và khôi phục.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải YouTubePlus](https://github.com/NVDATH/Youtube-Plus-for-NVDA/releases/download/v2026.12.12/YoutubePlus-2026.12.12.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/NVDATH/Youtube-Plus-for-NVDA/",
+    "downloadUrl": "https://github.com/NVDATH/Youtube-Plus-for-NVDA/releases/download/v2026.12.12/YoutubePlus-2026.12.12.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-discordMessageHotkeys",
+    "addonId": "discordMessageHotkeys",
+    "addonName": "Discord Message Hotkeys",
+    "version": "0.10.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Discord Message Hotkeys (Bản 0.10.0)",
+    "summary": "Thông tin chi tiết về tiện ích Discord Message Hotkeys trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "13/12/2026",
+    "timestamp": "2026-12-13T01:32:18Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Leos** phát triển theo giấy phép **GPL v2**.\n\nRead the last 10 messages in the current Discord channel with Alt+1 (newest) through Alt+0 (10th newest). Press the same key twice quickly to reply to that message. Alt+D moves focus to the first unread message (the 'New messages' marker). Alt+V opens the focused message in a read-only window for reviewing with the arrow keys. Ctrl+Shift+S moves focus to the current server in the server list, and Ctrl+Shift+C to the current channel or direct message in the channel list. Ctrl+Shift+Z moves focus to the message box, or the first friend on the Friends page; Ctrl+Shift+A to the first person in Active Now; Ctrl+Shift+X to the user status and settings area. In the new Rust (Phoenix) client, which NVDA cannot browse on its own, the add-on provides browse mode: arrow through messages, quick navigation keys, the Elements List and find. Alt+Shift+N cycles auto-reading of incoming messages in the open channel (off, polite, interrupt); the default is also set in NVDA Settings. NVDA+Ctrl+Shift+F10 saves a structure dump to the Downloads folder for debugging. Outside a channel the hotkeys warn quickly instead of hanging. The message-list search is bounded, time-limited, and cached so it cannot freeze NVDA.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Discord Message Hotkeys](https://github.com/Leos-Khai/discord-message-hotkeys/releases/download/v0.10.0/discordMessageHotkeys-v0.10.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/Leos-Khai/discord-message-hotkeys",
+    "downloadUrl": "https://github.com/Leos-Khai/discord-message-hotkeys/releases/download/v0.10.0/discordMessageHotkeys-v0.10.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-cloudUploader",
+    "addonId": "cloudUploader",
+    "addonName": "Cloud Uploader",
+    "version": "5.1.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Cloud Uploader (Bản 5.1.0)",
+    "summary": "Thông tin chi tiết về tiện ích Cloud Uploader trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "13/12/2026",
+    "timestamp": "2026-12-13T00:19:19Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Naday** phát triển theo giấy phép **GPL v2**.\n\nUpload a file, or record and upload microphone/computer audio, to a host of your choice, anonymously with no account, or to your own Dropbox account if you link it (optional). When uploading a file you can also paste a YouTube link to download its audio and upload that (as an MP3 by default, or exactly as downloaded if you turn the conversion off in Settings). If ffmpeg is missing, Cloud Uploader can download it for you. On Windows 7, YouTube downloads use a Windows 7 build of yt-dlp, plus QuickJS, a small extra tool the add-on can download for you. NVDA+alt+o opens a menu: U to upload a file, R to record and upload, B to start background recording, H for upload history. Once background recording is running, press NVDA+alt+o again to stop it.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.2**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Cloud Uploader](https://github.com/Nadayy/CloudUploader/releases/download/v5.1.0/cloudUploader.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/Nadayy/CloudUploader",
+    "downloadUrl": "https://github.com/Nadayy/CloudUploader/releases/download/v5.1.0/cloudUploader.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-GestorDePomodoros",
+    "addonId": "GestorDePomodoros",
+    "addonName": "Gestor de Pomodoros",
+    "version": "2.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Gestor de Pomodoros (Bản 2.0)",
+    "summary": "Thông tin chi tiết về tiện ích Gestor de Pomodoros trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "13/12/2026",
+    "timestamp": "2026-12-12T22:22:42Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **jpavonabian** phát triển theo giấy phép **GPL v2**.\n\nComplemento que permite gestionar ciclos Pomodoros.\nÚtil para estudiantes o trabajadores que necesitan ayuda para dispersarse menos o prestar más atención a sus tareas.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Gestor de Pomodoros](https://github.com/jpavonabian/Gestor-de-Pomodoros/releases/download/2.0/GestorDePomodoros-2.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/jpavonabian/Gestor-de-Pomodoros",
+    "downloadUrl": "https://github.com/jpavonabian/Gestor-de-Pomodoros/releases/download/2.0/GestorDePomodoros-2.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-soundWave",
+    "addonId": "soundWave",
+    "addonName": "soundWave: Faster-than-realtime text-to-audio renderer",
+    "version": "1.2.19",
+    "title": "Hướng dẫn và đánh giá tiện ích: soundWave: Faster-than-realtime text-to-audio renderer (Bản 1.2.19)",
+    "summary": "Thông tin chi tiết về tiện ích soundWave: Faster-than-realtime text-to-audio renderer trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "13/12/2026",
+    "timestamp": "2026-12-12T20:48:47Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Andre Louis** phát triển theo giấy phép **GPL v2**.\n\nRender text to an audio file using supported NVDA synthesizers.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải soundWave: Faster-than-realtime text-to-audio renderer](https://github.com/OnjLouis/soundWave/releases/download/v1.2.19/soundWave-1.2.19.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/OnjLouis/soundWave",
+    "downloadUrl": "https://github.com/OnjLouis/soundWave/releases/download/v1.2.19/soundWave-1.2.19.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-terminalViewNVDA",
+    "addonId": "terminalViewNVDA",
+    "addonName": "Terminal View",
+    "version": "1.5.1",
+    "title": "Hướng dẫn và đánh giá tiện ích: Terminal View (Bản 1.5.1)",
+    "summary": "Thông tin chi tiết về tiện ích Terminal View trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-12T16:21:48Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Wellington Cruz** phát triển theo giấy phép **GPL v2**.\n\nOpens a tree of the terminal's requests and responses (NVDA+Alt+T) that you can browse, search and copy, with tables you can navigate cell by cell, and plays a sound when a slow response finishes. NVDA's own terminal reading is not changed.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Terminal View](https://github.com/weliveiracruz/TerminalViewNVDA/releases/download/v1.5.1/terminalViewNVDA-1.5.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/weliveiracruz/TerminalViewNVDA",
+    "downloadUrl": "https://github.com/weliveiracruz/TerminalViewNVDA/releases/download/v1.5.1/terminalViewNVDA-1.5.1.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-vintageAudioCDPlayer",
+    "addonId": "vintageAudioCDPlayer",
+    "addonName": "Vintage Audio CD Player",
+    "version": "1.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Vintage Audio CD Player (Bản 1.0)",
+    "summary": "Thông tin chi tiết về tiện ích Vintage Audio CD Player trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-12T16:19:49Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Chris Gilland** phát triển theo giấy phép **GPL v2**.\n\nA simple audio CD player with play; pause; stop; track skip; seek; repeat; shuffle; intro scan; volume and mute. No ripping and no burning: it only plays audio CDs.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Vintage Audio CD Player](https://github.com/chrislgilland/vintage-audio-cd-player/releases/download/v1.0/CDPLAYER.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/chrislgilland/vintage-audio-cd-player",
+    "downloadUrl": "https://github.com/chrislgilland/vintage-audio-cd-player/releases/download/v1.0/CDPLAYER.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-NVDAStudio",
+    "addonId": "NVDAStudio",
+    "addonName": "NVDA Studio",
+    "version": "0.3.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: NVDA Studio (Bản 0.3.0)",
+    "summary": "Thông tin chi tiết về tiện ích NVDA Studio trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "12/12/2026",
+    "timestamp": "2026-12-12T16:01:54Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Felipe Garcia** phát triển theo giấy phép **GPL v2**.\n\nCreate, inspect, fix, test, and package NVDA add-ons inside NVDA with attachments and automatic background model routing.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải NVDA Studio](https://github.com/Blindex09/nvdastudio/releases/download/v0.3.0/NVDAStudio-0.3.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/Blindex09/nvdastudio",
+    "downloadUrl": "https://github.com/Blindex09/nvdastudio/releases/download/v0.3.0/NVDAStudio-0.3.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
     "id": "review-ricerca_testuale_accesso_digitale",
     "addonId": "ricerca_testuale_accesso_digitale",
     "addonName": "Text Search Accesso Digitale",
@@ -720,42 +1044,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-YoutubePlus",
-    "addonId": "YoutubePlus",
-    "addonName": "YouTubePlus",
-    "version": "2026.12.07",
-    "title": "Hướng dẫn và đánh giá tiện ích: YouTubePlus (Bản 2026.12.07)",
-    "summary": "Thông tin chi tiết về tiện ích YouTubePlus trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "08/12/2026",
-    "timestamp": "2026-12-08T02:17:38Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **NVDA_TH** phát triển theo giấy phép **GPL v2**.\n\nYoutubePlus là một add-on dành cho những ai yêu thích YouTube nhưng thấy nhiều tính năng trên web khó tiếp cận, chẳng hạn như đọc bình luận hoặc trò chuyện trực tiếp.\nChúng tôi mang những tính năng này đến với bạn thông qua giao diện người dùng của NVDA, theo cách dễ tiếp cận, vận hành bằng phím tắt và có thể tùy chỉnh.\nNgười dùng không cần phải quan tâm đến khóa API hay liên kết bất kỳ dữ liệu cá nhân nào với add-on.\n\nCác tính năng:\n• Theo dõi các kênh yêu thích của bạn và chắc chắn sẽ thấy mọi video họ đăng, không bị thuật toán của YouTube lọc bỏ.\n• Hệ thống Yêu thích đầy đủ cho video, kênh và danh sách phát, cùng Danh sách xem sau cho những video bạn muốn xem lúc khác — có danh mục, sắp xếp, và tự động cập nhật ngầm để giữ thông tin kênh, danh sách phát luôn mới.\n• Tìm kiếm tích hợp sẵn với lịch sử tìm kiếm được lưu lại, cùng phím tắt Tìm kiếm nhanh để tìm ngay lập tức bằng văn bản đang chọn hoặc nội dung trong bộ nhớ tạm.\n• Duyệt trực tiếp video, video ngắn, luồng phát trực tiếp, danh sách phát và podcast của một kênh, mà không cần rời khỏi giao diện dễ tiếp cận.\n• Đọc bình luận và bản phát lại trò chuyện trực tiếp, đồng thời theo dõi trò chuyện trực tiếp ngay khi diễn ra: đọc to bằng một giọng riêng do bạn chọn, kèm âm thanh cảnh báo cho Super Chat, Super Sticker và thành viên kênh mới.\n• Gửi ảnh thu nhỏ của video thẳng đến ứng dụng Be My Eyes để nghe mô tả trực tiếp (yêu cầu đã cài đặt Be My Eyes)\n• Tải xuống video, âm thanh hoặc phụ đề (với nhiều tùy chọn định dạng) để dùng ngoại tuyến.\n• Hỗ trợ nhiều hồ sơ người dùng, có sẵn chức năng sao lưu và khôi phục.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải YouTubePlus](https://github.com/NVDATH/Youtube-Plus-for-NVDA/releases/download/v2026.12.07/YoutubePlus-2026.12.07.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/NVDATH/Youtube-Plus-for-NVDA/",
-    "downloadUrl": "https://github.com/NVDATH/Youtube-Plus-for-NVDA/releases/download/v2026.12.07/YoutubePlus-2026.12.07.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-objPad",
     "addonId": "objPad",
     "addonName": "ObjPad",
@@ -1044,42 +1332,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-soundWave",
-    "addonId": "soundWave",
-    "addonName": "soundWave: Faster-than-realtime text-to-audio renderer",
-    "version": "1.2.18",
-    "title": "Hướng dẫn và đánh giá tiện ích: soundWave: Faster-than-realtime text-to-audio renderer (Bản 1.2.18)",
-    "summary": "Thông tin chi tiết về tiện ích soundWave: Faster-than-realtime text-to-audio renderer trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "07/12/2026",
-    "timestamp": "2026-12-06T22:34:28Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Andre Louis** phát triển theo giấy phép **GPL v2**.\n\nRender text to an audio file using supported NVDA synthesizers.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải soundWave: Faster-than-realtime text-to-audio renderer](https://github.com/OnjLouis/soundWave/releases/download/v1.2.18/soundWave-1.2.18.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/OnjLouis/soundWave",
-    "downloadUrl": "https://github.com/OnjLouis/soundWave/releases/download/v1.2.18/soundWave-1.2.18.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-extraTools",
     "addonId": "extraTools",
     "addonName": "Extra Tools",
@@ -1293,42 +1545,6 @@
     ],
     "repoUrl": "https://github.com/cartertemm/AI-content-describer/",
     "downloadUrl": "https://github.com/cartertemm/AI-content-describer/releases/download/v2026.12.05/AIContentDescriber-2026.12.05.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-cloudUploader",
-    "addonId": "cloudUploader",
-    "addonName": "Cloud Uploader",
-    "version": "5.0.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: Cloud Uploader (Bản 5.0.0)",
-    "summary": "Thông tin chi tiết về tiện ích Cloud Uploader trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "05/12/2026",
-    "timestamp": "2026-12-05T04:40:17Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Naday** phát triển theo giấy phép **GPL v2**.\n\nUpload a file, or record and upload microphone/computer audio, anonymously to a host of your choice. When uploading a file you can also paste a YouTube link to download its audio and upload that (as an MP3 by default, or exactly as downloaded if you turn the conversion off in Settings). If ffmpeg is missing, Cloud Uploader can download it for you. On Windows 7, YouTube downloads use a Windows 7 build of yt-dlp, plus QuickJS, a small extra tool the add-on can download for you. NVDA+alt+o opens a menu: U to upload a file, R to record and upload, B to start background recording, H for upload history. Once background recording is running, press NVDA+alt+o again to stop it.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.2**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Cloud Uploader](https://github.com/Nadayy/CloudUploader/releases/download/v5.0.0/cloudUploader.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/Nadayy/CloudUploader",
-    "downloadUrl": "https://github.com/Nadayy/CloudUploader/releases/download/v5.0.0/cloudUploader.nvda-addon",
     "license": "GPL v2"
   },
   {
