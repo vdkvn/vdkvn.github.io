@@ -1,7 +1,43 @@
 {
-  "lastChecked": "2026-12-13T13:00:55.148Z",
-  "lastCheckedVN": "13/12/2026",
+  "lastChecked": "2026-12-14T13:41:46.121Z",
+  "lastCheckedVN": "14/12/2026",
   "items": [
+    {
+      "slug": "nvdaru-unigram-plus",
+      "projectName": "Cộng đồng Nga (UnigramPlus Telegram)",
+      "category": "Tiện ích ứng dụng",
+      "type": "Addon Nga",
+      "timestamp": "2026-12-14T12:16:56Z",
+      "date": "14/12/2026",
+      "summary": "UnigramPlus 6.1.6",
+      "fullMessage": "UnigramPlus 6.1.6\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LGA3aGC1YnVof5MKqyZTmf",
+      "sha": "f9a43f9",
+      "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/f9a43f99030ef50ef78a5173e76ebe96e66a635b"
+    },
+    {
+      "slug": "nvda-screen-reader",
+      "projectName": "NVDA Screen Reader",
+      "category": "Phần mềm tiếp cận",
+      "type": "Trình đọc màn hình",
+      "timestamp": "2026-12-14T05:09:25Z",
+      "date": "14/12/2026",
+      "summary": "Add unassigned commands to read from the beginning of the line up to the cursor and from the cursor to the end of the line, both for caret and review cursor (#21277)",
+      "fullMessage": "Add unassigned commands to read from the beginning of the line up to the cursor and from the cursor to the end of the line, both for caret and review cursor (#21277)\n\nFixes #15093\n\n### Summary of the issue:\nUsers coming from JAWS or working with long lines often need to read\nonly the portion of the current line before or after the system caret or\nreview cursor, without reading the entire line. Currently, NVDA only\nprovides commands to read the full line under the system caret\n(`NVDA+upArrow` / `NVDA+l`) or the review cursor (`numpad8` /\n`NVDA+shift+.`).\n### Description of user facing changes:\nFour new unassigned commands have been added (available in the Input\nGestures dialog under the **System caret** and **Text review**\ncategories):\n* **Read from the beginning of the line up to the caret**\n* **Read from the caret to the end of the line**\n* **Read from the beginning of the line up to the review cursor**\n* **Read from the review cursor to the end of the line**\n\nFor each command:\n* Pressing once reads the corresponding text range.\n* Pressing twice spells the text.\n* Pressing three times spells the text using character descriptions.\n\nThe two commands related to review cursor are also available on lock\nscreen, since the corresponding command to read the whole line is too.\nOn the opposite, the command to read the current line at the system\ncaret position is not available on lock screen so neither are the\ncommands to read the beginning or the end of the line where the caret\nis.\n\nAs discussed in #15093, these commands are provided unassigned for now.\nAssigning them default gestures can still be in a subsequent step if\nneeded.\n\nNote: These commands have not been added to the Quick Start Guide\n(`keyCommands.md` / Quick Start section), as unassigned commands are not\nlisted there.\n\n### Description of developer facing changes:\nN/A\n### Description of development approach:\n* Refactored `GlobalCommands.script_reportCurrentLine` and\n`GlobalCommands.script_review_currentLine` to delegate to shared helper\nmethods (`_readLineHelper` and `_reviewLineHelper`) accepting `\"all\"`,\n`\"start\"`, or `\"end\"`.\n* After collapsing the text info (in case of selected text), used\n`TextInfo.copy()` and `TextInfo.expand(textInfos.UNIT_LINE)`, adjusting\n`info.end` or `info.start` to the original caret or review cursor\nposition.\n* Added `script_readLineStartToCaret` and `script_readCaretToLineEnd`\nunder `SCRCAT_SYSTEMCARET`.\n* Added `script_review_readFromLineStart` and\n`script_review_readToLineEnd` under `SCRCAT_TEXTREVIEW`, and registered\nboth in `utils.security.getSafeScripts()` to match\n`script_review_currentLine` (while keeping the system caret commands out\nof `getSafeScripts()`, matching `script_reportCurrentLine`).\n* Updated `user_docs/en/changes.md` and `user_docs/en/userGuide.md`.\n\n### Testing strategy:\nManual tests:\n* Assign temporary gestures to all four commands in the Input Gestures\ndialog.\n* Test single, double, and triple presses in editable text controls\n(Notepad, rich edit controls) and in browse mode (web pages).\n* Test edge cases:\n* Caret or review cursor positioned at the very start or very end of a\nline (verifying NVDA reports \"blank\").\n  * Empty lines.\n  * Text selected across a single line or across multiple lines.\n* Verify that new review cursor commands act the same way as reveiw\ncurrent line command regarding braille, with 3 thetering modes and caret\nmoves review cursor on or off.\n* Verify that the review cursor commands are safely accessible on the\nWindows lock screen, while the system caret commands are blocked on the\nlock screen.\n\n### Known issues with pull request:\nAlthough a consensus was reached in #15093 to keep these scripts\nunbound, it should be noted that:\n* keeping them unbound will make their adoption less straight forward\n* the consensus was found because it's easier to agree on doing nothing\ninstead of suggesting assignments which will necessarily dissatisfy\nadd-on authors or users\n\nThus, if NV Access accepts it, I can assign shortcuts in this PR, e.g.:\n* `NVDA+shift+pageUp/pageDown`, which seems already used by an add-on\ndoing this job (not in the store)\n* `NVDA+shift+numpad4/6` (desktop) or `NVDA+control+up/downArrow`\n(laptop)\n\nThese may not be these ones, but if NV Access agrees on the fact that we\nwant them assign, we can continue the discussion excluding the\nunassigned commands solution and find the best trade-off.",
+      "sha": "ca372bd",
+      "url": "https://github.com/nvaccess/nvda/commit/ca372bdd6fa5714b4a9ee34028df1fc857f5c488"
+    },
+    {
+      "slug": "nvdajp-community",
+      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
+      "category": "Bản địa hóa & Giọng đọc",
+      "type": "NVDA Nhật Bản",
+      "timestamp": "2026-12-14T03:01:38Z",
+      "date": "14/12/2026",
+      "summary": "update Python 3.15 and Python Manager instructions in AGENTS.md, readme-nvdajp.md, and projectDocs/jp/README.md",
+      "fullMessage": "docs: update Python 3.15 and Python Manager instructions in AGENTS.md, readme-nvdajp.md, and projectDocs/jp/README.md",
+      "sha": "e09afc1",
+      "url": "https://github.com/nvdajp/nvdajp/commit/e09afc13ce7d8e9cd124d8845644fbc77f087924"
+    },
     {
       "slug": "nvdaes-clip-contents-designer",
       "projectName": "Cộng đồng Tây Ban Nha (Clip Contents Designer)",
@@ -13,42 +49,6 @@
       "fullMessage": "Update translations",
       "sha": "811d12c",
       "url": "https://github.com/nvdaes/clipContentsDesigner/commit/811d12cac92abac5721ac31ec5bf7407ff3574a5"
-    },
-    {
-      "slug": "nvda-screen-reader",
-      "projectName": "NVDA Screen Reader",
-      "category": "Phần mềm tiếp cận",
-      "type": "Trình đọc màn hình",
-      "timestamp": "2026-12-11T03:40:27Z",
-      "date": "11/12/2026",
-      "summary": "Fixed an issue where updates were blocked when launching the speech viewer without moving the mouse. (#21271)",
-      "fullMessage": "Fixed an issue where updates were blocked when launching the speech viewer without moving the mouse. (#21271)\n\nFixes: #21265\n\n### Summary of the issue:\n\nWhen the Speech Viewer is launched, if the mouse is hovering over the\nSpeech Viewer without moving, this will prevent updates from occurring.\n\n### Description of user facing changes:\n\nWhen the Speech Viewer is launched, if the mouse is over the Speech\nViewer, keeping it stationary will not prevent updates from occurring.\n\n### Description of developer facing changes:\n\n### Description of development approach:\n\nRecord the initial mouse position when the Speech Viewer is initialized,\nand check whether the mouse has moved in the mouse move event of the\ntext control.\n\n### Testing strategy:\n\nManual Testing:\n\nSet up a gesture to launch the Speech Viewer.\n\n1.  Move the mouse to the location where the Speech Viewer will appear.\n2. Use the gesture to open the Speech Viewer.\n3.  Perform some actions using the keyboard.\n4.  Move the mouse slightly.\n\nIn step 3, the text updates correctly; after step 4, if the mouse is\npositioned over a text control, the text stops updating.\n\nRepeatedly launching and closing the Speech Viewer works as expected.\n\nWhen switching between windows multiple times using `alt+tab` without\nmoving the mouse, the Speech Viewer updates normally.",
-      "sha": "fb1d37f",
-      "url": "https://github.com/nvaccess/nvda/commit/fb1d37fb019a66e77ce9a6e86cb9b62c7793967f"
-    },
-    {
-      "slug": "nvdajp-community",
-      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
-      "category": "Bản địa hóa & Giọng đọc",
-      "type": "NVDA Nhật Bản",
-      "timestamp": "2026-12-08T03:07:04Z",
-      "date": "08/12/2026",
-      "summary": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21275)",
-      "fullMessage": "Merge remote-tracking branch 'nvaccess/beta' into betajp (#21275)",
-      "sha": "f2f2435",
-      "url": "https://github.com/nvdajp/nvdajp/commit/f2f2435d90eeafb5af4ba099468ced7c1bf6a135"
-    },
-    {
-      "slug": "nvdaru-unigram-plus",
-      "projectName": "Cộng đồng Nga (UnigramPlus Telegram)",
-      "category": "Tiện ích ứng dụng",
-      "type": "Addon Nga",
-      "timestamp": "2026-12-07T14:58:18Z",
-      "date": "07/12/2026",
-      "summary": "sr: use Unigram's Cyrillic strings for chat-list status markers",
-      "fullMessage": "sr: use Unigram's Cyrillic strings for chat-list status markers\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LGA3aFML6Wrekezurw6UdS",
-      "sha": "5084fc9",
-      "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/5084fc9077bc91b8a22c70a7ca2938aa54c9e57c"
     },
     {
       "slug": "google-tts-for-nvda",
