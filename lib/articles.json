@@ -1,14 +1,86 @@
 [
   {
+    "id": "review-termAssist",
+    "addonId": "termAssist",
+    "addonName": "TermAssist — terminal assistant",
+    "version": "1.2.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: TermAssist — terminal assistant (Bản 1.2.0)",
+    "summary": "Thông tin chi tiết về tiện ích TermAssist — terminal assistant trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "15/12/2026",
+    "timestamp": "2026-12-15T06:03:55Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Peera Pilarit** phát triển theo giấy phép **GPL v2**.\n\nMakes PuTTY, KiTTY, Windows Terminal and the Windows console easier to use with NVDA when working on Linux servers: sounds when a command finishes or shows an error, output viewer and line review, editing the command line in a normal edit field, writing multi-line text and files, muting typed characters at password prompts, nano/vim/pager announcements, and a searchable Thai/English Ubuntu command library with 13 service packs (Docker, Nginx, MySQL, PostgreSQL and more) that can pick values from the server. Press NVDA+Control+Shift+P in a terminal, then H for help.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải TermAssist — terminal assistant](https://github.com/9Peera/termAssist/releases/download/v1.2.0/termAssist-1.2.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/9Peera/termAssist",
+    "downloadUrl": "https://github.com/9Peera/termAssist/releases/download/v1.2.0/termAssist-1.2.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-rdAccess",
+    "addonId": "rdAccess",
+    "addonName": "Remote Desktop Accessibility",
+    "version": "2.1.1",
+    "title": "Hướng dẫn và đánh giá tiện ích: Remote Desktop Accessibility (Bản 2.1.1)",
+    "summary": "Thông tin chi tiết về tiện ích Remote Desktop Accessibility trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "15/12/2026",
+    "timestamp": "2026-12-15T01:47:01Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Leonard de Ruijter** phát triển theo giấy phép **GPL v2+**.\n\nAllows using speech and braille with Microsoft Remote Desktop, Citrix Workspace, Parallels RAS and VMware Horizon\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Remote Desktop Accessibility](https://github.com/LeonarddeR/rdAccess/releases/download/2.1.1/rdAccess-2.1.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/LeonarddeR/rdAccess",
+    "downloadUrl": "https://github.com/LeonarddeR/rdAccess/releases/download/2.1.1/rdAccess-2.1.1.nvda-addon",
+    "license": "GPL v2+"
+  },
+  {
     "id": "review-unigramPlus",
     "addonId": "unigramPlus",
     "addonName": "UnigramPlus",
-    "version": "6.1.6",
-    "title": "Hướng dẫn và đánh giá tiện ích: UnigramPlus (Bản 6.1.6)",
+    "version": "6.1.7",
+    "title": "Hướng dẫn và đánh giá tiện ích: UnigramPlus (Bản 6.1.7)",
     "summary": "Thông tin chi tiết về tiện ích UnigramPlus trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
     "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "14/12/2026",
-    "timestamp": "2026-12-14T12:21:49Z",
+    "publishedDate": "15/12/2026",
+    "timestamp": "2026-12-14T19:14:37Z",
     "sections": [
       {
         "heading": "1. Thông tin tiện ích",
@@ -28,12 +100,120 @@
       },
       {
         "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải UnigramPlus](https://github.com/Kostya-Gladkiy/UnigramPlus/releases/download/6.1.6/unigramPlus-6.1.6.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+        "content": "1. Nhấn [Tải UnigramPlus](https://github.com/Kostya-Gladkiy/UnigramPlus/releases/download/6.1.7/unigramPlus-6.1.7.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
       }
     ],
     "repoUrl": "https://github.com/Kostya-Gladkiy/UnigramPlus/",
-    "downloadUrl": "https://github.com/Kostya-Gladkiy/UnigramPlus/releases/download/6.1.6/unigramPlus-6.1.6.nvda-addon",
+    "downloadUrl": "https://github.com/Kostya-Gladkiy/UnigramPlus/releases/download/6.1.7/unigramPlus-6.1.7.nvda-addon",
     "license": "GPL v2"
+  },
+  {
+    "id": "review-musicLyricFinder",
+    "addonId": "musicLyricFinder",
+    "addonName": "Music & Lyrics Finder",
+    "version": "1.0.1",
+    "title": "Hướng dẫn và đánh giá tiện ích: Music & Lyrics Finder (Bản 1.0.1)",
+    "summary": "Thông tin chi tiết về tiện ích Music & Lyrics Finder trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "14/12/2026",
+    "timestamp": "2026-12-14T16:18:35Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Çağrı Doğan <cagrid@hotmail.com>** phát triển theo giấy phép **GPL v2**.\n\nIdentify music playing around you or on your computer, and pull up its lyrics.\nRecognize by listening captures your configured microphone and/or system-audio (loopback) device — either one alone, or both mixed together at once if you've set up both in settings. Recognize from file identifies a track from an audio file already on your computer.\nOnce a track is recognized, fetch and read its lyrics in a browsable window with a single keystroke. The recognized track can optionally be copied to the clipboard automatically, and the beep sound played during recognition can be turned off.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Music & Lyrics Finder](https://github.com/Surveyor123/musicLyricFinder/releases/download/v1.0.1/musicLyricFinder-1.0.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/Surveyor123/musicLyricFinder",
+    "downloadUrl": "https://github.com/Surveyor123/musicLyricFinder/releases/download/v1.0.1/musicLyricFinder-1.0.1.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-lastItemAnnouncer",
+    "addonId": "lastItemAnnouncer",
+    "addonName": "Last Item Announcer",
+    "version": "2.1.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Last Item Announcer (Bản 2.1.0)",
+    "summary": "Thông tin chi tiết về tiện ích Last Item Announcer trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "14/12/2026",
+    "timestamp": "2026-12-14T15:12:51Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Jan Balák** phát triển theo giấy phép **GPL v2**.\n\nAnnounces the last item in HTML lists (ul/ol/dl). Provides configurable position info; item-number counting and nesting-level announcements. Full support for definition lists (a.k.a. description lists): I/Shift+I pair navigation; term/definition labels; item-count correction. Works in browse mode (web) and in applications.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Last Item Announcer](https://github.com/jaxcze/Last-item-announcer/releases/download/v2.1.0/lastItemAnnouncer-2.1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/jaxcze/Last-item-announcer/",
+    "downloadUrl": "https://github.com/jaxcze/Last-item-announcer/releases/download/v2.1.0/lastItemAnnouncer-2.1.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-unicodeBrailleInput",
+    "addonId": "unicodeBrailleInput",
+    "addonName": "Unicode Braille Input",
+    "version": "5.1.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Unicode Braille Input (Bản 5.1.0)",
+    "summary": "Thông tin chi tiết về tiện ích Unicode Braille Input trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "14/12/2026",
+    "timestamp": "2026-12-14T14:15:41Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Leonard de Ruijter** phát triển theo giấy phép **GPL v2+**.\n\nUtilities to convert text to Unicode braille\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Unicode Braille Input](https://github.com/LeonarddeR/unicodebrailleinput/releases/download/5.1.0/unicodeBrailleInput-5.1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/LeonarddeR/unicodebrailleinput",
+    "downloadUrl": "https://github.com/LeonarddeR/unicodebrailleinput/releases/download/5.1.0/unicodeBrailleInput-5.1.0.nvda-addon",
+    "license": "GPL v2+"
   },
   {
     "id": "review-ytdlpDownloader",
@@ -681,42 +861,6 @@
     ],
     "repoUrl": "https://github.com/Bibeksharma5/win11_access",
     "downloadUrl": "https://github.com/Bibeksharma5/win11_access/releases/download/V1.2/win11_access.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-termAssist",
-    "addonId": "termAssist",
-    "addonName": "TermAssist — terminal assistant",
-    "version": "1.1.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: TermAssist — terminal assistant (Bản 1.1.0)",
-    "summary": "Thông tin chi tiết về tiện ích TermAssist — terminal assistant trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "12/12/2026",
-    "timestamp": "2026-12-12T08:23:09Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Peera Pilarit** phát triển theo giấy phép **GPL v2**.\n\nMakes PuTTY, KiTTY, Windows Terminal and the Windows console easier to use with NVDA when working on Linux servers: sounds when a command finishes or shows an error, output viewer and line review, editing the command line in a normal edit field, writing multi-line text and files, muting typed characters at password prompts, nano/vim/pager announcements, and a searchable Thai/English Ubuntu command library with 13 service packs (Docker, Nginx, MySQL, PostgreSQL and more) that can pick values from the server. Press NVDA+Control+Shift+P in a terminal, then H for help.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải TermAssist — terminal assistant](https://github.com/9Peera/termAssist/releases/download/v1.1.0/termAssist-1.1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/9Peera/termAssist",
-    "downloadUrl": "https://github.com/9Peera/termAssist/releases/download/v1.1.0/termAssist-1.1.0.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -2301,42 +2445,6 @@
     ],
     "repoUrl": "https://github.com/Peetchy/line-mr-for-win",
     "downloadUrl": "https://github.com/Peetchy/line-mr-for-win/releases/download/v0.6.3/lineMR-0.6.3.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-musicLyricFinder",
-    "addonId": "musicLyricFinder",
-    "addonName": "Music & Lyrics Finder",
-    "version": "1.0.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: Music & Lyrics Finder (Bản 1.0.0)",
-    "summary": "Thông tin chi tiết về tiện ích Music & Lyrics Finder trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "01/12/2026",
-    "timestamp": "2026-12-01T07:59:05Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Çağrı Doğan <cagrid@hotmail.com>** phát triển theo giấy phép **GPL v2**.\n\nIdentify music playing around you or on your computer, and pull up its lyrics.\nRecognize by listening captures your configured microphone and/or system-audio (loopback) device — either one alone, or both mixed together at once if you've set up both in settings. Recognize from file identifies a track from an audio file already on your computer.\nOnce a track is recognized, fetch and read its lyrics in a browsable window with a single keystroke. The recognized track can optionally be copied to the clipboard automatically, and the beep sound played during recognition can be turned off.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Music & Lyrics Finder](https://github.com/Surveyor123/musicLyricFinder/releases/download/v1.0.0/musicLyricFinder-1.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/Surveyor123/musicLyricFinder",
-    "downloadUrl": "https://github.com/Surveyor123/musicLyricFinder/releases/download/v1.0.0/musicLyricFinder-1.0.0.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -9720,42 +9828,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-rdAccess",
-    "addonId": "rdAccess",
-    "addonName": "Remote Desktop Accessibility",
-    "version": "2.0.4",
-    "title": "Hướng dẫn và đánh giá tiện ích: Remote Desktop Accessibility (Bản 2.0.4)",
-    "summary": "Thông tin chi tiết về tiện ích Remote Desktop Accessibility trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "06/10/2026",
-    "timestamp": "2026-10-05T23:10:23Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Leonard de Ruijter** phát triển theo giấy phép **GPL v2+**.\n\nAllows using speech and braille with Microsoft Remote Desktop, Citrix Workspace, Parallels RAS and VMware Horizon\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2027.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Remote Desktop Accessibility](https://github.com/LeonarddeR/rdAccess/releases/download/2.0.4/rdAccess-2.0.4.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/LeonarddeR/rdAccess",
-    "downloadUrl": "https://github.com/LeonarddeR/rdAccess/releases/download/2.0.4/rdAccess-2.0.4.nvda-addon",
-    "license": "GPL v2+"
-  },
-  {
     "id": "review-fzChatGPTCompanion",
     "addonId": "fzChatGPTCompanion",
     "addonName": "ChatGPT Companion",
@@ -11049,42 +11121,6 @@
     ],
     "repoUrl": "https://github.com/Dennisl123/outlookFirstLineSilence/tree/v1.0.18",
     "downloadUrl": "https://github.com/Dennisl123/outlookFirstLineSilence/releases/download/v1.0.18/outlookFirstLineSilence-1.0.18.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-lastItemAnnouncer",
-    "addonId": "lastItemAnnouncer",
-    "addonName": "Last Item Announcer",
-    "version": "2.0.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: Last Item Announcer (Bản 2.0.0)",
-    "summary": "Thông tin chi tiết về tiện ích Last Item Announcer trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "10/09/2026",
-    "timestamp": "2026-09-10T04:17:13Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Jan Balák** phát triển theo giấy phép **GPL v2**.\n\nAnnounces the last item in HTML lists (ul/ol/dl). Provides configurable position info; item-number counting and nesting-level announcements. Full support for definition lists (a.k.a. description lists): I/Shift+I pair navigation; term/definition labels; item-count correction. Works in browse mode (web) and in applications.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Last Item Announcer](https://github.com/jaxcze/Last-item-announcer/releases/download/v2.0.0/lastItemAnnouncer-2.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/jaxcze/Last-item-announcer/",
-    "downloadUrl": "https://github.com/jaxcze/Last-item-announcer/releases/download/v2.0.0/lastItemAnnouncer-2.0.0.nvda-addon",
     "license": "GPL v2"
   },
   {
