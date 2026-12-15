@@ -1041,19 +1041,19 @@ kbd { font-family: inherit; font-size: .9375rem; white-space: normal; }
 }
 
 @media (max-width: 640px) {
+  .site-footer {
+    padding-block: 1.5rem;
+  }
   .feedback-floating-wrapper {
-    bottom: 0.75rem;
-    right: 0.75rem;
+    position: static;
+    display: flex;
+    justify-content: center;
+    padding: 0 1rem 1.75rem;
   }
   .feedback-floating-btn {
-    padding: 0;
-    width: 44px;
-    height: 44px;
+    width: 100%;
+    max-width: 22rem;
     justify-content: center;
-    border-radius: 999px;
-  }
-  .feedback-floating-btn span {
-    display: none;
   }
 }
 
