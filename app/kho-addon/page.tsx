@@ -114,7 +114,10 @@ export default function KhoAddonPage() {
         return;
       }
       e.preventDefault();
-      searchInputRef.current?.focus();
+      e.stopPropagation();
+      requestAnimationFrame(() => {
+        searchInputRef.current?.focus();
+      });
     };
     window.addEventListener("keydown", handleSlashShortcut);
     return () => window.removeEventListener("keydown", handleSlashShortcut);
@@ -376,6 +379,7 @@ export default function KhoAddonPage() {
                   <span className="filter-label">Sắp xếp:</span>
                   <button
                     type="button"
+                    aria-pressed={sortBy === "newest"}
                     className={`filter-chip ${sortBy === "newest" ? "active" : ""}`}
                     onClick={() => setSortBy("newest")}
                   >
@@ -383,6 +387,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={sortBy === "name"}
                     className={`filter-chip ${sortBy === "name" ? "active" : ""}`}
                     onClick={() => setSortBy("name")}
                   >
@@ -394,6 +399,7 @@ export default function KhoAddonPage() {
                   <span className="filter-label">Cửa hàng:</span>
                   <button
                     type="button"
+                    aria-pressed={storeFilter === "all"}
                     className={`filter-chip ${storeFilter === "all" ? "active" : ""}`}
                     onClick={() => setStoreFilter("all")}
                   >
@@ -401,6 +407,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={storeFilter === "inStore"}
                     className={`filter-chip ${storeFilter === "inStore" ? "active" : ""}`}
                     onClick={() => setStoreFilter("inStore")}
                   >
@@ -408,6 +415,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={storeFilter === "notInStore"}
                     className={`filter-chip ${storeFilter === "notInStore" ? "active" : ""}`}
                     onClick={() => setStoreFilter("notInStore")}
                   >
@@ -419,6 +427,7 @@ export default function KhoAddonPage() {
                   <span className="filter-label">Ngôn ngữ:</span>
                   <button
                     type="button"
+                    aria-pressed={langFilter === "all"}
                     className={`filter-chip ${langFilter === "all" ? "active" : ""}`}
                     onClick={() => setLangFilter("all")}
                   >
@@ -426,6 +435,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={langFilter === "vi"}
                     className={`filter-chip ${langFilter === "vi" ? "active" : ""}`}
                     onClick={() => setLangFilter("vi")}
                   >
@@ -433,6 +443,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={langFilter === "other"}
                     className={`filter-chip ${langFilter === "other" ? "active" : ""}`}
                     onClick={() => setLangFilter("other")}
                   >
@@ -444,6 +455,7 @@ export default function KhoAddonPage() {
                   <span className="filter-label">Cộng đồng:</span>
                   <button
                     type="button"
+                    aria-pressed={originFilter === "all"}
                     className={`filter-chip ${originFilter === "all" ? "active" : ""}`}
                     onClick={() => setOriginFilter("all")}
                   >
@@ -451,6 +463,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={originFilter === "vietnam"}
                     className={`filter-chip ${originFilter === "vietnam" ? "active" : ""}`}
                     onClick={() => setOriginFilter("vietnam")}
                   >
@@ -458,6 +471,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={originFilter === "spain"}
                     className={`filter-chip ${originFilter === "spain" ? "active" : ""}`}
                     onClick={() => setOriginFilter("spain")}
                   >
@@ -465,6 +479,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={originFilter === "russia"}
                     className={`filter-chip ${originFilter === "russia" ? "active" : ""}`}
                     onClick={() => setOriginFilter("russia")}
                   >
@@ -472,6 +487,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={originFilter === "france"}
                     className={`filter-chip ${originFilter === "france" ? "active" : ""}`}
                     onClick={() => setOriginFilter("france")}
                   >
@@ -479,6 +495,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={originFilter === "japan"}
                     className={`filter-chip ${originFilter === "japan" ? "active" : ""}`}
                     onClick={() => setOriginFilter("japan")}
                   >
@@ -486,6 +503,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={originFilter === "nvdaaddons"}
                     className={`filter-chip ${originFilter === "nvdaaddons" ? "active" : ""}`}
                     onClick={() => setOriginFilter("nvdaaddons")}
                   >
@@ -493,6 +511,7 @@ export default function KhoAddonPage() {
                   </button>
                   <button
                     type="button"
+                    aria-pressed={originFilter === "international"}
                     className={`filter-chip ${originFilter === "international" ? "active" : ""}`}
                     onClick={() => setOriginFilter("international")}
                   >

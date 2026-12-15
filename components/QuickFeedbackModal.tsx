@@ -64,6 +64,7 @@ export function QuickFeedbackModal() {
           className="feedback-floating-btn"
           aria-haspopup="dialog"
           aria-expanded={isOpen}
+          aria-label="Báo lỗi hoặc góp ý nhanh cho Khánh"
           title="Báo lỗi hoặc góp ý nhanh cho Khánh"
         >
           <AlertTriangle size={16} aria-hidden="true" />

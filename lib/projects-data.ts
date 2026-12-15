@@ -68,7 +68,7 @@ export const projectsDetailList: ProjectDetail[] = [
       },
       {
         question: "Cách cài đặt và gỡ bỏ một tiện ích (.nvda-addon) như thế nào?",
-        answer: "Để cài đặt: Tải tệp .nvda-addon về máy, nhấn Enter vào tệp khi NVDA đang chạy & chọn 'Yes' (Đồng ý) để cài rồi khởi động lại NVDA. Để gỡ bỏ: Mở menu NVDA (NVDA + N) &rarr; Công cụ (Tools) &rarr; Quản lý tiện ích bổ sung (Add-ons Manager), chọn tiện ích cần gỡ và nhấn nút 'Gỡ bỏ' (Remove)."
+        answer: "Để cài đặt: Tải tệp .nvda-addon về máy, nhấn Enter vào tệp khi NVDA đang chạy & chọn 'Yes' (Đồng ý) để cài rồi khởi động lại NVDA. Để gỡ bỏ: Mở menu NVDA (NVDA + N) → Công cụ (Tools) → Quản lý tiện ích bổ sung (Add-ons Manager), chọn tiện ích cần gỡ và nhấn nút 'Gỡ bỏ' (Remove)."
       },
       {
         question: "Nếu NVDA bị đơ hoặc mất tiếng đột ngột, xử lý thế nào nhanh nhất?",
@@ -76,7 +76,7 @@ export const projectsDetailList: ProjectDetail[] = [
       },
       {
         question: "Phím NVDA (NVDA modifier key) là phím nào trên bàn phím?",
-        answer: "Mặc định phím NVDA là phím Insert (trên cả bàn phím số và cụm phím điều hướng). Nếu bạn dùng máy tính xách tay (Laptop), bạn có thể cấu hình thêm phím Caps Lock làm phím NVDA bằng cách vào menu NVDA &rarr; Tùy chọn &rarr; Bàn phím & chọn 'Dùng CapsLock làm phím bổ trợ NVDA'."
+        answer: "Mặc định phím NVDA là phím Insert (trên cả bàn phím số và cụm phím điều hướng). Nếu bạn dùng máy tính xách tay (Laptop), bạn có thể cấu hình thêm phím Caps Lock làm phím NVDA bằng cách vào menu NVDA → Tùy chọn → Bàn phím & chọn 'Dùng CapsLock làm phím bổ trợ NVDA'."
       },
       {
         question: "NVDA bản Cài đặt (Installer) và bản Di động (Portable) khác nhau điểm gì?",
