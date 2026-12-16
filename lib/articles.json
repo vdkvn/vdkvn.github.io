@@ -1,5 +1,113 @@
 [
   {
+    "id": "review-messageSweeper",
+    "addonId": "messageSweeper",
+    "addonName": "Message Sweeper - Clean Slack & Teams messages for NVDA",
+    "version": "1.1.2",
+    "title": "Hướng dẫn và đánh giá tiện ích: Message Sweeper - Clean Slack & Teams messages for NVDA (Bản 1.1.2)",
+    "summary": "Thông tin chi tiết về tiện ích Message Sweeper - Clean Slack & Teams messages for NVDA trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "16/12/2026",
+    "timestamp": "2026-12-16T06:02:56Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **KINTO Technologies Corporation** phát triển theo giấy phép **GPL v2**.\n\nWhen you focus a message in Slack or Microsoft Teams, NVDA reads what the app exposes: raw URLs, long runs of emoji labels and fullwidth decoration, leftover markdown symbols, and the sender, body, time and reactions in an order that is hard to follow. Message Sweeper rewrites that announcement: URLs are replaced with the title of the page they point to, runs of decorative emoji are removed and reported separately as a count, markdown and decoration are stripped, and the message is spoken as sender, body, links, time, reactions. The same cleaned text is sent to a braille display.\nOnly consecutive runs of emoji are removed, so emoji that carry information - one per line in a weekly schedule, for example - survive. That is the difference from simply lowering NVDA's symbol level, which applies everywhere and cannot tell decoration from content.\nA toggle command turns processing on or off. No key is assigned to it by default, so give it one under Message Sweeper in NVDA's Input Gestures dialog if you want it. The run length that counts as decoration, where the emoji summary is announced, and what to say when a page title cannot be fetched are configurable in NVDA's Settings, under Message Sweeper.\nFetching page titles requires an internet connection. Verified with Slack Desktop and the new Microsoft Teams on Windows 11.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2027.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Message Sweeper - Clean Slack & Teams messages for NVDA](https://github.com/kinto-technologies/message-sweeper/releases/download/v1.1.2/messageSweeper-1.1.2.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/kinto-technologies/message-sweeper/",
+    "downloadUrl": "https://github.com/kinto-technologies/message-sweeper/releases/download/v1.1.2/messageSweeper-1.1.2.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-voiceProfiles",
+    "addonId": "voiceProfiles",
+    "addonName": "Voice Profiles",
+    "version": "1.2.1",
+    "title": "Hướng dẫn và đánh giá tiện ích: Voice Profiles (Bản 1.2.1)",
+    "summary": "Thông tin chi tiết về tiện ích Voice Profiles trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "16/12/2026",
+    "timestamp": "2026-12-15T22:53:02Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Adam Samec** phát triển theo giấy phép **GPL v2**.\n\nAllows creation of voice profiles and easy switching between them.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Voice Profiles](https://github.com/adamsamec/VoiceProfiles/raw/main/dist/VoiceProfiles-1.2.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/adamsamec/VoiceProfiles/tree/main/addon",
+    "downloadUrl": "https://github.com/adamsamec/VoiceProfiles/raw/main/dist/VoiceProfiles-1.2.1.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-IPInfo",
+    "addonId": "IPInfo",
+    "addonName": "IP Info",
+    "version": "1.0.1",
+    "title": "Hướng dẫn và đánh giá tiện ích: IP Info (Bản 1.0.1)",
+    "summary": "Thông tin chi tiết về tiện ích IP Info trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "16/12/2026",
+    "timestamp": "2026-12-15T20:52:25Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Mohammadhosein Ghezelsofla** phát triển theo giấy phép **GPL v2**.\n\nThis add-on allows you to get information about your public IP address (such as country, city, ISP, and more) by pressing NVDA+Alt+I.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải IP Info](https://github.com/mohammadhoseinGhezelsofla/IPInfo/releases/download/v1.0.1/IPInfo-1.0.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/mohammadhoseinGhezelsofla/IPInfo",
+    "downloadUrl": "https://github.com/mohammadhoseinGhezelsofla/IPInfo/releases/download/v1.0.1/IPInfo-1.0.1.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
     "id": "review-AccessibleTerminalViewer",
     "addonId": "AccessibleTerminalViewer",
     "addonName": "AccessibleTerminalViewer",
@@ -972,42 +1080,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-voiceProfiles",
-    "addonId": "voiceProfiles",
-    "addonName": "Voice Profiles",
-    "version": "1.1.1",
-    "title": "Hướng dẫn và đánh giá tiện ích: Voice Profiles (Bản 1.1.1)",
-    "summary": "Thông tin chi tiết về tiện ích Voice Profiles trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "13/12/2026",
-    "timestamp": "2026-12-13T13:36:35Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Adam Samec** phát triển theo giấy phép **GPL v2**.\n\nAllows creation of voice profiles and easy switching between them.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Voice Profiles](https://github.com/adamsamec/VoiceProfiles/raw/main/dist/VoiceProfiles-1.1.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/adamsamec/VoiceProfiles/tree/main/addon",
-    "downloadUrl": "https://github.com/adamsamec/VoiceProfiles/raw/main/dist/VoiceProfiles-1.1.1.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-YoutubePlus",
     "addonId": "YoutubePlus",
     "addonName": "YouTubePlus",
@@ -1653,42 +1725,6 @@
     ],
     "repoUrl": "https://github.com/Computer-access/AutoLang",
     "downloadUrl": "https://github.com/Computer-access/AutoLang/releases/download/V2026.12.6/AutoLang-V2026.12.6.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-messageSweeper",
-    "addonId": "messageSweeper",
-    "addonName": "Message Sweeper - Clean Slack & Teams messages for NVDA",
-    "version": "1.1.1",
-    "title": "Hướng dẫn và đánh giá tiện ích: Message Sweeper - Clean Slack & Teams messages for NVDA (Bản 1.1.1)",
-    "summary": "Thông tin chi tiết về tiện ích Message Sweeper - Clean Slack & Teams messages for NVDA trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "09/12/2026",
-    "timestamp": "2026-12-09T00:34:02Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **KINTO Technologies Corporation** phát triển theo giấy phép **GPL v2**.\n\nWhen you focus a message in Slack or Microsoft Teams, NVDA reads what the app exposes: raw URLs, long runs of emoji labels and fullwidth decoration, leftover markdown symbols, and the sender, body, time and reactions in an order that is hard to follow. Message Sweeper rewrites that announcement: URLs are replaced with the title of the page they point to, runs of decorative emoji are removed and reported separately as a count, markdown and decoration are stripped, and the message is spoken as sender, body, links, time, reactions. The same cleaned text is sent to a braille display.\nOnly consecutive runs of emoji are removed, so emoji that carry information - one per line in a weekly schedule, for example - survive. That is the difference from simply lowering NVDA's symbol level, which applies everywhere and cannot tell decoration from content.\nA toggle command turns processing on or off. No key is assigned to it by default, so give it one under Message Sweeper in NVDA's Input Gestures dialog if you want it. The run length that counts as decoration, where the emoji summary is announced, and what to say when a page title cannot be fetched are configurable in NVDA's Settings, under Message Sweeper.\nFetching page titles requires an internet connection. Verified with Slack Desktop and the new Microsoft Teams on Windows 11.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2027.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Message Sweeper - Clean Slack & Teams messages for NVDA](https://github.com/kinto-technologies/message-sweeper/releases/download/v1.1.1/messageSweeper-1.1.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/kinto-technologies/message-sweeper/",
-    "downloadUrl": "https://github.com/kinto-technologies/message-sweeper/releases/download/v1.1.1/messageSweeper-1.1.1.nvda-addon",
     "license": "GPL v2"
   },
   {
