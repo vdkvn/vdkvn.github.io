@@ -1,18 +1,30 @@
 {
-  "lastChecked": "2026-12-16T11:37:44.968Z",
-  "lastCheckedVN": "16/12/2026",
+  "lastChecked": "2026-12-17T05:32:43.772Z",
+  "lastCheckedVN": "17/12/2026",
   "items": [
     {
       "slug": "nvda-screen-reader",
       "projectName": "NVDA Screen Reader",
       "category": "Phần mềm tiếp cận",
       "type": "Trình đọc màn hình",
-      "timestamp": "2026-12-16T08:44:30Z",
-      "date": "16/12/2026",
-      "summary": "Follow the system dark color scheme in Help documents (#21311)",
-      "fullMessage": "Follow the system dark color scheme in Help documents (#21311)\n\nFixes #14555\nSummary of the issue:\n\nHelp menu documents open as HTML in the browser. Their stylesheet sets dark text and dark purple headings, and it does not set a page background. On a dark color scheme the text is hard to read.\nDescription of user facing changes:\n\nThe User Guide, Commands Quick Reference, and What's New follow the system dark color scheme. Light mode stays a white page with the existing NVDA purple headings. Dark mode uses a dark page, light text, a lighter purple for headings and links, and a dark code block.\n\nNVDA's own windows are unchanged.\nDescription of developer facing changes:\n\nNone.\nDescription of development approach:\n\nuser_docs/styles.css is already linked from the generated Help documents, including translated copies. The light rules now set a white background and color-scheme: light, so a dark browser canvas cannot show through. A prefers-color-scheme: dark block overrides body text, headings, links, bold text, table borders, and code blocks. The title keeps white text on the NVDA purple #472F5F.\nTesting strategy:\n\nUnit tests and system tests do not cover this stylesheet.\n\nManual check, in a browser, with a local HTML page that links styles.css and numberedHeadings.css:\n\n    Emulate prefers-color-scheme: dark.\n    Expect a dark page, light body text, white bold text, lighter purple headings and links, visible table borders, and a dark code block. The title stays white on purple.\n    Emulate prefers-color-scheme: light.\n    Expect a white page, dark body text, the existing purple headings and links, and a light code block.\n\nChecked in a Chromium browser. Current Edge, Chrome, and Firefox honor prefers-color-scheme. The same stylesheet is shared by every language, so translated Help documents pick up the colors when their HTML is generated.",
-      "sha": "1afc260",
-      "url": "https://github.com/nvaccess/nvda/commit/1afc26021604bd8953961c556f18ae0459f86acb"
+      "timestamp": "2026-12-17T03:44:51Z",
+      "date": "17/12/2026",
+      "summary": "Update Python tooling (#21302)",
+      "fullMessage": "Update Python tooling (#21302)\n\nSummary of the issue:\n\nSeveral of our Python development tools have updates available.\nDescription of user facing changes:\n\nNone\nDescription of developer facing changes:\n\nSome tools have been updated, so may operate slightly differently.\nDescription of development approach:\n\nUpdated:\n\n    uv from 0.13.5 to 0.13.15\n    ruff from 0.16.3 to 0.17.7\n    prek from 0.4.14 to 0.6.3\n\nApplied ruff auto-fixes, and manually fixed mutable-class-default (RUF012), collapsible-if (SIM102).\n\nUpdated several ty rule names in pyproject.toml, and added severl new rules that were generating lots of diagnostics.",
+      "sha": "a131979",
+      "url": "https://github.com/nvaccess/nvda/commit/a131979c82f6d2c959e63b4b618879317ff6b3e8"
+    },
+    {
+      "slug": "nvdajp-community",
+      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
+      "category": "Bản địa hóa & Giọng đọc",
+      "type": "NVDA Nhật Bản",
+      "timestamp": "2026-12-17T02:28:07Z",
+      "date": "17/12/2026",
+      "summary": "Merge remote-tracking branch 'nvaccess/beta' into betajp",
+      "fullMessage": "Merge remote-tracking branch 'nvaccess/beta' into betajp\n\n# Conflicts:\n#\t.github/workflows/testAndPublish.yml",
+      "sha": "53b94cc",
+      "url": "https://github.com/nvdajp/nvdajp/commit/53b94cc36fc722dc6cc3656c49cd0634f2c303ad"
     },
     {
       "slug": "google-tts-for-nvda",
@@ -37,18 +49,6 @@
       "fullMessage": "Release Network Optimizer 1.4.0",
       "sha": "bce0e87",
       "url": "https://github.com/voduykhanhmata-ctrl/nvda-network-optimizer/commit/bce0e877a1ab5827e33a6a0b0c0192642b662475"
-    },
-    {
-      "slug": "nvdajp-community",
-      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
-      "category": "Bản địa hóa & Giọng đọc",
-      "type": "NVDA Nhật Bản",
-      "timestamp": "2026-12-15T01:14:06Z",
-      "date": "15/12/2026",
-      "summary": "Auto-fix: apply prek fixes",
-      "fullMessage": "Auto-fix: apply prek fixes",
-      "sha": "980b551",
-      "url": "https://github.com/nvdajp/nvdajp/commit/980b551c0f0ebafe891e6e22017022304a53db92"
     },
     {
       "slug": "nvdaru-unigram-plus",
