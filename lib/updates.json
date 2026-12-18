@@ -1,30 +1,30 @@
 {
-  "lastChecked": "2026-12-17T05:32:43.772Z",
-  "lastCheckedVN": "17/12/2026",
+  "lastChecked": "2026-12-18T04:57:27.375Z",
+  "lastCheckedVN": "18/12/2026",
   "items": [
     {
       "slug": "nvda-screen-reader",
       "projectName": "NVDA Screen Reader",
       "category": "Phần mềm tiếp cận",
       "type": "Trình đọc màn hình",
-      "timestamp": "2026-12-17T03:44:51Z",
-      "date": "17/12/2026",
-      "summary": "Update Python tooling (#21302)",
-      "fullMessage": "Update Python tooling (#21302)\n\nSummary of the issue:\n\nSeveral of our Python development tools have updates available.\nDescription of user facing changes:\n\nNone\nDescription of developer facing changes:\n\nSome tools have been updated, so may operate slightly differently.\nDescription of development approach:\n\nUpdated:\n\n    uv from 0.13.5 to 0.13.15\n    ruff from 0.16.3 to 0.17.7\n    prek from 0.4.14 to 0.6.3\n\nApplied ruff auto-fixes, and manually fixed mutable-class-default (RUF012), collapsible-if (SIM102).\n\nUpdated several ty rule names in pyproject.toml, and added severl new rules that were generating lots of diagnostics.",
-      "sha": "a131979",
-      "url": "https://github.com/nvaccess/nvda/commit/a131979c82f6d2c959e63b4b618879317ff6b3e8"
+      "timestamp": "2026-12-18T02:07:35Z",
+      "date": "18/12/2026",
+      "summary": "Add hammer and sickle (☭) to English symbols (#21319)",
+      "fullMessage": "Add hammer and sickle (☭) to English symbols (#21319)\n\nCloses #11015\nSummary of the issue:\n\nNVDA says nothing for the hammer and sickle symbol (☭, U+262D). It isn't in symbols.dic or the CLDR-generated cldr.dic, and it isn't in the upstream CLDR English annotations, so a CLDR update won't add it.\nDescription of user facing changes:\n\nNVDA now speaks ☭ as \"hammer and sickle\".\nDescription of developer facing changes:\n\nNone.",
+      "sha": "dbc6fdd",
+      "url": "https://github.com/nvaccess/nvda/commit/dbc6fdd592613db3bb8620a44b8987e5dfe207b2"
     },
     {
       "slug": "nvdajp-community",
       "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
       "category": "Bản địa hóa & Giọng đọc",
       "type": "NVDA Nhật Bản",
-      "timestamp": "2026-12-17T02:28:07Z",
+      "timestamp": "2026-12-17T13:13:20Z",
       "date": "17/12/2026",
-      "summary": "Merge remote-tracking branch 'nvaccess/beta' into betajp",
-      "fullMessage": "Merge remote-tracking branch 'nvaccess/beta' into betajp\n\n# Conflicts:\n#\t.github/workflows/testAndPublish.yml",
-      "sha": "53b94cc",
-      "url": "https://github.com/nvdajp/nvdajp/commit/53b94cc36fc722dc6cc3656c49cd0634f2c303ad"
+      "summary": "access morphs_to_string via translator2._t2 in smoke test",
+      "fullMessage": "test(jptools): access morphs_to_string via translator2._t2 in smoke test",
+      "sha": "a56da01",
+      "url": "https://github.com/nvdajp/nvdajp/commit/a56da014113a82b6e72d65b684a9653687af28b7"
     },
     {
       "slug": "google-tts-for-nvda",
