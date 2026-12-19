@@ -1,18 +1,18 @@
 {
-  "lastChecked": "2026-12-18T04:57:27.375Z",
-  "lastCheckedVN": "18/12/2026",
+  "lastChecked": "2026-12-19T04:50:23.584Z",
+  "lastCheckedVN": "19/12/2026",
   "items": [
     {
       "slug": "nvda-screen-reader",
       "projectName": "NVDA Screen Reader",
       "category": "Phần mềm tiếp cận",
       "type": "Trình đọc màn hình",
-      "timestamp": "2026-12-18T02:07:35Z",
+      "timestamp": "2026-12-18T07:07:12Z",
       "date": "18/12/2026",
-      "summary": "Add hammer and sickle (☭) to English symbols (#21319)",
-      "fullMessage": "Add hammer and sickle (☭) to English symbols (#21319)\n\nCloses #11015\nSummary of the issue:\n\nNVDA says nothing for the hammer and sickle symbol (☭, U+262D). It isn't in symbols.dic or the CLDR-generated cldr.dic, and it isn't in the upstream CLDR English annotations, so a CLDR update won't add it.\nDescription of user facing changes:\n\nNVDA now speaks ☭ as \"hammer and sickle\".\nDescription of developer facing changes:\n\nNone.",
-      "sha": "dbc6fdd",
-      "url": "https://github.com/nvaccess/nvda/commit/dbc6fdd592613db3bb8620a44b8987e5dfe207b2"
+      "summary": "Fix lint for #21259 (#21321)",
+      "fullMessage": "Fix lint for #21259 (#21321)\n\n#21259 was accidentally forced merged rather than queued for merge.",
+      "sha": "5eb3410",
+      "url": "https://github.com/nvaccess/nvda/commit/5eb341009d4ce69ad4f852566865643f7075e488"
     },
     {
       "slug": "nvdajp-community",
