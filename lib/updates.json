@@ -1,18 +1,18 @@
 {
-  "lastChecked": "2026-12-20T04:39:37.498Z",
-  "lastCheckedVN": "20/12/2026",
+  "lastChecked": "2026-12-21T05:07:49.839Z",
+  "lastCheckedVN": "21/12/2026",
   "items": [
     {
       "slug": "nvda-screen-reader",
       "projectName": "NVDA Screen Reader",
       "category": "Phần mềm tiếp cận",
       "type": "Trình đọc màn hình",
-      "timestamp": "2026-12-18T07:07:12Z",
-      "date": "18/12/2026",
-      "summary": "Fix lint for #21259 (#21321)",
-      "fullMessage": "Fix lint for #21259 (#21321)\n\n#21259 was accidentally forced merged rather than queued for merge.",
-      "sha": "5eb3410",
-      "url": "https://github.com/nvaccess/nvda/commit/5eb341009d4ce69ad4f852566865643f7075e488"
+      "timestamp": "2026-12-21T02:03:37Z",
+      "date": "21/12/2026",
+      "summary": "Revise security policy and update response timelines (#21334)",
+      "fullMessage": "Revise security policy and update response timelines (#21334)\n\nSummary of the issue:\n\nOur security.md doesn't accurately reflect reality: fixing disclosed vulnerabilities depends on the complexity of the fix and a negotiated timeline with the reporter.\nCoordinated vulnerability disclosure cannot have strict timelines, as it depends on the minimum dev hours to fix and negotiating with a third party a reasonable time-to-fix.",
+      "sha": "aa7d6e3",
+      "url": "https://github.com/nvaccess/nvda/commit/aa7d6e3a7419ad7ad53a22af6fc6bc5aaedef1d2"
     },
     {
       "slug": "nvdajp-community",
