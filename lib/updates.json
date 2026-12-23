@@ -1,18 +1,30 @@
 {
-  "lastChecked": "2026-12-22T06:25:03.607Z",
-  "lastCheckedVN": "22/12/2026",
+  "lastChecked": "2026-12-23T05:43:56.063Z",
+  "lastCheckedVN": "23/12/2026",
   "items": [
     {
       "slug": "nvda-screen-reader",
       "projectName": "NVDA Screen Reader",
       "category": "Phần mềm tiếp cận",
       "type": "Trình đọc màn hình",
-      "timestamp": "2026-12-22T05:48:58Z",
-      "date": "22/12/2026",
-      "summary": "Update what's new for #21326 (#21341)",
-      "fullMessage": "Update what's new for #21326 (#21341)\n\nFollow-up to #21326.\n\n---------\n\nCo-authored-by: Sean Budd <seanbudd123@gmail.com>",
-      "sha": "b048cf4",
-      "url": "https://github.com/nvaccess/nvda/commit/b048cf4e2e93a997be19f7a2a53ed99784e33d79"
+      "timestamp": "2026-12-23T03:22:05Z",
+      "date": "23/12/2026",
+      "summary": "Fix duplicate announcement of ARIA tabs when switching tabs (#21166) (#21199)",
+      "fullMessage": "Fix duplicate announcement of ARIA tabs when switching tabs (#21166) (#21199)\n\nFixes #21166\nSummary of the issue:\n\nIn Chromium-based browsers (Chrome, Edge), when navigating ARIA tab lists with arrow keys where tabs automatically activate (such as the W3C ARIA Authoring Practices Guide tabs example), NVDA announces the newly selected tab twice.\n\nWhen an ARIA tab gains focus, browseMode.event_gainFocus reports focus, and Chromium then fires EVENT_OBJECT_SELECTION for the tab. In source/NVDAObjects/__init__.py:event_selection, NVDA checks focus.controllerFor and calls self.isDescendantOf(control). In source/NVDAObjects/IAccessible/ia2Web.py:isDescendantOf, accId was read from obj.IA2UniqueID instead of self.IA2UniqueID, causing accChild to return the panel itself and isDescendantOf to return True, triggering a second reportFocus().\nDescription of user facing changes:\n\nWhen switching between ARIA tabs using arrow keys in web browsers such as Google Chrome and Microsoft Edge, NVDA now announces the newly selected tab once instead of twice.\nDescription of developer facing changes:\n\nNone.\nDescription of development approach:\n\n    In source/NVDAObjects/__init__.py (event_selection), delegate to self.event_stateChange() and return early when not focus or self == focus.\n    In source/NVDAObjects/IAccessible/ia2Web.py (isDescendantOf), pass self.IA2UniqueID instead of obj.IA2UniqueID to obj.IAccessibleObject.accChild(accId).\n    In source/NVDAObjects/IAccessible/__init__.py (isDuplicateIAccessibleEvent), return True when self == obj (after the self.IAccessibleChildID > 0 guard).\n    In tests/unit/test_tabSelectionDeduplication.py, add unit tests for event_selection deduplication and isDescendantOf.\n    In user_docs/en/changes.md, add a changelog entry under Bug Fixes -> Web browsers.",
+      "sha": "a28087e",
+      "url": "https://github.com/nvaccess/nvda/commit/a28087e8208c15ece2002174b8ab5db1c92b65e3"
+    },
+    {
+      "slug": "google-tts-for-nvda",
+      "projectName": "Google TTS for NVDA",
+      "category": "Bộ đọc tiếng nói",
+      "type": "Addon NVDA",
+      "timestamp": "2026-12-23T02:35:47Z",
+      "date": "23/12/2026",
+      "summary": "Fix unclosed HTML comment detection on Python 3.11 and 3.12",
+      "fullMessage": "Fix unclosed HTML comment detection on Python 3.11 and 3.12\n\n- build_i18n.py: buffer consecutive `handle_data()` chunks in `_HtmlTagScanner` and flush on non-data parser callbacks and `close()` so unclosed `<!--` sequences split across `handle_data(\"<\")` and `handle_data(\"!-- ...\")` by Python 3.11/3.12 `HTMLParser.goahead(end=1)` are counted as malformed comments without flagging entity-escaped `&lt;!--`.",
+      "sha": "6ad2085",
+      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/6ad208559b5bd3de42d7f51ed4ceee81b5cbe0ad"
     },
     {
       "slug": "nvdajp-community",
@@ -25,18 +37,6 @@
       "fullMessage": "Merge pull request #804 from nvdajp/docs/backmerge-readmejp-2026.3.3jp\n\ndocs(readmejp): back-merge 2026.3.3jp release notes from releasejp",
       "sha": "c474dfa",
       "url": "https://github.com/nvdajp/nvdajp/commit/c474dfaf079ae38eeb917e37da2ac43fb9b04054"
-    },
-    {
-      "slug": "google-tts-for-nvda",
-      "projectName": "Google TTS for NVDA",
-      "category": "Bộ đọc tiếng nói",
-      "type": "Addon NVDA",
-      "timestamp": "2026-12-16T00:49:14Z",
-      "date": "16/12/2026",
-      "summary": "Fix fenced-code CI test expectation and silence shim test logger noise",
-      "fullMessage": "Fix fenced-code CI test expectation and silence shim test logger noise\n\n- tests/test_build_i18n_helpers.py: check fenced-code tab vs. 4-space indentation based on whether `pymdownx.superfences` is active, and explicitly cover built-in Markdown extensions (`markdown.extensions.extra` and `markdown.extensions.toc`) used in CI.\n- tests/test_nvda_integration_shims.py: attach `logging.NullHandler()` and set `propagate = False` on the `nvda-shim-test` logger so expected error-path tests do not print tracebacks to stderr.",
-      "sha": "e14e68f",
-      "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/e14e68f5b02295391b10923b65b0a0f71ce9d3dd"
     },
     {
       "slug": "nvda-network-optimizer",

@@ -1,5 +1,329 @@
 [
   {
+    "id": "review-KeyboardShortcutsAutocompletePro",
+    "addonId": "KeyboardShortcutsAutocompletePro",
+    "addonName": "Keyboard Shortcut Autocomplete Professional",
+    "version": "1.1.4",
+    "title": "Hướng dẫn và đánh giá tiện ích: Keyboard Shortcut Autocomplete Professional (Bản 1.1.4)",
+    "summary": "Thông tin chi tiết về tiện ích Keyboard Shortcut Autocomplete Professional trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "23/12/2026",
+    "timestamp": "2026-12-22T23:48:04Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Mohammed Khaled Mahmoud** phát triển theo giấy phép **GPL v2**.\n\nProfessional text expansion addon for NVDA that allows you to define abbreviations and expand them into full text.\n\nFeatures:\n- Define custom text shortcuts and their expansions\n- Expand shortcuts with NVDA+E\n- Professional shortcuts manager with search, import/export\n- Support for multiple languages including Arabic\n- Undo last expansion\n- Live hints while typing\n- Thread-safe and reliable operation\n\nPerfect for:\n- Email addresses and signatures\n- Common phrases and greetings\n- Technical terms and jargon\n- Multi-language text expansion\n- Productivity enhancement\n\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Keyboard Shortcut Autocomplete Professional](https://github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro/releases/download/1.1.4/keyboardShortcutsPro-1.1.4.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro",
+    "downloadUrl": "https://github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro/releases/download/1.1.4/keyboardShortcutsPro-1.1.4.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-wifiInfo",
+    "addonId": "wifiInfo",
+    "addonName": "Informações da rede",
+    "version": "2.1.6",
+    "title": "Hướng dẫn và đánh giá tiện ích: Informações da rede (Bản 2.1.6)",
+    "summary": "Thông tin chi tiết về tiện ích Informações da rede trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "23/12/2026",
+    "timestamp": "2026-12-22T19:24:55Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **francisco figueiredo e nuno costa** phát triển theo giấy phép **GPL v2**.\n\nMostra janela com SSID Wi-Fi, password, IP local, gateway, IP externo e teste de velocidade (nvda+alt+n)\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2027.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Informações da rede](https://github.com/franciscoarsfigueiredo/wifiInfo/releases/download/v2.1.6/wifiInfo.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/franciscoarsfigueiredo/wifiInfo",
+    "downloadUrl": "https://github.com/franciscoarsfigueiredo/wifiInfo/releases/download/v2.1.6/wifiInfo.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-driveAssist",
+    "addonId": "driveAssist",
+    "addonName": "DriveAssist - Google Drive for NVDA",
+    "version": "1.0.5",
+    "title": "Hướng dẫn và đánh giá tiện ích: DriveAssist - Google Drive for NVDA (Bản 1.0.5)",
+    "summary": "Thông tin chi tiết về tiện ích DriveAssist - Google Drive for NVDA trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "22/12/2026",
+    "timestamp": "2026-12-22T11:38:07Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Peera Pilarit** phát triển theo giấy phép **GPL v2**.\n\nUse Google Drive quickly with the keyboard. Drive Commander lets you browse, search and manage files in Google Drive for desktop, with bilingual Thai/English speech and earcons. Layer key: NVDA+Shift+G.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải DriveAssist - Google Drive for NVDA](https://github.com/9Peera/driveAssist/releases/download/v1.0.5/DriveAssist-1.0.5.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/9Peera/driveAssist",
+    "downloadUrl": "https://github.com/9Peera/driveAssist/releases/download/v1.0.5/DriveAssist-1.0.5.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-github",
+    "addonId": "github",
+    "addonName": "NVDA Integration for GitHub",
+    "version": "2026.12.22",
+    "title": "Hướng dẫn và đánh giá tiện ích: NVDA Integration for GitHub (Bản 2026.12.22)",
+    "summary": "Thông tin chi tiết về tiện ích NVDA Integration for GitHub trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "22/12/2026",
+    "timestamp": "2026-12-22T10:05:29Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Mehmet Aykurt** phát triển theo giấy phép **GPL v2**.\n\nCompletely eliminates the complex, cluttered, and difficult-to-navigate web interface of GitHub—the world's largest code and file hosting platform—to deliver a seamless desktop experience for screen reader users.\n\nDirectly perform operations such as Secure Account Connection, Repository Management, Repository Statistics, Forked and Starred Repository Browsing, Branch Management, File and Folder Operations, Accessible Built-in File Editor, Commit History and Diff Inspection, Pull Requests and Code Merging, Issue and Task Tracking, Releases and Asset Distribution, NVDA Add-on Store Submission, Notification Center, Open Source Project Search, and Two-Factor Authenticator (2FA / TOTP) through the add-on.\n\nYou can open the add-on via NVDA Menu / Tools / GitHub or the NVDA+G shortcut; for feature requests or feedback, please contact m.aykurt38@gmail.com.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải NVDA Integration for GitHub](https://github.com/MehmetAykurt/nvda-github/releases/download/2026.12.22/github-2026.12.22.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/MehmetAykurt/nvda-github",
+    "downloadUrl": "https://github.com/MehmetAykurt/nvda-github/releases/download/2026.12.22/github-2026.12.22.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-ricerca_testuale_accesso_digitale",
+    "addonId": "ricerca_testuale_accesso_digitale",
+    "addonName": "Text Search Accesso Digitale",
+    "version": "2.0.34",
+    "title": "Hướng dẫn và đánh giá tiện ích: Text Search Accesso Digitale (Bản 2.0.34)",
+    "summary": "Thông tin chi tiết về tiện ích Text Search Accesso Digitale trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "22/12/2026",
+    "timestamp": "2026-12-22T09:37:55Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Maurizio Barra** phát triển theo giấy phép **GPL v2**.\n\nFast and accessible text and document search across files, folders and entire storage drives for NVDA, with RSS/Atom and Thunderbird Feeds support, local search history, direct jump to line, precise Word paragraph navigation, native EML reading, audio preview, earcons feedback, bookmarks, multi-format export and direct printing.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Text Search Accesso Digitale](https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.34/ricerca_testuale_accesso_digitale-2.0.34.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale",
+    "downloadUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.34/ricerca_testuale_accesso_digitale-2.0.34.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-timeAndFocusAnnouncer",
+    "addonId": "timeAndFocusAnnouncer",
+    "addonName": "Time and Focus Announcer",
+    "version": "1.2.2",
+    "title": "Hướng dẫn và đánh giá tiện ích: Time and Focus Announcer (Bản 1.2.2)",
+    "summary": "Thông tin chi tiết về tiện ích Time and Focus Announcer trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "22/12/2026",
+    "timestamp": "2026-12-22T08:50:53Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Kailas Eknath Bhoye** phát triển theo giấy phép **MIT**.\n\nAll-in-one accessible audio timepiece, exclusive session engines, a clock tick pulse every 1, 3, 5, 10, 30 or 60 seconds or a custom time from 1 to 60 seconds, extended 999 hours Pomodoro focus engine, dynamic schedule format with direct accessible labels, NVDA session tracker, 12 luxury audio earcons, and continuous ambient clock pulse.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Time and Focus Announcer](https://github.com/kailas2103/-time-and-focus-announcer/releases/download/v1.2.2/timeAndFocusAnnouncer-1.2.2.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/kailas2103/-time-and-focus-announcer",
+    "downloadUrl": "https://github.com/kailas2103/-time-and-focus-announcer/releases/download/v1.2.2/timeAndFocusAnnouncer-1.2.2.nvda-addon",
+    "license": "MIT"
+  },
+  {
+    "id": "review-engelsiz_mail",
+    "addonId": "engelsiz_mail",
+    "addonName": "Engelsiz Mail",
+    "version": "2026.12.22",
+    "title": "Hướng dẫn và đánh giá tiện ích: Engelsiz Mail (Bản 2026.12.22)",
+    "summary": "Thông tin chi tiết về tiện ích Engelsiz Mail trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "22/12/2026",
+    "timestamp": "2026-12-22T07:40:42Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Mehmet Aykurt** phát triển theo giấy phép **GPL v2**.\n\nEngelsiz Mail, NVDA kullanıcılarının Gmail hesaplarında e-posta okuma ve gönderme işlemlerini erişilebilir biçimde gerçekleştirmesini sağlayan bir eklentidir. Dosya, Hesap, E-posta, Görünüm, Ayarlar ve Yardım menülerinden oluşan program benzeri bir menü yapısı sunar; e-posta okuma, gönderme, yanıtlama, iletme, ek yönetimi, taslak işlemleri ile öneri ve görüş bildirme özelliklerini destekler. (NVDA+Shift+M)\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Engelsiz Mail](https://github.com/MehmetAykurt/engelsiz-mail/releases/download/2026.12.22/engelsiz-mail-2026.12.22.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/MehmetAykurt/engelsiz-mail",
+    "downloadUrl": "https://github.com/MehmetAykurt/engelsiz-mail/releases/download/2026.12.22/engelsiz-mail-2026.12.22.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-quickSense",
+    "addonId": "quickSense",
+    "addonName": "QuickSense",
+    "version": "1.0.1",
+    "title": "Hướng dẫn và đánh giá tiện ích: QuickSense (Bản 1.0.1)",
+    "summary": "Thông tin chi tiết về tiện ích QuickSense trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "22/12/2026",
+    "timestamp": "2026-12-22T06:52:39Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Mohit** phát triển theo giấy phép **GPL v2**.\n\n\nQuickSense is an NVDA add-on for translating text, summarizing text with Groq or Gemini AI, and working with documents.\n\nFeatures:\n- Translate the current line, selected text, or whole review text with Google Translate.\n- Choose source and target languages in NVDA Settings under QuickSense.\n- Open the QuickSense command layer with NVDA+Shift+Q.\n\t- Press T to translate, S to summarize text with Groq or Gemini, or D for Document Assistant.\n- Use Document Assistant with TXT, DOCX, PDF, and EPUB files to ask questions, summarize content, or convert documents locally.\n- Choose whether translations are spoken, copied to the clipboard, or both.\n- Manage online translation and AI requests in the QuickSense Privacy settings.\n\nQuickSense helps blind users translate, understand, and work with text without leaving their current application.\n\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải QuickSense](https://github.com/mohitm1y1/quicksense/releases/download/v1.0.1/quickSense-1.0.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/mohitm1y1/QuickSense/",
+    "downloadUrl": "https://github.com/mohitm1y1/quicksense/releases/download/v1.0.1/quickSense-1.0.1.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-FindManager",
+    "addonId": "FindManager",
+    "addonName": "FindManager",
+    "version": "2027.1.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: FindManager (Bản 2027.1.0)",
+    "summary": "Thông tin chi tiết về tiện ích FindManager trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "22/12/2026",
+    "timestamp": "2026-12-22T06:24:59Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Chai Chaimee** phát triển theo giấy phép **GPL v2**.\n\nReplaces Ctrl+F in web pages and editable documents with a dialog that lists every matching line with its line number, for normal and regular expression searches, and announces the match count. Enter moves to the chosen match. NVDA+Ctrl+F searches the navigator object and moves the review cursor. F3 and Shift+F3 jump to the next and previous match. Search terms can be remembered, pinned, deleted or cleared. Double tap Ctrl+F opens Find Everything, a dialog that searches the names of all files and folders on every local drive and lists them with size and modified date. Enter opens the chosen item, and the context menu offers Open and Open Path. All searching runs locally; no network requests.\n\nHot Keys:\nCtrl+F\nSingle Tap : Open the Find dialog\nDouble Tap : Ctrl+F : Open Find Everything to search all drives (F5 inside it rebuilds the file index)\n\nNVDA+Ctrl+F : Find in the navigator object and move the review cursor\nF3 : Jump to the next match of the last search\nShift+F3 : Jump to the previous match of the last search\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải FindManager](https://github.com/chaichaimee/FindManager/releases/download/2027.1.0/FindManager-v2027.1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/chaichaimee/FindManager",
+    "downloadUrl": "https://github.com/chaichaimee/FindManager/releases/download/2027.1.0/FindManager-v2027.1.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
     "id": "review-AbsoluteSite",
     "addonId": "AbsoluteSite",
     "addonName": "AbsoluteSite",
@@ -69,42 +393,6 @@
     ],
     "repoUrl": "https://github.com/chaichaimee/AbsoluteFileAndFolder",
     "downloadUrl": "https://github.com/chaichaimee/AbsoluteFileAndFolder/releases/download/2027.1.0/AbsoluteFileAndFolder-v2027.1.0.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-FindManager",
-    "addonId": "FindManager",
-    "addonName": "FindManager",
-    "version": "2027.1.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: FindManager (Bản 2027.1.0)",
-    "summary": "Thông tin chi tiết về tiện ích FindManager trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "22/12/2026",
-    "timestamp": "2026-12-22T06:22:02.000Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Chai Chaimee** phát triển theo giấy phép **GPL v2**.\n\nReplaces Ctrl+F in web pages and editable documents with a dialog that lists every matching line with its line number, for normal and regular expression searches, and announces the match count. Enter moves to the chosen match. NVDA+Ctrl+F searches the navigator object and moves the review cursor. F3 and Shift+F3 jump to the next and previous match. Search terms can be remembered, pinned, deleted or cleared. Double tap Ctrl+F opens Find Everything, a dialog that searches the names of all files and folders on every local drive and lists them with size and modified date. Enter opens the chosen item, and the context menu offers Open and Open Path. All searching runs locally; no network requests.\n\nHot Keys:\nCtrl+F\nSingle Tap : Open the Find dialog\nDouble Tap : Ctrl+F : Open Find Everything to search all drives (F5 inside it rebuilds the file index)\n\nNVDA+Ctrl+F : Find in the navigator object and move the review cursor\nF3 : Jump to the next match of the last search\nShift+F3 : Jump to the previous match of the last search\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải FindManager](https://github.com/chaichaimee/FindManager/releases/download/2027.1.0/FindManager-v2027.1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/chaichaimee/FindManager",
-    "downloadUrl": "https://github.com/chaichaimee/FindManager/releases/download/2027.1.0/FindManager-v2027.1.0.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -393,42 +681,6 @@
     ],
     "repoUrl": "https://github.com/modacornelius-dot/voice-input",
     "downloadUrl": "https://github.com/modacornelius-dot/voice-input/releases/download/v1.0.4/voiceInput.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-wifiInfo",
-    "addonId": "wifiInfo",
-    "addonName": "Informações da rede",
-    "version": "2.1.5",
-    "title": "Hướng dẫn và đánh giá tiện ích: Informações da rede (Bản 2.1.5)",
-    "summary": "Thông tin chi tiết về tiện ích Informações da rede trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "21/12/2026",
-    "timestamp": "2026-12-21T09:59:10Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **francisco figueiredo e nuno costa** phát triển theo giấy phép **GPL v2**.\n\nMostra janela com SSID Wi-Fi, password, IP local, gateway, IP externo e teste de velocidade (nvda+alt+n)\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Informações da rede](https://github.com/franciscoarsfigueiredo/wifiInfo/releases/download/v2.1.5/wifiInfo.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/franciscoarsfigueiredo/wifiInfo",
-    "downloadUrl": "https://github.com/franciscoarsfigueiredo/wifiInfo/releases/download/v2.1.5/wifiInfo.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -792,78 +1044,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-timeAndFocusAnnouncer",
-    "addonId": "timeAndFocusAnnouncer",
-    "addonName": "Time & Focus Announcer",
-    "version": "1.2.1",
-    "title": "Hướng dẫn và đánh giá tiện ích: Time & Focus Announcer (Bản 1.2.1)",
-    "summary": "Thông tin chi tiết về tiện ích Time & Focus Announcer trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "21/12/2026",
-    "timestamp": "2026-12-20T17:09:48Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Kailas Eknath Bhoye** phát triển theo giấy phép **MIT**.\n\nAll-in-one accessible audio timepiece, exclusive session engines, a clock tick pulse every 1, 3, 5, 10, 30 or 60 seconds or a custom time from 1 to 60 seconds, extended 999 hours Pomodoro focus engine, dynamic schedule format with direct accessible labels, NVDA session tracker, 12 luxury audio earcons, and continuous ambient clock pulse.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Time & Focus Announcer](https://github.com/kailas2103/-time-and-focus-announcer/releases/download/v1.2.1/timeAndFocusAnnouncer-1.2.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/kailas2103/-time-and-focus-announcer",
-    "downloadUrl": "https://github.com/kailas2103/-time-and-focus-announcer/releases/download/v1.2.1/timeAndFocusAnnouncer-1.2.1.nvda-addon",
-    "license": "MIT"
-  },
-  {
-    "id": "review-ricerca_testuale_accesso_digitale",
-    "addonId": "ricerca_testuale_accesso_digitale",
-    "addonName": "Text Search Accesso Digitale",
-    "version": "2.0.33",
-    "title": "Hướng dẫn và đánh giá tiện ích: Text Search Accesso Digitale (Bản 2.0.33)",
-    "summary": "Thông tin chi tiết về tiện ích Text Search Accesso Digitale trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "20/12/2026",
-    "timestamp": "2026-12-20T16:19:30Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Maurizio Barra** phát triển theo giấy phép **GPL v2**.\n\nFast and accessible text and document search across files, folders and entire storage drives for NVDA, with RSS/Atom and Thunderbird Feeds support, local search history, direct jump to line, precise Word paragraph navigation, native EML reading, audio preview, earcons feedback, bookmarks, multi-format export and direct printing.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Text Search Accesso Digitale](https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.33/ricerca_testuale_accesso_digitale-2.0.33.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale",
-    "downloadUrl": "https://github.com/barramaurizio/ricerca_testuale_accesso_digitale/releases/download/v2.0.33/ricerca_testuale_accesso_digitale-2.0.33.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-asusRouterAccess",
     "addonId": "asusRouterAccess",
     "addonName": "ASUSWRT Accessibility",
@@ -969,42 +1149,6 @@
     ],
     "repoUrl": "https://github.com/NVDATH/Github-Stat-Monitor/",
     "downloadUrl": "https://github.com/NVDATH/Github-Stat-Monitor/releases/download/v1.0.1/GithubStatMonitor-1.0.1.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-engelsiz_mail",
-    "addonId": "engelsiz_mail",
-    "addonName": "Engelsiz Mail",
-    "version": "2026.12.21",
-    "title": "Hướng dẫn và đánh giá tiện ích: Engelsiz Mail (Bản 2026.12.21)",
-    "summary": "Thông tin chi tiết về tiện ích Engelsiz Mail trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "20/12/2026",
-    "timestamp": "2026-12-20T05:36:23Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **MehmetAykurt** phát triển theo giấy phép **GPL v2**.\n\nEngelsiz Mail, NVDA kullanıcılarının Gmail hesaplarında e-posta okuma ve gönderme işlemlerini erişilebilir biçimde gerçekleştirmesini sağlayan bir eklentidir. Dosya, Hesap, E-posta, Görünüm, Ayarlar ve Yardım menülerinden oluşan program benzeri bir menü yapısı sunar; e-posta okuma, gönderme, yanıtlama, iletme, ek yönetimi, taslak işlemleri ile öneri ve görüş bildirme özelliklerini destekler. (NVDA+Shift+M)\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Engelsiz Mail](https://github.com/MehmetAykurt/engelsiz-mail/releases/download/2026.12.21/engelsiz-mail-2026.12.21.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/MehmetAykurt/engelsiz-mail",
-    "downloadUrl": "https://github.com/MehmetAykurt/engelsiz-mail/releases/download/2026.12.21/engelsiz-mail-2026.12.21.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -2661,42 +2805,6 @@
     ],
     "repoUrl": "https://github.com/cary-rowen/visAware",
     "downloadUrl": "https://github.com/cary-rowen/visAware/releases/download/v1.2.2/visAware-1.2.2.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-github",
-    "addonId": "github",
-    "addonName": "NVDA Integration for GitHub",
-    "version": "2026.12.14",
-    "title": "Hướng dẫn và đánh giá tiện ích: NVDA Integration for GitHub (Bản 2026.12.14)",
-    "summary": "Thông tin chi tiết về tiện ích NVDA Integration for GitHub trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "14/12/2026",
-    "timestamp": "2026-12-13T22:07:59Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **MehmetAykurt** phát triển theo giấy phép **GPL v2**.\n\nCompletely eliminates the complex, cluttered, and difficult-to-navigate web interface of GitHub—the world's largest code and file hosting platform—to deliver a seamless desktop experience for screen reader users.\n\nDirectly perform operations such as Secure Account Connection, Repository Management, Forked and Starred Repository Browsing, Branch Management, File and Folder Operations, Accessible Built-in File Editor, Commit History and Diff Inspection, Pull Requests and Code Merging, Issue and Task Tracking, Releases and Asset Distribution, NVDA Add-on Store Submission, Notification Center, Open Source Project Search, and Two-Factor Authenticator (2FA / TOTP) through the add-on.\n\nYou can open the add-on via NVDA Menu / Tools / GitHub or the NVDA+G shortcut; for feature requests or feedback, please contact m.aykurt38@gmail.com.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải NVDA Integration for GitHub](https://github.com/MehmetAykurt/nvda-github/releases/download/2026.12.14/github-2026.12.14.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/MehmetAykurt/nvda-github",
-    "downloadUrl": "https://github.com/MehmetAykurt/nvda-github/releases/download/2026.12.14/github-2026.12.14.nvda-addon",
     "license": "GPL v2"
   },
   {
