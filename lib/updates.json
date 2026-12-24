@@ -1,18 +1,30 @@
 {
-  "lastChecked": "2026-12-23T05:43:56.063Z",
-  "lastCheckedVN": "23/12/2026",
+  "lastChecked": "2026-12-24T05:47:06.139Z",
+  "lastCheckedVN": "24/12/2026",
   "items": [
+    {
+      "slug": "nvdajp-community",
+      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
+      "category": "Bản địa hóa & Giọng đọc",
+      "type": "NVDA Nhật Bản",
+      "timestamp": "2026-12-23T13:33:12Z",
+      "date": "23/12/2026",
+      "summary": "Merge remote-tracking branch 'nvaccess/beta' into betajp",
+      "fullMessage": "Merge remote-tracking branch 'nvaccess/beta' into betajp",
+      "sha": "3f935ad",
+      "url": "https://github.com/nvdajp/nvdajp/commit/3f935add043b26246132505a96715d6a642fb5c0"
+    },
     {
       "slug": "nvda-screen-reader",
       "projectName": "NVDA Screen Reader",
       "category": "Phần mềm tiếp cận",
       "type": "Trình đọc màn hình",
-      "timestamp": "2026-12-23T03:22:05Z",
+      "timestamp": "2026-12-23T12:06:12Z",
       "date": "23/12/2026",
-      "summary": "Fix duplicate announcement of ARIA tabs when switching tabs (#21166) (#21199)",
-      "fullMessage": "Fix duplicate announcement of ARIA tabs when switching tabs (#21166) (#21199)\n\nFixes #21166\nSummary of the issue:\n\nIn Chromium-based browsers (Chrome, Edge), when navigating ARIA tab lists with arrow keys where tabs automatically activate (such as the W3C ARIA Authoring Practices Guide tabs example), NVDA announces the newly selected tab twice.\n\nWhen an ARIA tab gains focus, browseMode.event_gainFocus reports focus, and Chromium then fires EVENT_OBJECT_SELECTION for the tab. In source/NVDAObjects/__init__.py:event_selection, NVDA checks focus.controllerFor and calls self.isDescendantOf(control). In source/NVDAObjects/IAccessible/ia2Web.py:isDescendantOf, accId was read from obj.IA2UniqueID instead of self.IA2UniqueID, causing accChild to return the panel itself and isDescendantOf to return True, triggering a second reportFocus().\nDescription of user facing changes:\n\nWhen switching between ARIA tabs using arrow keys in web browsers such as Google Chrome and Microsoft Edge, NVDA now announces the newly selected tab once instead of twice.\nDescription of developer facing changes:\n\nNone.\nDescription of development approach:\n\n    In source/NVDAObjects/__init__.py (event_selection), delegate to self.event_stateChange() and return early when not focus or self == focus.\n    In source/NVDAObjects/IAccessible/ia2Web.py (isDescendantOf), pass self.IA2UniqueID instead of obj.IA2UniqueID to obj.IAccessibleObject.accChild(accId).\n    In source/NVDAObjects/IAccessible/__init__.py (isDuplicateIAccessibleEvent), return True when self == obj (after the self.IAccessibleChildID > 0 guard).\n    In tests/unit/test_tabSelectionDeduplication.py, add unit tests for event_selection deduplication and isDescendantOf.\n    In user_docs/en/changes.md, add a changelog entry under Bug Fixes -> Web browsers.",
-      "sha": "a28087e",
-      "url": "https://github.com/nvaccess/nvda/commit/a28087e8208c15ece2002174b8ab5db1c92b65e3"
+      "summary": "Merge beta to master (#21348)",
+      "fullMessage": "Merge beta to master (#21348)",
+      "sha": "546abb2",
+      "url": "https://github.com/nvaccess/nvda/commit/546abb2e154f94c2fdba4d543a3896417cfe0646"
     },
     {
       "slug": "google-tts-for-nvda",
@@ -25,18 +37,6 @@
       "fullMessage": "Fix unclosed HTML comment detection on Python 3.11 and 3.12\n\n- build_i18n.py: buffer consecutive `handle_data()` chunks in `_HtmlTagScanner` and flush on non-data parser callbacks and `close()` so unclosed `<!--` sequences split across `handle_data(\"<\")` and `handle_data(\"!-- ...\")` by Python 3.11/3.12 `HTMLParser.goahead(end=1)` are counted as malformed comments without flagging entity-escaped `&lt;!--`.",
       "sha": "6ad2085",
       "url": "https://github.com/phamhungvuong302/Google-TTS-For-NVDA/commit/6ad208559b5bd3de42d7f51ed4ceee81b5cbe0ad"
-    },
-    {
-      "slug": "nvdajp-community",
-      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
-      "category": "Bản địa hóa & Giọng đọc",
-      "type": "NVDA Nhật Bản",
-      "timestamp": "2026-12-21T06:06:15Z",
-      "date": "21/12/2026",
-      "summary": "Merge pull request #804 from nvdajp/docs/backmerge-readmejp-2026.3.3jp",
-      "fullMessage": "Merge pull request #804 from nvdajp/docs/backmerge-readmejp-2026.3.3jp\n\ndocs(readmejp): back-merge 2026.3.3jp release notes from releasejp",
-      "sha": "c474dfa",
-      "url": "https://github.com/nvdajp/nvdajp/commit/c474dfaf079ae38eeb917e37da2ac43fb9b04054"
     },
     {
       "slug": "nvda-network-optimizer",
