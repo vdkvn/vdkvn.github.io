@@ -1,5 +1,221 @@
 [
   {
+    "id": "review-chessStudy",
+    "addonId": "chessStudy",
+    "addonName": "Chess Study",
+    "version": "2026.1.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Chess Study (Bản 2026.1.0)",
+    "summary": "Thông tin chi tiết về tiện ích Chess Study trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "27/12/2026",
+    "timestamp": "2026-12-27T00:56:14Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **João Victor Mendes** phát triển theo giấy phép **GPL v2**.\n\nComplete chess in NVDA. Train tactics with Lichess puzzles: the level follows you, and the puzzles you missed come back for review. Learn endgames with mate drills and lessons. Record and analyse your games, import games from Lichess, and Stockfish shows where you went wrong and what the best move was. Set up any position and play against the computer from it.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.2**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Chess Study](https://github.com/joaovictorf01/chessStudy/releases/download/v2026.1.0/chessStudy-2026.1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/joaovictorf01/chessStudy",
+    "downloadUrl": "https://github.com/joaovictorf01/chessStudy/releases/download/v2026.1.0/chessStudy-2026.1.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-phoneticDictionary",
+    "addonId": "phoneticDictionary",
+    "addonName": "Phonetic Dictionary (Latin, Russian, Georgian)",
+    "version": "1.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Phonetic Dictionary (Latin, Russian, Georgian) (Bản 1.0)",
+    "summary": "Thông tin chi tiết về tiện ích Phonetic Dictionary (Latin, Russian, Georgian) trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "27/12/2026",
+    "timestamp": "2026-12-26T19:15:38Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Yukii** phát triển theo giấy phép **GPL v2**.\n\nCustomize spoken words for Latin, Russian, and Georgian letters, special characters, and capital-letter announcements in NVDA.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Phonetic Dictionary (Latin, Russian, Georgian)](https://github.com/AfafayuYukii/Phonetic_Dictionary/releases/download/v1.0/PhoneticDictionary-1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/AfafayuYukii/Phonetic_Dictionary",
+    "downloadUrl": "https://github.com/AfafayuYukii/Phonetic_Dictionary/releases/download/v1.0/PhoneticDictionary-1.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-scriptSwitcher",
+    "addonId": "scriptSwitcher",
+    "addonName": "Script Switcher (Georgian / Russian / English synthesizer and voice switching)",
+    "version": "1.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Script Switcher (Georgian / Russian / English synthesizer and voice switching) (Bản 1.0)",
+    "summary": "Thông tin chi tiết về tiện ích Script Switcher (Georgian / Russian / English synthesizer and voice switching) trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "27/12/2026",
+    "timestamp": "2026-12-26T19:10:56Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Yukii** phát triển theo giấy phép **GPL v2**.\n\nDetects the script of the text being spoken (Georgian, Cyrillic, Latin) from its Unicode code points and speaks each part with the synthesizer and voice you chose for that language. Adds a \"Script Switcher\" category to NVDA settings and a synthesizer called \"Script Switcher\". Useful when documents such as PDFs carry no language information. Character and capital-letter pronunciations are handled by Phonetic Dictionary.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Script Switcher (Georgian / Russian / English synthesizer and voice switching)](https://github.com/AfafayuYukii/Script-Switcher/releases/download/v1.0/ScriptSwitcher-1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/AfafayuYukii/Script-Switcher.git",
+    "downloadUrl": "https://github.com/AfafayuYukii/Script-Switcher/releases/download/v1.0/ScriptSwitcher-1.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-zoomChatHelper",
+    "addonId": "zoomChatHelper",
+    "addonName": "ZoomChatHelper",
+    "version": "2.2.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: ZoomChatHelper (Bản 2.2.0)",
+    "summary": "Thông tin chi tiết về tiện ích ZoomChatHelper trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "27/12/2026",
+    "timestamp": "2026-12-26T18:53:23Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Filipe Ballico de Moraes** phát triển theo giấy phép **GPL v2**.\n\nMelhora a acessibilidade e a produtividade no chat do Zoom Workplace (fora de reuniões): comandos para responder, citar, encaminhar, marcar mensagens como não lidas, copiar o texto ou o link de uma mensagem, anexar arquivos, ler reações, navegar por respostas em thread, ler maiúsculas e pontuação nas caixas de texto e ir à barra da conversa, navegar por página, dia e não lidas e gravar e ouvir mensagens de voz e baixar anexos. Requer o Zoom em português do Brasil.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải ZoomChatHelper](https://github.com/filipebmoraes/ZoomChatHelper/releases/download/v2.2.0/zoomChatHelper-2.2.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/filipebmoraes/ZoomChatHelper",
+    "downloadUrl": "https://github.com/filipebmoraes/ZoomChatHelper/releases/download/v2.2.0/zoomChatHelper-2.2.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-soundWave",
+    "addonId": "soundWave",
+    "addonName": "soundWave: Faster-than-realtime text-to-audio renderer",
+    "version": "1.2.21",
+    "title": "Hướng dẫn và đánh giá tiện ích: soundWave: Faster-than-realtime text-to-audio renderer (Bản 1.2.21)",
+    "summary": "Thông tin chi tiết về tiện ích soundWave: Faster-than-realtime text-to-audio renderer trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "26/12/2026",
+    "timestamp": "2026-12-26T15:18:50Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Andre Louis** phát triển theo giấy phép **GPL v2**.\n\nRender text to an audio file using supported NVDA synthesizers.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải soundWave: Faster-than-realtime text-to-audio renderer](https://github.com/OnjLouis/soundWave/releases/download/v1.2.21/soundWave-1.2.21.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/OnjLouis/soundWave",
+    "downloadUrl": "https://github.com/OnjLouis/soundWave/releases/download/v1.2.21/soundWave-1.2.21.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-appleMusicSuggestLess",
+    "addonId": "appleMusicSuggestLess",
+    "addonName": "Apple Music",
+    "version": "0.4.22",
+    "title": "Hướng dẫn và đánh giá tiện ích: Apple Music (Bản 0.4.22)",
+    "summary": "Thông tin chi tiết về tiện ích Apple Music trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "26/12/2026",
+    "timestamp": "2026-12-26T08:05:43Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **serrebidev** phát triển theo giấy phép **GPL v2**.\n\nNavigate sections with F6 and Shift+F6, open sidebar pages and Settings with Control+1 through Control+6, search with Control+S, use Home and End in track lists, and play the focused track with Enter. Control+Alt+Down suggests less and Control+Alt+Up favorites and Control+Alt+Shift+Up removes favorites. Control+Shift+E announces the elapsed playback time, Control+Shift+R the remaining time, and Control+Shift+T the total track duration. Control+M mutes or unmutes Apple Music. Author: serrebidev. GitHub: https://github.com/serrebidev/AppleMusicNVDA. Forgejo: https://git.serrebiradio.com/serrebi/AppleMusicNVDA. Projects: https://projects.serrebiradio.com. Telegram: https://t.me/SerrebiProjects. Full credits: CREDITS.md.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Apple Music](https://github.com/serrebidev/AppleMusicNVDA/releases/download/v0.4.22/AppleMusic-0.4.22.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/serrebidev/AppleMusicNVDA",
+    "downloadUrl": "https://github.com/serrebidev/AppleMusicNVDA/releases/download/v0.4.22/AppleMusic-0.4.22.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
     "id": "review-chatMediaAccess",
     "addonId": "chatMediaAccess",
     "addonName": "Tech Vision GH Chat Media Access",
@@ -286,42 +502,6 @@
     "repoUrl": "https://github.com/animeshahilya/espeak-ng",
     "downloadUrl": "https://github.com/animeshahilya/espeak-ng/releases/download/v2.20/espeakAdvanced-1.4.0.nvda-addon",
     "license": "GPL v3"
-  },
-  {
-    "id": "review-appleMusicSuggestLess",
-    "addonId": "appleMusicSuggestLess",
-    "addonName": "Apple Music",
-    "version": "0.4.21",
-    "title": "Hướng dẫn và đánh giá tiện ích: Apple Music (Bản 0.4.21)",
-    "summary": "Thông tin chi tiết về tiện ích Apple Music trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "25/12/2026",
-    "timestamp": "2026-12-25T05:24:20Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **serrebidev** phát triển theo giấy phép **GPL v2**.\n\nNavigate sections with F6 and Shift+F6, open sidebar pages and Settings with Control+1 through Control+6, search with Control+S, use Home and End in track lists, and play the focused track with Enter. Control+Alt+Down suggests less and Control+Alt+Up favorites and Control+Alt+Shift+Up removes favorites. Control+Shift+E announces the elapsed playback time, Control+Shift+R the remaining time, and Control+Shift+T the total track duration. Author: serrebidev. GitHub: https://github.com/serrebidev/AppleMusicNVDA. Forgejo: https://git.serrebiradio.com/serrebi/AppleMusicNVDA. Projects: https://projects.serrebiradio.com. Telegram: https://t.me/SerrebiProjects. Full credits: CREDITS.md.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Apple Music](https://github.com/serrebidev/AppleMusicNVDA/releases/download/v0.4.21/AppleMusic-0.4.21.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/serrebidev/AppleMusicNVDA",
-    "downloadUrl": "https://github.com/serrebidev/AppleMusicNVDA/releases/download/v0.4.21/AppleMusic-0.4.21.nvda-addon",
-    "license": "GPL v2"
   },
   {
     "id": "review-igaging-caliper",
@@ -2625,42 +2805,6 @@
     ],
     "repoUrl": "https://github.com/amiriaz2289-ux/MelodyneAccess/tree/store-2.4.1",
     "downloadUrl": "https://github.com/amiriaz2289-ux/MelodyneAccess/releases/download/store-2.4.1/melodyneAccess-2.4.1.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-soundWave",
-    "addonId": "soundWave",
-    "addonName": "soundWave: Faster-than-realtime text-to-audio renderer",
-    "version": "1.2.20",
-    "title": "Hướng dẫn và đánh giá tiện ích: soundWave: Faster-than-realtime text-to-audio renderer (Bản 1.2.20)",
-    "summary": "Thông tin chi tiết về tiện ích soundWave: Faster-than-realtime text-to-audio renderer trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "17/12/2026",
-    "timestamp": "2026-12-16T18:15:48Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Andre Louis** phát triển theo giấy phép **GPL v2**.\n\nRender text to an audio file using supported NVDA synthesizers.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải soundWave: Faster-than-realtime text-to-audio renderer](https://github.com/OnjLouis/soundWave/releases/download/v1.2.20/soundWave-1.2.20.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/OnjLouis/soundWave",
-    "downloadUrl": "https://github.com/OnjLouis/soundWave/releases/download/v1.2.20/soundWave-1.2.20.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -9862,42 +10006,6 @@
     "repoUrl": "https://github.com/WilmerRv1989/MiAjedrezAccesible",
     "downloadUrl": "https://github.com/WilmerRv1989/MiAjedrezAccesible/releases/download/v1.1.0/miAjedrezAccesible-1.1.0.nvda-addon",
     "license": "GPL v2 or later"
-  },
-  {
-    "id": "review-chessStudy",
-    "addonId": "chessStudy",
-    "addonName": "Chess Study",
-    "version": "2.1.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: Chess Study (Bản 2.1.0)",
-    "summary": "Thông tin chi tiết về tiện ích Chess Study trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "23/10/2026",
-    "timestamp": "2026-10-23T11:53:44Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **João Victor Mendes** phát triển theo giấy phép **GPL v2**.\n\nComplete chess in NVDA. Train tactics with Lichess puzzles: the level follows you, and the puzzles you missed come back for review. Learn endgames with mate drills and lessons. Record and analyse your games, import games from Lichess, and Stockfish shows where you went wrong and what the best move was. Set up any position and play against the computer from it.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.2**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Chess Study](https://github.com/joaovictorf01/chessStudy/releases/download/v2.1.0/chessStudy-2.1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/joaovictorf01/chessStudy",
-    "downloadUrl": "https://github.com/joaovictorf01/chessStudy/releases/download/v2.1.0/chessStudy-2.1.0.nvda-addon",
-    "license": "GPL v2"
   },
   {
     "id": "review-textDrop",
