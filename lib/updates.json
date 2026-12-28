@@ -1,7 +1,19 @@
 {
-  "lastChecked": "2026-12-27T05:22:38.911Z",
-  "lastCheckedVN": "27/12/2026",
+  "lastChecked": "2026-12-28T05:52:33.543Z",
+  "lastCheckedVN": "28/12/2026",
   "items": [
+    {
+      "slug": "nvdaes-clip-contents-designer",
+      "projectName": "Cộng đồng Tây Ban Nha (Clip Contents Designer)",
+      "category": "Công cụ tiếp cận",
+      "type": "Addon Tây Ban Nha",
+      "timestamp": "2026-12-28T00:15:45Z",
+      "date": "28/12/2026",
+      "summary": "Update translations for clipContentsDesigner from Crowdin (Automatic Sync)",
+      "fullMessage": "Update translations for clipContentsDesigner from Crowdin (Automatic Sync)",
+      "sha": "3c20e7b",
+      "url": "https://github.com/nvdaes/clipContentsDesigner/commit/3c20e7b9deb08dc3028e708a21113ed91afcf98f"
+    },
     {
       "slug": "nvdajp-community",
       "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
@@ -61,18 +73,6 @@
       "fullMessage": "UnigramPlus 6.1.7\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LGA3aFPt9NjJb8QmHzfkx9",
       "sha": "d9d6db1",
       "url": "https://github.com/Kostya-Gladkiy/UnigramPlus/commit/d9d6db1888503c8f0f6431837ba0857f1bcc75b5"
-    },
-    {
-      "slug": "nvdaes-clip-contents-designer",
-      "projectName": "Cộng đồng Tây Ban Nha (Clip Contents Designer)",
-      "category": "Công cụ tiếp cận",
-      "type": "Addon Tây Ban Nha",
-      "timestamp": "2026-12-12T00:29:52Z",
-      "date": "12/12/2026",
-      "summary": "Update translations",
-      "fullMessage": "Update translations",
-      "sha": "811d12c",
-      "url": "https://github.com/nvdaes/clipContentsDesigner/commit/811d12cac92abac5721ac31ec5bf7407ff3574a5"
     },
     {
       "slug": "radiotv",
