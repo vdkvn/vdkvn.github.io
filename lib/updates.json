@@ -1,7 +1,19 @@
 {
-  "lastChecked": "2026-12-30T05:54:49.467Z",
-  "lastCheckedVN": "30/12/2026",
+  "lastChecked": "2026-12-31T05:56:31.700Z",
+  "lastCheckedVN": "31/12/2026",
   "items": [
+    {
+      "slug": "nvdajp-community",
+      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
+      "category": "Bản địa hóa & Giọng đọc",
+      "type": "NVDA Nhật Bản",
+      "timestamp": "2026-12-30T12:50:43Z",
+      "date": "30/12/2026",
+      "summary": "Merge pull request #805 from nvdajp/refactor/jp-ime-newline-safety",
+      "fullMessage": "Merge pull request #805 from nvdajp/refactor/jp-ime-newline-safety\n\nrefactor(jp): TSF 表示属性処理と IME／改行報告の状態管理を堅牢化",
+      "sha": "b6433a1",
+      "url": "https://github.com/nvdajp/nvdajp/commit/b6433a1faa2838c2ac4c9e3643c2aade9094b82f"
+    },
     {
       "slug": "nvdaes-clip-contents-designer",
       "projectName": "Cộng đồng Tây Ban Nha (Clip Contents Designer)",
@@ -13,18 +25,6 @@
       "fullMessage": "Update translations for clipContentsDesigner from Crowdin (Automatic Sync)",
       "sha": "3c20e7b",
       "url": "https://github.com/nvdaes/clipContentsDesigner/commit/3c20e7b9deb08dc3028e708a21113ed91afcf98f"
-    },
-    {
-      "slug": "nvdajp-community",
-      "projectName": "Cộng đồng Nhật Bản (NVDA Japanese Team)",
-      "category": "Bản địa hóa & Giọng đọc",
-      "type": "NVDA Nhật Bản",
-      "timestamp": "2026-12-23T13:33:12Z",
-      "date": "23/12/2026",
-      "summary": "Merge remote-tracking branch 'nvaccess/beta' into betajp",
-      "fullMessage": "Merge remote-tracking branch 'nvaccess/beta' into betajp",
-      "sha": "3f935ad",
-      "url": "https://github.com/nvdajp/nvdajp/commit/3f935add043b26246132505a96715d6a642fb5c0"
     },
     {
       "slug": "nvda-screen-reader",

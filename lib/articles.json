@@ -1,5 +1,509 @@
 [
   {
+    "id": "review-pcKbBrl",
+    "addonId": "pcKbBrl",
+    "addonName": "PC Keyboard Braille Input",
+    "version": "53.0.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: PC Keyboard Braille Input (Bản 53.0.0)",
+    "summary": "Thông tin chi tiết về tiện ích PC Keyboard Braille Input trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "31/12/2026",
+    "timestamp": "2026-12-31T04:46:26Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **nvdaes** phát triển theo giấy phép **GPL v2**.\n\nAllows braille to be entered via the PC keyboard.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải PC Keyboard Braille Input](https://github.com/nvdaes/pcKbBrl/releases/download/53.0.0/pcKbBrl-53.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/nvdaes/pcKbBrl/releases/tag/53.0.0",
+    "downloadUrl": "https://github.com/nvdaes/pcKbBrl/releases/download/53.0.0/pcKbBrl-53.0.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-vnNaturalVoiceStudio",
+    "addonId": "vnNaturalVoiceStudio",
+    "addonName": "Vietnamese Natural Voice Studio - 25 Giọng Đọc Tiếng Việt Đa Vùng Miền",
+    "version": "2.2.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Vietnamese Natural Voice Studio - 25 Giọng Đọc Tiếng Việt Đa Vùng Miền (Bản 2.2.0)",
+    "summary": "Thông tin chi tiết về tiện ích Vietnamese Natural Voice Studio - 25 Giọng Đọc Tiếng Việt Đa Vùng Miền trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "31/12/2026",
+    "timestamp": "2026-12-31T02:20:35Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Nguyễn Văn Khang** phát triển theo giấy phép **GPL v2**.\n\nBộ đọc tiếng Việt dành cho NVDA với 25 hồ sơ giọng, đọc ngoại tuyến bằng Piper và chế độ Hybrid tùy chọn. Có thể bật Google Dịch để dịch đoạn tiếng Anh đã chọn sang tiếng Việt.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Vietnamese Natural Voice Studio - 25 Giọng Đọc Tiếng Việt Đa Vùng Miền](https://github.com/klmlt2008khang-hash/vnNaturalVoiceStudio/releases/download/v2.2.0/vnNaturalVoiceStudio-2.2.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/klmlt2008khang-hash/vnNaturalVoiceStudio",
+    "downloadUrl": "https://github.com/klmlt2008khang-hash/vnNaturalVoiceStudio/releases/download/v2.2.0/vnNaturalVoiceStudio-2.2.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-telegramDesktop",
+    "addonId": "telegramDesktop",
+    "addonName": "Telegram Desktop Accessibility",
+    "version": "0.1.6",
+    "title": "Hướng dẫn và đánh giá tiện ích: Telegram Desktop Accessibility (Bản 0.1.6)",
+    "summary": "Thông tin chi tiết về tiện ích Telegram Desktop Accessibility trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "31/12/2026",
+    "timestamp": "2026-12-31T01:20:17Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Ken Chang** phát triển theo giấy phép **GPL v2**.\n\nImproves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Telegram Desktop Accessibility](https://github.com/keyang556/tdesktopnvda/releases/download/0.1.6/telegramDesktop-0.1.6.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/keyang556/tdesktopnvda",
+    "downloadUrl": "https://github.com/keyang556/tdesktopnvda/releases/download/0.1.6/telegramDesktop-0.1.6.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-AutoLang",
+    "addonId": "AutoLang",
+    "addonName": "AutoLang",
+    "version": "2026.12.8",
+    "title": "Hướng dẫn và đánh giá tiện ích: AutoLang (Bản 2026.12.8)",
+    "summary": "Thông tin chi tiết về tiện ích AutoLang trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "31/12/2026",
+    "timestamp": "2026-12-30T22:34:31Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Dr. Narayan B Raikar** phát triển theo giấy phép **GPL v2**.\n\nAutoLang is a multilingual virtual synthesizer for NVDA. It finds the language of the text from its script and reads each part with the synthesizer, voice, rate, pitch, volume and punctuation level that you chose for that language. You choose the languages it switches to, how numbers are read (whole, digit by digit, in groups) and in which language. It can test each voice, tells you when a synthesizer cannot start, and checks for new versions.\nAutoLang is made and maintained by Dr. Narayan B Raikar.\nIt is based on the MultiLang add-on written by Alexander Linkov (Kvark). Original project: https://gitverse.ru/kvark128/MultiLang\nLicense: GNU General Public License. See the file COPYING.txt in the add-on.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải AutoLang](https://github.com/Computer-access/AutoLang/releases/download/V2026.12.8/AutoLang-V2026.12.8.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/Computer-access/AutoLang",
+    "downloadUrl": "https://github.com/Computer-access/AutoLang/releases/download/V2026.12.8/AutoLang-V2026.12.8.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-ramAccessibleReader",
+    "addonId": "ramAccessibleReader",
+    "addonName": "Ram Accessible Reader",
+    "version": "1.3.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Ram Accessible Reader (Bản 1.3.0)",
+    "summary": "Thông tin chi tiết về tiện ích Ram Accessible Reader trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "31/12/2026",
+    "timestamp": "2026-12-30T18:57:46Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **ramsram902-dev** phát triển theo giấy phép **GNU General Public License v2.0 (GPL-2.0)**.\n\nRam Accessible Reader is a free reading app for everyone, and visually impaired people can also use it fully. This add-on puts it one keystroke away from anywhere in Windows: press NVDA+Shift+R to open the Reader in your browser, or NVDA+Shift+H to hear the latest headlines read out without opening a browser. In the Reader you can read school and college textbooks (NCERT and Tamil Nadu State Board), 2,686 books, public exam papers, daily news from many newspapers with the newspaper's name announced before every headline, editorials, current affairs in plain information form, general knowledge lessons, and the Indian Constitution and Bible in 22 languages. Every list is names-only and fully operable with a screen reader, and a built-in read-aloud player speaks articles and books. Ram AI answers the questions users ask, searching the net for answers. Get Ram Accessible Reader everywhere: web app https://ram-accessible-reader-ramsram902-4060.vercel.app/ - Android app on APKPure https://apkpure.com/ram-accessible-reader/com.ramaccessiblereader.app - Windows desktop app https://drive.google.com/uc?id=1gcF_d04owAASbmpssSi5jfVe3fXhp98s&export=download - Product Hunt https://www.producthunt.com/products/ram-accessible-reader?launch=ram-accessible-reader - Hugging Face https://huggingface.co/spaces/ramsram902/ram-accessible-reader - Android app on PhonePe App Store https://www.phonepeappstore.com/apps/books-and-reference/ram-accessible-reader/com.ramaccessiblereader.app?page=details&id=com.ramaccessiblereader.app\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Ram Accessible Reader](https://github.com/ramsram902-dev/ram-accessible-reader-nvda-addon/releases/download/v1.3.0/ramAccessibleReader-1.3.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/ramsram902-dev/ram-accessible-reader-nvda-addon",
+    "downloadUrl": "https://github.com/ramsram902-dev/ram-accessible-reader-nvda-addon/releases/download/v1.3.0/ramAccessibleReader-1.3.0.nvda-addon",
+    "license": "GNU General Public License v2.0 (GPL-2.0)"
+  },
+  {
+    "id": "review-phoneticDictionary",
+    "addonId": "phoneticDictionary",
+    "addonName": "Phonetic Dictionary (Latin, Russian, Georgian)",
+    "version": "1.1",
+    "title": "Hướng dẫn và đánh giá tiện ích: Phonetic Dictionary (Latin, Russian, Georgian) (Bản 1.1)",
+    "summary": "Thông tin chi tiết về tiện ích Phonetic Dictionary (Latin, Russian, Georgian) trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "30/12/2026",
+    "timestamp": "2026-12-30T14:18:09Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Dimitri Svanadze** phát triển theo giấy phép **GPL v2**.\n\nCustomize spoken words for Latin, Russian, and Georgian letters, special characters, and capital-letter announcements in NVDA.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2025.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Phonetic Dictionary (Latin, Russian, Georgian)](https://github.com/dimitrisvanadze/Phonetic_Dictionary/releases/download/v1.1/PhoneticDictionary-1.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/dimitrisvanadze/Phonetic_Dictionary",
+    "downloadUrl": "https://github.com/dimitrisvanadze/Phonetic_Dictionary/releases/download/v1.1/PhoneticDictionary-1.1.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-scriptSwitcher",
+    "addonId": "scriptSwitcher",
+    "addonName": "Script Switcher (Georgian / Russian / English synthesizer and voice switching)",
+    "version": "1.1",
+    "title": "Hướng dẫn và đánh giá tiện ích: Script Switcher (Georgian / Russian / English synthesizer and voice switching) (Bản 1.1)",
+    "summary": "Thông tin chi tiết về tiện ích Script Switcher (Georgian / Russian / English synthesizer and voice switching) trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "30/12/2026",
+    "timestamp": "2026-12-30T14:09:02Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Dimitri Svanadze** phát triển theo giấy phép **GPL v2**.\n\nDetects the writing system of text being spoken (Georgian, Cyrillic, or Latin) and automatically switches to the synthesizer and voice configured for that language. Particularly useful when reading documents such as PDFs that do not contain language information. Character and capital-letter pronunciations are handled by Phonetic Dictionary.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2025.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Script Switcher (Georgian / Russian / English synthesizer and voice switching)](https://github.com/dimitrisvanadze/Script-Switcher/releases/download/v1.1/ScriptSwitcher-1.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/dimitrisvanadze/Script-Switcher",
+    "downloadUrl": "https://github.com/dimitrisvanadze/Script-Switcher/releases/download/v1.1/ScriptSwitcher-1.1.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-rdAccess",
+    "addonId": "rdAccess",
+    "addonName": "Remote Desktop Accessibility",
+    "version": "3.0.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Remote Desktop Accessibility (Bản 3.0.0)",
+    "summary": "Thông tin chi tiết về tiện ích Remote Desktop Accessibility trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "30/12/2026",
+    "timestamp": "2026-12-30T12:48:47Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Leonard de Ruijter** phát triển theo giấy phép **GPL v2+**.\n\nAllows using speech and braille with Microsoft Remote Desktop, Citrix Workspace, Parallels RAS and VMware Horizon\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2027.2**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Remote Desktop Accessibility](https://github.com/LeonarddeR/rdAccess/releases/download/3.0.0/rdAccess-3.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/LeonarddeR/rdAccess",
+    "downloadUrl": "https://github.com/LeonarddeR/rdAccess/releases/download/3.0.0/rdAccess-3.0.0.nvda-addon",
+    "license": "GPL v2+"
+  },
+  {
+    "id": "review-fileInfoRu",
+    "addonId": "fileInfoRu",
+    "addonName": "Быстрые сведения о файле",
+    "version": "1.0.1",
+    "title": "Hướng dẫn và đánh giá tiện ích: Быстрые сведения о файле (Bản 1.0.1)",
+    "summary": "Thông tin chi tiết về tiện ích Быстрые сведения о файле trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "30/12/2026",
+    "timestamp": "2026-12-30T11:58:03Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Зотов Андрей Анатольевич** phát triển theo giấy phép **GPL-2.0-or-later**.\n\nQuick file information in Russian. In File Explorer or on the desktop, press NVDA+Alt+I for a summary or NVDA+Alt+Enter to search and copy properties. Reports file size, media duration, tags and more.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Быстрые сведения о файле](https://github.com/andreykadelite/nvda-file-info-ru/releases/download/v1.0.1/fileInfoRu-1.0.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/andreykadelite/nvda-file-info-ru/tree/v1.0.1",
+    "downloadUrl": "https://github.com/andreykadelite/nvda-file-info-ru/releases/download/v1.0.1/fileInfoRu-1.0.1.nvda-addon",
+    "license": "GPL-2.0-or-later"
+  },
+  {
+    "id": "review-accessibleSoundRecorder",
+    "addonId": "accessibleSoundRecorder",
+    "addonName": "Accessible Sound Recorder",
+    "version": "1.0.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: Accessible Sound Recorder (Bản 1.0.0)",
+    "summary": "Thông tin chi tiết về tiện ích Accessible Sound Recorder trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "30/12/2026",
+    "timestamp": "2026-12-30T11:55:08Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Ömer Göktaş** phát triển theo giấy phép **GPL v2**.\n\nZero-dependency system audio and microphone recorder for NVDA (32-bit and 64-bit).\nRecord system audio, microphone, or both simultaneously directly to MP3 (96-320 kbps) or WAV using built-in Windows WASAPI and Media Foundation—no external ffmpeg or lame required.\nSupports selecting specific microphones and external sound cards, leak-free start/stop voice prompts and sound cues, pause/resume (NVDA+E), and instant stop/save (NVDA+W).\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Accessible Sound Recorder](https://github.com/omer95goktas/accessibleSoundRecorder/releases/download/v1.0.0/accessibleSoundRecorder-1.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/omer95goktas/accessibleSoundRecorder",
+    "downloadUrl": "https://github.com/omer95goktas/accessibleSoundRecorder/releases/download/v1.0.0/accessibleSoundRecorder-1.0.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-vivienneHD",
+    "addonId": "vivienneHD",
+    "addonName": "Vivienne HD: speak silent acronyms",
+    "version": "1.1.2",
+    "title": "Hướng dẫn và đánh giá tiện ích: Vivienne HD: speak silent acronyms (Bản 1.1.2)",
+    "summary": "Thông tin chi tiết về tiện ích Vivienne HD: speak silent acronyms trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "30/12/2026",
+    "timestamp": "2026-12-30T11:50:49Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **renbroly** phát triển theo giấy phép **GPL v2**.\n\nMakes the Microsoft Vivienne (Natural HD) French voice speak texts containing USB, UE, UMP or UA, which otherwise stay completely silent. Also lets you save a text that stayed silent.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Vivienne HD: speak silent acronyms](https://raw.githubusercontent.com/renbroly-design/vivienne-hd-nvda/c7ed71c653ef17364dcc8125c616fd09e1719e35/download/vivienneHD-1.1.2.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/renbroly-design/vivienne-hd-nvda",
+    "downloadUrl": "https://raw.githubusercontent.com/renbroly-design/vivienne-hd-nvda/c7ed71c653ef17364dcc8125c616fd09e1719e35/download/vivienneHD-1.1.2.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-eSpeakBR",
+    "addonId": "eSpeakBR",
+    "addonName": "eSpeak BR",
+    "version": "26.12.1",
+    "title": "Hướng dẫn và đánh giá tiện ích: eSpeak BR (Bản 26.12.1)",
+    "summary": "Thông tin chi tiết về tiện ích eSpeak BR trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "30/12/2026",
+    "timestamp": "2026-12-30T11:33:11Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Fabio Lima** phát triển theo giấy phép **GPL v3**.\n\nThis add-on is an alternative version of eSpeak NG for Brazilian Portuguese.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải eSpeak BR](https://github.com/fabiolimace/espeak-br-nvda-addon/releases/download/v26.12.1/eSpeakBR-26.12.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/fabiolimace/espeak-br-nvda-addon",
+    "downloadUrl": "https://github.com/fabiolimace/espeak-br-nvda-addon/releases/download/v26.12.1/eSpeakBR-26.12.1.nvda-addon",
+    "license": "GPL v3"
+  },
+  {
+    "id": "review-espeakAdvanced",
+    "addonId": "espeakAdvanced",
+    "addonName": "eSpeak NG Advanced",
+    "version": "1.5.2",
+    "title": "Hướng dẫn và đánh giá tiện ích: eSpeak NG Advanced (Bản 1.5.2)",
+    "summary": "Thông tin chi tiết về tiện ích eSpeak NG Advanced trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "30/12/2026",
+    "timestamp": "2026-12-30T10:57:11Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **animeshahilya** phát triển theo giấy phép **GPL v3**.\n\nThe eSpeak NG Advanced fork as an NVDA voice: the engine and voice data of the eSpeak NG Advanced Android app, with its pronunciation fixes for Indian languages and its newer upstream eSpeak NG fixes.\nOn 64-bit NVDA it can also read chosen languages with its own natural voices, downloaded from its settings.\nIt works like NVDA's built-in eSpeak NG, which stays available beside it, unchanged.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải eSpeak NG Advanced](https://github.com/animeshahilya/espeak-ng/releases/download/v2.22/espeakAdvanced-1.5.2.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/animeshahilya/espeak-ng",
+    "downloadUrl": "https://github.com/animeshahilya/espeak-ng/releases/download/v2.22/espeakAdvanced-1.5.2.nvda-addon",
+    "license": "GPL v3"
+  },
+  {
+    "id": "review-advanced_audio_themes",
+    "addonId": "advanced_audio_themes",
+    "addonName": "Advanced Audio Themes",
+    "version": "9.53",
+    "title": "Hướng dẫn và đánh giá tiện ích: Advanced Audio Themes (Bản 9.53)",
+    "summary": "Thông tin chi tiết về tiện ích Advanced Audio Themes trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "30/12/2026",
+    "timestamp": "2026-12-30T08:48:40Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Hassan Al-Barshoumy** phát triển theo giấy phép **GPL v2**.\n\nRevolutionize your screen reading experience with Advanced Audio Themes, the ultimate auditory powerhouse for NVDA.\n\nImmerse yourself in a dynamic 3D soundscape where every UI event—from navigating menus to tracking progress bars and typing—is brought to life with rich, customizable spatial audio. With the built-in Audio Themes Studio, you can effortlessly craft, edit, and explore a cloud-based library of community-driven themes.\n\nEmpower your workflow with groundbreaking features:\n- Studio-Grade Audio DSP: Elevate your audio with real-time Bass Boost, Noise Gate, and intelligent Audio Ducking.\n- System Status Sounds: Stay seamlessly connected to your PC with instant, native audio alerts for battery, USB, power, and network events.\n- Smart App Profiles: Enjoy a tailored experience as themes and typing soundscapes adapt automatically to your active application.\n- 3D Sonar & Beacons: Visualize your screen spatially by dropping audio beacons and sweeping windows with radar-like precision.\n- Lightning-Fast Navigation: Break free from complex keystrokes using the modifier-free Navigation Layer, alongside deeply integrated BrowserNav and SentenceNav engines.\n- Phonetic Punctuation: Take total control over speech feedback with pinpoint rules for words, states, and roles.\n\nStep beyond traditional screen reading and unleash a breathtaking auditory dimension to your daily tasks!\n\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2027.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Advanced Audio Themes](https://github.com/HassanAlBarshoumy/advanced_audio_themes/releases/download/v9.53/advanced_audio_themes-9.53.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/HassanAlBarshoumy/advanced_audio_themes",
+    "downloadUrl": "https://github.com/HassanAlBarshoumy/advanced_audio_themes/releases/download/v9.53/advanced_audio_themes-9.53.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
     "id": "review-reportSymbols",
     "addonId": "reportSymbols",
     "addonName": "Report Symbols",
@@ -936,42 +1440,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-espeakAdvanced",
-    "addonId": "espeakAdvanced",
-    "addonName": "eSpeak NG Advanced",
-    "version": "1.5.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: eSpeak NG Advanced (Bản 1.5.0)",
-    "summary": "Thông tin chi tiết về tiện ích eSpeak NG Advanced trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "28/12/2026",
-    "timestamp": "2026-12-28T14:40:14Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **animeshahilya** phát triển theo giấy phép **GPL v3**.\n\nThe eSpeak NG Advanced fork as an NVDA voice: the engine and voice data of the eSpeak NG Advanced Android app, with its pronunciation fixes for Indian languages and its newer upstream eSpeak NG fixes.\nOn 64-bit NVDA it can also read chosen languages with its own natural voices, downloaded from its settings.\nIt works like NVDA's built-in eSpeak NG, which stays available beside it, unchanged.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải eSpeak NG Advanced](https://github.com/animeshahilya/espeak-ng/releases/download/v2.21/espeakAdvanced-1.5.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/animeshahilya/espeak-ng",
-    "downloadUrl": "https://github.com/animeshahilya/espeak-ng/releases/download/v2.21/espeakAdvanced-1.5.0.nvda-addon",
-    "license": "GPL v3"
-  },
-  {
     "id": "review-soundtub",
     "addonId": "soundtub",
     "addonName": "SoundTub - download acessível de áudio e vídeo",
@@ -1042,42 +1510,6 @@
     "repoUrl": "https://github.com/tawuttichai2540-sys/nvda-iot-control",
     "downloadUrl": "https://github.com/tawuttichai2540-sys/nvda-iot-control/releases/download/v1.0.1/iotControl-1.0.1.nvda-addon",
     "license": "GPL v2"
-  },
-  {
-    "id": "review-ramAccessibleReader",
-    "addonId": "ramAccessibleReader",
-    "addonName": "Ram Accessible Reader",
-    "version": "1.2.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: Ram Accessible Reader (Bản 1.2.0)",
-    "summary": "Thông tin chi tiết về tiện ích Ram Accessible Reader trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "28/12/2026",
-    "timestamp": "2026-12-27T19:12:29Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **ramsram902-dev** phát triển theo giấy phép **GNU General Public License v2.0 (GPL-2.0)**.\n\nRam Accessible Reader is a free reading app built for blind and low-vision readers. This add-on puts it one keystroke away from anywhere in Windows: press NVDA+Shift+R to open the Reader in your browser, or NVDA+Shift+H to hear the latest headlines read out without opening a browser. In the Reader you can read school and college textbooks (NCERT and Tamil Nadu State Board), over 2,300 library books, public exam papers, daily news from many newspapers with the newspaper's name announced before every headline, editorials, current affairs in plain information form, general knowledge lessons, and the Indian Constitution and Bible in 22 languages. Every list is names-only and fully operable with a screen reader, and a built-in read-aloud player speaks articles and books. Ram AI answers the questions users ask, searching the net for answers. Get Ram Accessible Reader everywhere: web app https://ram-accessible-reader-ramsram902-4060.vercel.app/ - Android app on APKPure https://apkpure.com/ram-accessible-reader/com.ramaccessiblereader.app - Windows desktop app https://drive.google.com/uc?id=1gcF_d04owAASbmpssSi5jfVe3fXhp98s&export=download - Product Hunt https://www.producthunt.com/products/ram-accessible-reader?launch=ram-accessible-reader - Hugging Face https://huggingface.co/spaces/ramsram902/ram-accessible-reader\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2025.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Ram Accessible Reader](https://github.com/ramsram902-dev/ram-accessible-reader-nvda-addon/releases/download/v1.2.0/ramAccessibleReader-1.2.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/ramsram902-dev/ram-accessible-reader-nvda-addon",
-    "downloadUrl": "https://github.com/ramsram902-dev/ram-accessible-reader-nvda-addon/releases/download/v1.2.0/ramAccessibleReader-1.2.0.nvda-addon",
-    "license": "GNU General Public License v2.0 (GPL-2.0)"
   },
   {
     "id": "review-uyapEditor",
@@ -1545,78 +1977,6 @@
     ],
     "repoUrl": "https://github.com/joaovictorf01/chessStudy",
     "downloadUrl": "https://github.com/joaovictorf01/chessStudy/releases/download/v2026.1.0/chessStudy-2026.1.0.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-phoneticDictionary",
-    "addonId": "phoneticDictionary",
-    "addonName": "Phonetic Dictionary (Latin, Russian, Georgian)",
-    "version": "1.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: Phonetic Dictionary (Latin, Russian, Georgian) (Bản 1.0)",
-    "summary": "Thông tin chi tiết về tiện ích Phonetic Dictionary (Latin, Russian, Georgian) trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "27/12/2026",
-    "timestamp": "2026-12-26T19:15:38Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Yukii** phát triển theo giấy phép **GPL v2**.\n\nCustomize spoken words for Latin, Russian, and Georgian letters, special characters, and capital-letter announcements in NVDA.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Phonetic Dictionary (Latin, Russian, Georgian)](https://github.com/AfafayuYukii/Phonetic_Dictionary/releases/download/v1.0/PhoneticDictionary-1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/AfafayuYukii/Phonetic_Dictionary",
-    "downloadUrl": "https://github.com/AfafayuYukii/Phonetic_Dictionary/releases/download/v1.0/PhoneticDictionary-1.0.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-scriptSwitcher",
-    "addonId": "scriptSwitcher",
-    "addonName": "Script Switcher (Georgian / Russian / English synthesizer and voice switching)",
-    "version": "1.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: Script Switcher (Georgian / Russian / English synthesizer and voice switching) (Bản 1.0)",
-    "summary": "Thông tin chi tiết về tiện ích Script Switcher (Georgian / Russian / English synthesizer and voice switching) trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "27/12/2026",
-    "timestamp": "2026-12-26T19:10:56Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Yukii** phát triển theo giấy phép **GPL v2**.\n\nDetects the script of the text being spoken (Georgian, Cyrillic, Latin) from its Unicode code points and speaks each part with the synthesizer and voice you chose for that language. Adds a \"Script Switcher\" category to NVDA settings and a synthesizer called \"Script Switcher\". Useful when documents such as PDFs carry no language information. Character and capital-letter pronunciations are handled by Phonetic Dictionary.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Script Switcher (Georgian / Russian / English synthesizer and voice switching)](https://github.com/AfafayuYukii/Script-Switcher/releases/download/v1.0/ScriptSwitcher-1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/AfafayuYukii/Script-Switcher.git",
-    "downloadUrl": "https://github.com/AfafayuYukii/Script-Switcher/releases/download/v1.0/ScriptSwitcher-1.0.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -2229,42 +2589,6 @@
     ],
     "repoUrl": "https://github.com/leandro-sds/Open_Bible",
     "downloadUrl": "https://github.com/leandro-sds/Open_Bible/releases/download/2026.12.23/Open_Bible-2026.12.23.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-telegramDesktop",
-    "addonId": "telegramDesktop",
-    "addonName": "Telegram Desktop Accessibility",
-    "version": "0.1.5",
-    "title": "Hướng dẫn và đánh giá tiện ích: Telegram Desktop Accessibility (Bản 0.1.5)",
-    "summary": "Thông tin chi tiết về tiện ích Telegram Desktop Accessibility trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "23/12/2026",
-    "timestamp": "2026-12-23T08:57:32Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Ken Chang** phát triển theo giấy phép **GPL v2**.\n\nImproves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, and Alt+Y, Alt+N, Alt+A and Alt+V to answer a call, hang up, mute the microphone and turn the camera on or off. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Telegram Desktop Accessibility](https://github.com/keyang556/tdesktopnvda/releases/download/0.1.5/telegramDesktop-0.1.5.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/keyang556/tdesktopnvda",
-    "downloadUrl": "https://github.com/keyang556/tdesktopnvda/releases/download/0.1.5/telegramDesktop-0.1.5.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -3744,42 +4068,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-vnNaturalVoiceStudio",
-    "addonId": "vnNaturalVoiceStudio",
-    "addonName": "Vietnamese Natural Voice Studio - 25 Giọng Đọc Tiếng Việt Đa Vùng Miền",
-    "version": "2.1.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: Vietnamese Natural Voice Studio - 25 Giọng Đọc Tiếng Việt Đa Vùng Miền (Bản 2.1.0)",
-    "summary": "Thông tin chi tiết về tiện ích Vietnamese Natural Voice Studio - 25 Giọng Đọc Tiếng Việt Đa Vùng Miền trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "19/12/2026",
-    "timestamp": "2026-12-18T17:55:56Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Nguyễn Văn Khang** phát triển theo giấy phép **GPL v2**.\n\nTrình đọc màn hình tiếng Việt chuyên nghiệp dành cho NVDA do Nguyễn Văn Khang sáng lập. Tích hợp 25 giọng đọc tự nhiên đa vùng miền Bắc - Trung - Nam (Voice 1 đến Voice 25), chuẩn hóa tiếng Việt chuyên sâu, chạy Offline 100% siêu nhanh kết hợp Hybrid AI tùy chọn, tương thích từ NVDA 2019.3.0 đến NVDA 2026.3.2+. Liên hệ: K90421173@gmail.com.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Vietnamese Natural Voice Studio - 25 Giọng Đọc Tiếng Việt Đa Vùng Miền](https://github.com/klmlt2008khang-hash/vnNaturalVoiceStudio/releases/download/v2.1.0/vnNaturalVoiceStudio-2.1.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/klmlt2008khang-hash/vnNaturalVoiceStudio",
-    "downloadUrl": "https://github.com/klmlt2008khang-hash/vnNaturalVoiceStudio/releases/download/v2.1.0/vnNaturalVoiceStudio-2.1.0.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-pCloudDriveAccess",
     "addonId": "pCloudDriveAccess",
     "addonName": "pCloud Drive Access",
@@ -4318,42 +4606,6 @@
     "repoUrl": "https://github.com/9Peera/termAssist",
     "downloadUrl": "https://github.com/9Peera/termAssist/releases/download/v1.2.0/termAssist-1.2.0.nvda-addon",
     "license": "GPL v2"
-  },
-  {
-    "id": "review-rdAccess",
-    "addonId": "rdAccess",
-    "addonName": "Remote Desktop Accessibility",
-    "version": "2.1.1",
-    "title": "Hướng dẫn và đánh giá tiện ích: Remote Desktop Accessibility (Bản 2.1.1)",
-    "summary": "Thông tin chi tiết về tiện ích Remote Desktop Accessibility trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "15/12/2026",
-    "timestamp": "2026-12-15T01:47:01Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Leonard de Ruijter** phát triển theo giấy phép **GPL v2+**.\n\nAllows using speech and braille with Microsoft Remote Desktop, Citrix Workspace, Parallels RAS and VMware Horizon\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Remote Desktop Accessibility](https://github.com/LeonarddeR/rdAccess/releases/download/2.1.1/rdAccess-2.1.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/LeonarddeR/rdAccess",
-    "downloadUrl": "https://github.com/LeonarddeR/rdAccess/releases/download/2.1.1/rdAccess-2.1.1.nvda-addon",
-    "license": "GPL v2+"
   },
   {
     "id": "review-musicLyricFinder",
@@ -5109,42 +5361,6 @@
     ],
     "repoUrl": "https://github.com/ClippyCat/invisinote/archive/refs/tags/v1.8.zip",
     "downloadUrl": "https://github.com/ClippyCat/invisinote/releases/download/v1.8/invisinote-1.8.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-AutoLang",
-    "addonId": "AutoLang",
-    "addonName": "AutoLang",
-    "version": "2026.12.6",
-    "title": "Hướng dẫn và đánh giá tiện ích: AutoLang (Bản 2026.12.6)",
-    "summary": "Thông tin chi tiết về tiện ích AutoLang trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "09/12/2026",
-    "timestamp": "2026-12-09T01:06:35Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Dr. Narayan B Raikar** phát triển theo giấy phép **GPL v2**.\n\nAutoLang is a multilingual virtual synthesizer for NVDA. It finds the language of the text from its script and reads each part with the synthesizer, voice, rate, pitch, volume and punctuation level that you chose for that language. You choose the languages it switches to, how numbers are read (whole, digit by digit, in groups) and in which language. It can test each voice, tells you when a synthesizer cannot start, and checks for new versions.\nAutoLang is made and maintained by Dr. Narayan B Raikar.\nIt is based on the MultiLang add-on written by Alexander Linkov (Kvark). Original project: https://gitverse.ru/kvark128/MultiLang\nLicense: GNU General Public License. See the file COPYING.txt in the add-on.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải AutoLang](https://github.com/Computer-access/AutoLang/releases/download/V2026.12.6/AutoLang-V2026.12.6.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/Computer-access/AutoLang",
-    "downloadUrl": "https://github.com/Computer-access/AutoLang/releases/download/V2026.12.6/AutoLang-V2026.12.6.nvda-addon",
     "license": "GPL v2"
   },
   {
@@ -7920,42 +8136,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-advanced_audio_themes",
-    "addonId": "advanced_audio_themes",
-    "addonName": "Advanced Audio Themes",
-    "version": "9.52",
-    "title": "Hướng dẫn và đánh giá tiện ích: Advanced Audio Themes (Bản 9.52)",
-    "summary": "Thông tin chi tiết về tiện ích Advanced Audio Themes trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "13/11/2026",
-    "timestamp": "2026-11-13T04:36:15Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Hassan AlBarshoumy** phát triển theo giấy phép **GPL v2**.\n\nRevolutionize your screen reading experience with Advanced Audio Themes, the ultimate auditory powerhouse for NVDA.\n\nImmerse yourself in a dynamic 3D soundscape where every UI event—from navigating menus to tracking progress bars and typing—is brought to life with rich, customizable spatial audio. With the built-in Audio Themes Studio, you can effortlessly craft, edit, and explore a cloud-based library of community-driven themes.\n\nEmpower your workflow with groundbreaking features:\n- Studio-Grade Audio DSP: Elevate your audio with real-time Bass Boost, Noise Gate, and intelligent Audio Ducking.\n- System Status Sounds: Stay seamlessly connected to your PC with instant, native audio alerts for battery, USB, power, and network events.\n- Smart App Profiles: Enjoy a tailored experience as themes and typing soundscapes adapt automatically to your active application.\n- 3D Sonar & Beacons: Visualize your screen spatially by dropping audio beacons and sweeping windows with radar-like precision.\n- Lightning-Fast Navigation: Break free from complex keystrokes using the modifier-free Navigation Layer, alongside deeply integrated BrowserNav and SentenceNav engines.\n- Phonetic Punctuation: Take total control over speech feedback with pinpoint rules for words, states, and roles.\n\nStep beyond traditional screen reading and unleash a breathtaking auditory dimension to your daily tasks!\n\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.2**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Advanced Audio Themes](https://github.com/HassanAlBarshoumy/advanced_audio_themes/releases/download/v9.52/advanced_audio_themes-9.52.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/HassanAlBarshoumy/advanced_audio_themes",
-    "downloadUrl": "https://github.com/HassanAlBarshoumy/advanced_audio_themes/releases/download/v9.52/advanced_audio_themes-9.52.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-logViewer",
     "addonId": "logViewer",
     "addonName": "logViewer",
@@ -10365,42 +10545,6 @@
     ],
     "repoUrl": "https://github.com/nvdaes/readFeeds/releases/tag/48.0.0",
     "downloadUrl": "https://github.com/nvdaes/readFeeds/releases/download/48.0.0/readFeeds-48.0.0.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-pcKbBrl",
-    "addonId": "pcKbBrl",
-    "addonName": "PC Keyboard Braille Input",
-    "version": "52.0.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: PC Keyboard Braille Input (Bản 52.0.0)",
-    "summary": "Thông tin chi tiết về tiện ích PC Keyboard Braille Input trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "25/10/2026",
-    "timestamp": "2026-10-24T21:57:23Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **nvdaes** phát triển theo giấy phép **GPL v2**.\n\nAllows braille to be entered via the PC keyboard.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải PC Keyboard Braille Input](https://github.com/nvdaes/pcKbBrl/releases/download/52.0.0/pcKbBrl-52.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/nvdaes/pcKbBrl/releases/tag/52.0.0",
-    "downloadUrl": "https://github.com/nvdaes/pcKbBrl/releases/download/52.0.0/pcKbBrl-52.0.0.nvda-addon",
     "license": "GPL v2"
   },
   {
