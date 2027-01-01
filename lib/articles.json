@@ -1,5 +1,257 @@
 [
   {
+    "id": "review-advanced_audio_themes",
+    "addonId": "advanced_audio_themes",
+    "addonName": "Advanced Audio Themes",
+    "version": "10.2",
+    "title": "Hướng dẫn và đánh giá tiện ích: Advanced Audio Themes (Bản 10.2)",
+    "summary": "Thông tin chi tiết về tiện ích Advanced Audio Themes trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "01/01/2027",
+    "timestamp": "2027-01-01T03:09:00Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **HassanAlBarshoumy** phát triển theo giấy phép **GPL v2**.\n\nRevolutionize your screen reading experience with Advanced Audio Themes, the ultimate auditory powerhouse for NVDA.\n\nImmerse yourself in a dynamic 3D soundscape where every UI event—from navigating menus to tracking progress bars and typing—is brought to life with rich, customizable spatial audio. With the built-in Audio Themes Studio, you can effortlessly craft, edit, and explore a cloud-based library of community-driven themes.\n\nEmpower your workflow with groundbreaking features:\n- Studio-Grade Audio DSP: Elevate your audio with real-time Bass Boost, Noise Gate, and intelligent Audio Ducking.\n- System Status Sounds: Stay seamlessly connected to your PC with instant, native audio alerts for battery, USB, power, and network events.\n- Smart App Profiles: Enjoy a tailored experience as themes and typing soundscapes adapt automatically to your active application.\n- 3D Sonar & Beacons: Visualize your screen spatially by dropping audio beacons and sweeping windows with radar-like precision.\n- Lightning-Fast Navigation: Break free from complex keystrokes using the modifier-free Navigation Layer, alongside deeply integrated BrowserNav and SentenceNav engines.\n- Phonetic Punctuation: Take total control over speech feedback with pinpoint rules for words, states, and roles.\n\nStep beyond traditional screen reading and unleash a breathtaking auditory dimension to your daily tasks!\n\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Advanced Audio Themes](https://github.com/HassanAlBarshoumy/advanced_audio_themes/releases/download/v10.2/advanced_audio_themes-10.2.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/HassanAlBarshoumy/advanced_audio_themes",
+    "downloadUrl": "https://github.com/HassanAlBarshoumy/advanced_audio_themes/releases/download/v10.2/advanced_audio_themes-10.2.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-VisionAssistant",
+    "addonId": "VisionAssistant",
+    "addonName": "Vision Assistant Pro",
+    "version": "2027.01.01",
+    "title": "Hướng dẫn và đánh giá tiện ích: Vision Assistant Pro (Bản 2027.01.01)",
+    "summary": "Thông tin chi tiết về tiện ích Vision Assistant Pro trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "01/01/2027",
+    "timestamp": "2026-12-31T20:01:52Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Mahmood Hozhabri** phát triển theo giấy phép **GPL v2**.\n\nTrợ lý AI nâng cao cho NVDA sử dụng các mô hình Gemini, tích hợp các khả năng hỗ trợ nhìn, OCR, đọc tài liệu, âm thanh, trò chuyện trực tiếp và hội thoại bằng giọng nói.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Vision Assistant Pro](https://github.com/mahmoodhozhabri/VisionAssistantPro/releases/download/v2027.01.01/VisionAssistant-2027.01.01.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/mahmoodhozhabri/VisionAssistantPro",
+    "downloadUrl": "https://github.com/mahmoodhozhabri/VisionAssistantPro/releases/download/v2027.01.01/VisionAssistant-2027.01.01.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-sonataSherpaVoices",
+    "addonId": "sonataSherpaVoices",
+    "addonName": "Sonata Sherpa Voices",
+    "version": "2026.5",
+    "title": "Hướng dẫn và đánh giá tiện ích: Sonata Sherpa Voices (Bản 2026.5)",
+    "summary": "Thông tin chi tiết về tiện ích Sonata Sherpa Voices trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "01/01/2027",
+    "timestamp": "2026-12-31T19:48:18Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Jim Grimsby Jr. (jbgrimsby)** phát triển theo giấy phép **GPL-3.0-or-later**.\n\nBộ tổng hợp NVDA dựa trên Sonata sử dụng các mẫu sherpa-onnx có trình quản lý giọng nói có thể truy cập.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Sonata Sherpa Voices](https://github.com/jbgrimsby/sonata-sherpa-voices/releases/download/v2026.5/sonata_sherpa_voices-2026.5.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/jbgrimsby/sonata-sherpa-voices/tree/v2026.5",
+    "downloadUrl": "https://github.com/jbgrimsby/sonata-sherpa-voices/releases/download/v2026.5/sonata_sherpa_voices-2026.5.nvda-addon",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "id": "review-KakaoTalkAccessible",
+    "addonId": "KakaoTalkAccessible",
+    "addonName": "KakaoTalk Accessibility Enhancements",
+    "version": "0.3.0",
+    "title": "Hướng dẫn và đánh giá tiện ích: KakaoTalk Accessibility Enhancements (Bản 0.3.0)",
+    "summary": "Thông tin chi tiết về tiện ích KakaoTalk Accessibility Enhancements trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "31/12/2026",
+    "timestamp": "2026-12-31T16:36:46Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **VIPPotato** phát triển theo giấy phép **GPL v2**.\n\nBrowse chats and hear new messages in KakaoTalk for Windows with NVDA.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.2**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải KakaoTalk Accessibility Enhancements](https://github.com/VIPPotato/kakaotalk-accessible-nvda/releases/download/v0.3.0/KakaoTalkAccessible-0.3.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/VIPPotato/kakaotalk-accessible-nvda/tree/v0.3.0",
+    "downloadUrl": "https://github.com/VIPPotato/kakaotalk-accessible-nvda/releases/download/v0.3.0/KakaoTalkAccessible-0.3.0.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-WorldVoice",
+    "addonId": "WorldVoice",
+    "addonName": "WorldVoice",
+    "version": "7.2",
+    "title": "Hướng dẫn và đánh giá tiện ích: WorldVoice (Bản 7.2)",
+    "summary": "Thông tin chi tiết về tiện ích WorldVoice trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "31/12/2026",
+    "timestamp": "2026-12-31T15:14:01Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Woody Tseng** phát triển theo giấy phép **GPL v2**.\n\nMultilingual synthesizer add-on: auto-switches voices across eSpeak, OneCore and SAPI5 based on text language. More speech engines can be added as separate packages.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải WorldVoice](https://github.com/tsengwoody/WorldVoice/releases/download/7.2/WorldVoice-7.2.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/tsengwoody/WorldVoice",
+    "downloadUrl": "https://github.com/tsengwoody/WorldVoice/releases/download/7.2/WorldVoice-7.2.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-accessibleSoundRecorder",
+    "addonId": "accessibleSoundRecorder",
+    "addonName": "Accessible Sound Recorder",
+    "version": "1.0.2",
+    "title": "Hướng dẫn và đánh giá tiện ích: Accessible Sound Recorder (Bản 1.0.2)",
+    "summary": "Thông tin chi tiết về tiện ích Accessible Sound Recorder trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "31/12/2026",
+    "timestamp": "2026-12-31T15:02:04Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Ömer Göktaş** phát triển theo giấy phép **GPL v2**.\n\nZero-dependency system audio and microphone recorder for NVDA (32-bit and 64-bit).\nRecord system audio, microphone, or both simultaneously directly to MP3 (96-320 kbps) or WAV using built-in Windows WASAPI and Media Foundation—no external ffmpeg or lame required.\nIncludes 4-level offline AI microphone noise suppression (RNNoise) with real-time live microphone preview, stereo/mono/split left-right channel recording modes, multiple microphone & external sound card selection, leak-free start/stop voice prompts and sound cues, pause/resume (NVDA+E), and instant stop/save (NVDA+W).\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Accessible Sound Recorder](https://github.com/omer95goktas/accessibleSoundRecorder/releases/download/v1.0.2/accessibleSoundRecorder-1.0.2.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/omer95goktas/accessibleSoundRecorder",
+    "downloadUrl": "https://github.com/omer95goktas/accessibleSoundRecorder/releases/download/v1.0.2/accessibleSoundRecorder-1.0.2.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
+    "id": "review-enhancedDuck",
+    "addonId": "enhancedDuck",
+    "addonName": "Enhanced Duck",
+    "version": "0.3.2",
+    "title": "Hướng dẫn và đánh giá tiện ích: Enhanced Duck (Bản 0.3.2)",
+    "summary": "Thông tin chi tiết về tiện ích Enhanced Duck trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
+    "author": "Võ Duy Khánh & Cộng đồng NVDA",
+    "publishedDate": "31/12/2026",
+    "timestamp": "2026-12-31T09:01:56Z",
+    "sections": [
+      {
+        "heading": "1. Thông tin tiện ích",
+        "content": "Tiện ích do tác giả **Prateek Kumar** phát triển theo giấy phép **GPL v2**.\n\nExtends NVDA audio ducking with focus-aware modes for ducking active or inactive application windows.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
+      },
+      {
+        "heading": "2. Khả năng đọc tiếng Việt",
+        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
+      },
+      {
+        "heading": "3. Phím tắt và thao tác bàn phím",
+        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
+      },
+      {
+        "heading": "4. Tính tương thích & Ghi chú",
+        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
+      },
+      {
+        "heading": "5. Các bước cài đặt",
+        "content": "1. Nhấn [Tải Enhanced Duck](https://github.com/Glowing-Radiant/enhanced-duck/releases/download/v0.3.2/enhancedDuck-0.3.2.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
+      }
+    ],
+    "repoUrl": "https://github.com/Glowing-Radiant/enhanced-duck",
+    "downloadUrl": "https://github.com/Glowing-Radiant/enhanced-duck/releases/download/v0.3.2/enhancedDuck-0.3.2.nvda-addon",
+    "license": "GPL v2"
+  },
+  {
     "id": "review-pcKbBrl",
     "addonId": "pcKbBrl",
     "addonName": "PC Keyboard Braille Input",
@@ -324,42 +576,6 @@
     "license": "GPL-2.0-or-later"
   },
   {
-    "id": "review-accessibleSoundRecorder",
-    "addonId": "accessibleSoundRecorder",
-    "addonName": "Accessible Sound Recorder",
-    "version": "1.0.0",
-    "title": "Hướng dẫn và đánh giá tiện ích: Accessible Sound Recorder (Bản 1.0.0)",
-    "summary": "Thông tin chi tiết về tiện ích Accessible Sound Recorder trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "30/12/2026",
-    "timestamp": "2026-12-30T11:55:08Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Ömer Göktaş** phát triển theo giấy phép **GPL v2**.\n\nZero-dependency system audio and microphone recorder for NVDA (32-bit and 64-bit).\nRecord system audio, microphone, or both simultaneously directly to MP3 (96-320 kbps) or WAV using built-in Windows WASAPI and Media Foundation—no external ffmpeg or lame required.\nSupports selecting specific microphones and external sound cards, leak-free start/stop voice prompts and sound cues, pause/resume (NVDA+E), and instant stop/save (NVDA+W).\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Accessible Sound Recorder](https://github.com/omer95goktas/accessibleSoundRecorder/releases/download/v1.0.0/accessibleSoundRecorder-1.0.0.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/omer95goktas/accessibleSoundRecorder",
-    "downloadUrl": "https://github.com/omer95goktas/accessibleSoundRecorder/releases/download/v1.0.0/accessibleSoundRecorder-1.0.0.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-vivienneHD",
     "addonId": "vivienneHD",
     "addonName": "Vivienne HD: speak silent acronyms",
@@ -466,42 +682,6 @@
     "repoUrl": "https://github.com/animeshahilya/espeak-ng",
     "downloadUrl": "https://github.com/animeshahilya/espeak-ng/releases/download/v2.22/espeakAdvanced-1.5.2.nvda-addon",
     "license": "GPL v3"
-  },
-  {
-    "id": "review-advanced_audio_themes",
-    "addonId": "advanced_audio_themes",
-    "addonName": "Advanced Audio Themes",
-    "version": "9.53",
-    "title": "Hướng dẫn và đánh giá tiện ích: Advanced Audio Themes (Bản 9.53)",
-    "summary": "Thông tin chi tiết về tiện ích Advanced Audio Themes trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "30/12/2026",
-    "timestamp": "2026-12-30T08:48:40Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Hassan Al-Barshoumy** phát triển theo giấy phép **GPL v2**.\n\nRevolutionize your screen reading experience with Advanced Audio Themes, the ultimate auditory powerhouse for NVDA.\n\nImmerse yourself in a dynamic 3D soundscape where every UI event—from navigating menus to tracking progress bars and typing—is brought to life with rich, customizable spatial audio. With the built-in Audio Themes Studio, you can effortlessly craft, edit, and explore a cloud-based library of community-driven themes.\n\nEmpower your workflow with groundbreaking features:\n- Studio-Grade Audio DSP: Elevate your audio with real-time Bass Boost, Noise Gate, and intelligent Audio Ducking.\n- System Status Sounds: Stay seamlessly connected to your PC with instant, native audio alerts for battery, USB, power, and network events.\n- Smart App Profiles: Enjoy a tailored experience as themes and typing soundscapes adapt automatically to your active application.\n- 3D Sonar & Beacons: Visualize your screen spatially by dropping audio beacons and sweeping windows with radar-like precision.\n- Lightning-Fast Navigation: Break free from complex keystrokes using the modifier-free Navigation Layer, alongside deeply integrated BrowserNav and SentenceNav engines.\n- Phonetic Punctuation: Take total control over speech feedback with pinpoint rules for words, states, and roles.\n\nStep beyond traditional screen reading and unleash a breathtaking auditory dimension to your daily tasks!\n\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2027.1**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Advanced Audio Themes](https://github.com/HassanAlBarshoumy/advanced_audio_themes/releases/download/v9.53/advanced_audio_themes-9.53.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/HassanAlBarshoumy/advanced_audio_themes",
-    "downloadUrl": "https://github.com/HassanAlBarshoumy/advanced_audio_themes/releases/download/v9.53/advanced_audio_themes-9.53.nvda-addon",
-    "license": "GPL v2"
   },
   {
     "id": "review-reportSymbols",
@@ -5904,42 +6084,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-VisionAssistant",
-    "addonId": "VisionAssistant",
-    "addonName": "Vision Assistant Pro",
-    "version": "2026.12.03",
-    "title": "Hướng dẫn và đánh giá tiện ích: Vision Assistant Pro (Bản 2026.12.03)",
-    "summary": "Thông tin chi tiết về tiện ích Vision Assistant Pro trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "03/12/2026",
-    "timestamp": "2026-12-02T19:25:29Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Mahmood Hozhabri** phát triển theo giấy phép **GPL v2**.\n\nTrợ lý AI nâng cao cho NVDA sử dụng các mô hình Gemini, tích hợp các khả năng hỗ trợ nhìn, OCR, đọc tài liệu, âm thanh, trò chuyện trực tiếp và hội thoại bằng giọng nói.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Vision Assistant Pro](https://github.com/mahmoodhozhabri/VisionAssistantPro/releases/download/v2026.12.03/VisionAssistant-2026.12.03.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/mahmoodhozhabri/VisionAssistantPro",
-    "downloadUrl": "https://github.com/mahmoodhozhabri/VisionAssistantPro/releases/download/v2026.12.03/VisionAssistant-2026.12.03.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-WhatsAppCacheCleaner",
     "addonId": "WhatsAppCacheCleaner",
     "addonName": "WhatsApp Cache Cleaner",
@@ -6550,42 +6694,6 @@
     "repoUrl": "https://github.com/visionaccess/VisionAccessExcel",
     "downloadUrl": "https://github.com/visionaccess/VisionAccessExcel/releases/download/v1.0.3/visionAccessExcel-1.0.3.nvda-addon",
     "license": "GPL v2"
-  },
-  {
-    "id": "review-sonataSherpaVoices",
-    "addonId": "sonataSherpaVoices",
-    "addonName": "Sonata Sherpa Voices",
-    "version": "2026.4",
-    "title": "Hướng dẫn và đánh giá tiện ích: Sonata Sherpa Voices (Bản 2026.4)",
-    "summary": "Thông tin chi tiết về tiện ích Sonata Sherpa Voices trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "28/11/2026",
-    "timestamp": "2026-11-28T08:50:47Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Jim Grimsby Jr. (jbgrimsby)** phát triển theo giấy phép **GPL-3.0-or-later**.\n\nBộ tổng hợp NVDA dựa trên Sonata sử dụng các mẫu sherpa-onnx có trình quản lý giọng nói có thể truy cập.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tiện ích đã có sẵn giao diện tiếng Việt. Giọng đọc NVDA sẽ đọc đúng các nút bấm và thông báo, bạn chỉ cần cài đặt là sử dụng được ngay."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Sonata Sherpa Voices](https://github.com/jbgrimsby/sonata-sherpa-voices/releases/download/v2026.4/sonata_sherpa_voices-2026.4.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/jbgrimsby/sonata-sherpa-voices/tree/v2026.4",
-    "downloadUrl": "https://github.com/jbgrimsby/sonata-sherpa-voices/releases/download/v2026.4/sonata_sherpa_voices-2026.4.nvda-addon",
-    "license": "GPL-3.0-or-later"
   },
   {
     "id": "review-markdownNavigator",
@@ -7776,42 +7884,6 @@
     "license": "GPL v2"
   },
   {
-    "id": "review-enhancedDuck",
-    "addonId": "enhancedDuck",
-    "addonName": "Enhanced Duck",
-    "version": "0.3.1",
-    "title": "Hướng dẫn và đánh giá tiện ích: Enhanced Duck (Bản 0.3.1)",
-    "summary": "Thông tin chi tiết về tiện ích Enhanced Duck trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "21/11/2026",
-    "timestamp": "2026-11-21T02:57:52Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Prateek Kumar** phát triển theo giấy phép **GPL v2**.\n\nExtends NVDA audio ducking with focus-aware modes for ducking active or inactive application windows.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải Enhanced Duck](https://github.com/Glowing-Radiant/enhanced-duck/releases/download/v0.3.1/enhancedDuck-0.3.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/Glowing-Radiant/enhanced-duck",
-    "downloadUrl": "https://github.com/Glowing-Radiant/enhanced-duck/releases/download/v0.3.1/enhancedDuck-0.3.1.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
     "id": "review-bible",
     "addonId": "bible",
     "addonName": "Bible",
@@ -8781,42 +8853,6 @@
     ],
     "repoUrl": "https://github.com/coseeing/WordBridge",
     "downloadUrl": "https://github.com/coseeing/WordBridge/releases/download/2026.11.1/WordBridge-2026.11.1.nvda-addon",
-    "license": "GPL v2"
-  },
-  {
-    "id": "review-WorldVoice",
-    "addonId": "WorldVoice",
-    "addonName": "WorldVoice",
-    "version": "7.1",
-    "title": "Hướng dẫn và đánh giá tiện ích: WorldVoice (Bản 7.1)",
-    "summary": "Thông tin chi tiết về tiện ích WorldVoice trên NVDA: tính năng thực tế, mức độ hỗ trợ tiếng Việt, phím tắt thao tác và cách cài đặt an toàn.",
-    "author": "Võ Duy Khánh & Cộng đồng NVDA",
-    "publishedDate": "08/11/2026",
-    "timestamp": "2026-11-08T00:09:17Z",
-    "sections": [
-      {
-        "heading": "1. Thông tin tiện ích",
-        "content": "Tiện ích do tác giả **Woody Tseng** phát triển theo giấy phép **GPL v2**.\n\nMultilingual synthesizer add-on: auto-switches voices across eSpeak, OneCore, SAPI5 & RHVoice based on text language.\n\nCách phân phối: Tiện ích đã được duyệt vào Cửa hàng Add-on Store chính thức của NVDA. Bạn có thể mở menu NVDA để cài đặt trực tiếp, hoặc tải tệp tại trang này."
-      },
-      {
-        "heading": "2. Khả năng đọc tiếng Việt",
-        "content": "Tác giả chưa tích hợp tiếng Việt nên các tùy chọn hiển thị bằng tiếng Anh. Tuy nhiên cách bố trí phím bấm tuân theo chuẩn NVDA thông thường, giọng đọc tiếng Việt vẫn đọc được các mục bình thường."
-      },
-      {
-        "heading": "3. Phím tắt và thao tác bàn phím",
-        "content": "Tiện ích không có phím tắt cố định mà tự động chạy nền hoặc xuất hiện trong menu ứng dụng tương ứng. Bạn có thể kiểm tra danh sách phím trong mục Cử chỉ nhập liệu của NVDA."
-      },
-      {
-        "heading": "4. Tính tương thích & Ghi chú",
-        "content": "- Phiên bản đã kiểm tra hoạt động tốt trên: **NVDA 2026.3**.\n- Tệp cài đặt được lấy từ kho phát hành chính thức của tác giả.\n- Tiện ích không gây xung đột âm thanh hay làm chậm thao tác phím của NVDA."
-      },
-      {
-        "heading": "5. Các bước cài đặt",
-        "content": "1. Nhấn [Tải WorldVoice](https://github.com/tsengwoody/WorldVoice/releases/download/7.1/WorldVoice-7.1.nvda-addon) để tải tệp .nvda-addon về máy.\n2. Vào thư mục Downloads, di chuyển đến tệp vừa tải rồi nhấn Enter.\n3. Khi NVDA hiện hộp thoại xác nhận, nhấn phím Y (hoặc bấm Đồng ý).\n4. Bấm khởi động lại NVDA để kích hoạt tiện ích."
-      }
-    ],
-    "repoUrl": "https://github.com/tsengwoody/WorldVoice",
-    "downloadUrl": "https://github.com/tsengwoody/WorldVoice/releases/download/7.1/WorldVoice-7.1.nvda-addon",
     "license": "GPL v2"
   },
   {
